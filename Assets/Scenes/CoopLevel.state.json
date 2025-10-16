@@ -1,0 +1,646 @@
+{
+  "version": "1.0",
+  "sceneName": "CoopLevel",
+  "exportTimestamp": "2025-09-23 17.36.08",
+  "gameObjects": [
+    {
+      "name": "Main Camera",
+      "path": "Main Camera",
+      "active": true,
+      "position": [0,000, 0,000, -10,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "LevelManager",
+      "path": "LevelManager",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "LevelManager",
+        "LevelManagerSetup"
+      ]    },
+    {
+      "name": "InitialSpawnPoint",
+      "path": "InitialSpawnPoint",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "CheckPoint"
+      ]    },
+    {
+      "name": "Player2SpawnPoint",
+      "path": "Player2SpawnPoint",
+      "active": true,
+      "position": [2,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "Boundaries",
+      "path": "Boundaries",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "LeftWall",
+      "path": "Boundaries/LeftWall",
+      "active": true,
+      "position": [-10,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "RightWall",
+      "path": "Boundaries/RightWall",
+      "active": true,
+      "position": [13,000, -1,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "Ground",
+      "path": "Boundaries/Ground",
+      "active": true,
+      "position": [0,000, -5,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [20,000, 2,000, 1,000]
+    },
+    {
+      "name": "Ceiling",
+      "path": "Boundaries/Ceiling",
+      "active": true,
+      "position": [0,000, 5,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [20,000, 1,000, 1,000]
+    },
+    {
+      "name": "RegularCamera",
+      "path": "RegularCamera",
+      "active": true,
+      "position": [0,000, 0,000, -10,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "CameraController",
+        "ParallaxCamera",
+        "CoopCameraController"
+      ]    },
+    {
+      "name": "GameManagers",
+      "path": "GameManagers",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "GameManager",
+        "MMTimeManager"
+      ]    },
+    {
+      "name": "GUIManager_AutoCreated",
+      "path": "GUIManager_AutoCreated",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "GUIManager"
+      ]    },
+    {
+      "name": "MMSoundManager",
+      "path": "MMSoundManager",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMSoundManager"
+      ]    },
+    {
+      "name": "UICamera",
+      "path": "UICamera",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "GUIManager",
+        "InputManager"
+      ]    },
+    {
+      "name": "Canvas",
+      "path": "UICamera/Canvas",
+      "active": true,
+      "position": [0,000, 0,000, 100,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,019, 0,019, 0,019],
+      "scripts": [
+        "CanvasScaler",
+        "GraphicRaycaster"
+      ]    },
+    {
+      "name": "TimeSplash",
+      "path": "UICamera/Canvas/TimeSplash",
+      "active": false,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,162, 1,000, 1,000],
+      "scripts": [
+        "Image"
+      ]    },
+    {
+      "name": "Arrows",
+      "path": "UICamera/Canvas/Arrows",
+      "active": false,
+      "position": [-798,000, -354,057, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,200, 1,200, 1,200]
+    },
+    {
+      "name": "ArrowDown",
+      "path": "UICamera/Canvas/Arrows/ArrowDown",
+      "active": false,
+      "position": [4,000, -77,600, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,250, 0,250, 0,250],
+      "scripts": [
+        "Image",
+        "MMTouchAxis"
+      ]    },
+    {
+      "name": "ArrowUp",
+      "path": "UICamera/Canvas/Arrows/ArrowUp",
+      "active": false,
+      "position": [4,000, 62,400, 0,000],
+      "rotation": [0,000, 0,000, 180,000],
+      "scale": [0,250, 0,250, 0,250],
+      "scripts": [
+        "Image",
+        "MMTouchAxis"
+      ]    },
+    {
+      "name": "ArrowRight",
+      "path": "UICamera/Canvas/Arrows/ArrowRight",
+      "active": false,
+      "position": [74,000, -7,600, 0,000],
+      "rotation": [0,000, 0,000, 90,000],
+      "scale": [0,250, 0,250, 0,250],
+      "scripts": [
+        "Image",
+        "MMTouchAxis"
+      ]    },
+    {
+      "name": "ArrowLeft",
+      "path": "UICamera/Canvas/Arrows/ArrowLeft",
+      "active": false,
+      "position": [-66,000, -7,600, 0,000],
+      "rotation": [0,000, 0,000, 270,000],
+      "scale": [0,250, 0,250, 0,250],
+      "scripts": [
+        "Image",
+        "MMTouchAxis"
+      ]    },
+    {
+      "name": "Joystick",
+      "path": "UICamera/Canvas/Joystick",
+      "active": false,
+      "position": [-832,000, -412,057, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,300, 0,300, 0,300],
+      "scripts": [
+        "Image"
+      ]    },
+    {
+      "name": "JoystickKnob",
+      "path": "UICamera/Canvas/Joystick/JoystickKnob",
+      "active": false,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "Image",
+        "MMTouchJoystick"
+      ]    },
+    {
+      "name": "Buttons",
+      "path": "UICamera/Canvas/Buttons",
+      "active": false,
+      "position": [256,000, -28,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "ButtonA",
+      "path": "UICamera/Canvas/Buttons/ButtonA",
+      "active": false,
+      "position": [530,000, -426,057, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,300, 0,300, 0,300],
+      "scripts": [
+        "Image",
+        "MMTouchButton"
+      ]    },
+    {
+      "name": "ButtonRT",
+      "path": "UICamera/Canvas/Buttons/ButtonRT",
+      "active": false,
+      "position": [615,000, -281,057, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,300, 0,300, 0,300],
+      "scripts": [
+        "Image",
+        "MMTouchButton"
+      ]    },
+    {
+      "name": "ButtonY",
+      "path": "UICamera/Canvas/Buttons/ButtonY",
+      "active": false,
+      "position": [530,000, -306,057, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,300, 0,300, 0,300],
+      "scripts": [
+        "Image",
+        "MMTouchButton"
+      ]    },
+    {
+      "name": "ButtonX",
+      "path": "UICamera/Canvas/Buttons/ButtonX",
+      "active": false,
+      "position": [470,000, -366,057, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,300, 0,300, 0,300],
+      "scripts": [
+        "Image",
+        "MMTouchButton"
+      ]    },
+    {
+      "name": "ButtonB",
+      "path": "UICamera/Canvas/Buttons/ButtonB",
+      "active": false,
+      "position": [590,000, -366,057, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,300, 0,300, 0,300],
+      "scripts": [
+        "Image",
+        "MMTouchButton"
+      ]    },
+    {
+      "name": "PauseSplash",
+      "path": "UICamera/Canvas/PauseSplash",
+      "active": false,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "Image"
+      ]    },
+    {
+      "name": "WhiteBand",
+      "path": "UICamera/Canvas/PauseSplash/WhiteBand",
+      "active": false,
+      "position": [-594,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "Image"
+      ]    },
+    {
+      "name": "TextTitle",
+      "path": "UICamera/Canvas/PauseSplash/WhiteBand/TextTitle",
+      "active": false,
+      "position": [-2,700, -72,056, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "text": "Pause",
+      "scripts": [
+        "Text",
+        "Shadow"
+      ]    },
+    {
+      "name": "ButtonResume",
+      "path": "UICamera/Canvas/PauseSplash/WhiteBand/TextTitle/ButtonResume",
+      "active": false,
+      "position": [0,000, -121,079, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMSelectionBase"
+      ]    },
+    {
+      "name": "Container",
+      "path": "UICamera/Canvas/PauseSplash/WhiteBand/TextTitle/ButtonResume/Container",
+      "active": false,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "Background",
+      "path": "UICamera/Canvas/PauseSplash/WhiteBand/TextTitle/ButtonResume/Container/Background",
+      "active": false,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "Image",
+        "MMTouchButton",
+        "PauseButton",
+        "MMGetFocusOnEnable",
+        "Selectable"
+      ]    },
+    {
+      "name": "Text",
+      "path": "UICamera/Canvas/PauseSplash/WhiteBand/TextTitle/ButtonResume/Container/Text",
+      "active": false,
+      "position": [0,001, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "text": "RESUME",
+      "scripts": [
+        "Text",
+        "Shadow"
+      ]    },
+    {
+      "name": "ButtonRestart",
+      "path": "UICamera/Canvas/PauseSplash/WhiteBand/TextTitle/ButtonRestart",
+      "active": false,
+      "position": [0,000, -227,947, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMSelectionBase"
+      ]    },
+    {
+      "name": "Container",
+      "path": "UICamera/Canvas/PauseSplash/WhiteBand/TextTitle/ButtonRestart/Container",
+      "active": false,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "Background",
+      "path": "UICamera/Canvas/PauseSplash/WhiteBand/TextTitle/ButtonRestart/Container/Background",
+      "active": false,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "Image",
+        "MMTouchButton",
+        "LevelSelector",
+        "Selectable"
+      ]    },
+    {
+      "name": "Text",
+      "path": "UICamera/Canvas/PauseSplash/WhiteBand/TextTitle/ButtonRestart/Container/Text",
+      "active": false,
+      "position": [3,300, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "text": "RESTART LEVEL",
+      "scripts": [
+        "Text",
+        "Shadow"
+      ]    },
+    {
+      "name": "ButtonLevelSelection",
+      "path": "UICamera/Canvas/PauseSplash/WhiteBand/TextTitle/ButtonLevelSelection",
+      "active": false,
+      "position": [0,001, -334,915, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMSelectionBase"
+      ]    },
+    {
+      "name": "Container",
+      "path": "UICamera/Canvas/PauseSplash/WhiteBand/TextTitle/ButtonLevelSelection/Container",
+      "active": false,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "Background",
+      "path": "UICamera/Canvas/PauseSplash/WhiteBand/TextTitle/ButtonLevelSelection/Container/Background",
+      "active": false,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "Image",
+        "MMTouchButton",
+        "LevelSelector",
+        "Selectable"
+      ]    },
+    {
+      "name": "Text",
+      "path": "UICamera/Canvas/PauseSplash/WhiteBand/TextTitle/ButtonLevelSelection/Container/Text",
+      "active": false,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "text": "BACK TO LEVEL SELECTION",
+      "scripts": [
+        "Text",
+        "Shadow"
+      ]    },
+    {
+      "name": "MMFlash",
+      "path": "UICamera/Canvas/MMFlash",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "Image",
+        "MMFlash"
+      ]    },
+    {
+      "name": "Fader",
+      "path": "UICamera/Canvas/Fader",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "Image",
+        "MMFader"
+      ]    },
+    {
+      "name": "MMFaderRound",
+      "path": "UICamera/Canvas/MMFaderRound",
+      "active": true,
+      "position": [0,000, 0,000, 1544,400],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMFaderRound"
+      ]    },
+    {
+      "name": "FaderRoundMask",
+      "path": "UICamera/Canvas/MMFaderRound/FaderRoundMask",
+      "active": true,
+      "position": [-406,000, 167,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [2,000, 2,000, 2,000],
+      "scripts": [
+        "Image"
+      ]    },
+    {
+      "name": "FaderRoundBackground",
+      "path": "UICamera/Canvas/MMFaderRound/FaderRoundBackground",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "Image"
+      ]    },
+    {
+      "name": "EventSystem",
+      "path": "UICamera/EventSystem",
+      "active": true,
+      "position": [44,000, -26,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "EventSystem",
+        "StandaloneInputModule"
+      ]    },
+    {
+      "name": "Player1_Jovan",
+      "path": "Player1_Jovan",
+      "active": true,
+      "position": [-2,000, -2,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,640, 0,640, 0,640],
+      "scripts": [
+        "CorgiController",
+        "CharacterLevelBounds",
+        "Character",
+        "CharacterHorizontalMovement",
+        "CharacterJump",
+        "CharacterButtonActivation"
+      ]    },
+    {
+      "name": "Player2_Tia",
+      "path": "Player2_Tia",
+      "active": true,
+      "position": [1,817, -2,541, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,725, 0,706, 0,556],
+      "scripts": [
+        "CorgiController",
+        "CharacterLevelBounds",
+        "Character",
+        "CharacterHorizontalMovement",
+        "CharacterJump",
+        "CharacterButtonActivation"
+      ]    },
+    {
+      "name": "Model",
+      "path": "Player2_Tia/Model",
+      "active": true,
+      "position": [-0,082, 0,037, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,991, 1,018, 1,292]
+    },
+    {
+      "name": "Bedroom_1_NoDoor_0",
+      "path": "Bedroom_1_NoDoor_0",
+      "active": true,
+      "position": [-0,021, 0,414, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,179, 1,179, 1,179]
+    },
+    {
+      "name": "Clue_Note",
+      "path": "Clue_Note",
+      "active": true,
+      "position": [4,568, -1,745, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 0,000],
+      "scripts": [
+        "DialogueZone"
+      ]    },
+    {
+      "name": "Clue_Bed",
+      "path": "Clue_Bed",
+      "active": true,
+      "position": [-5,432, -2,745, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 0,000],
+      "scripts": [
+        "DialogueZone"
+      ]    },
+    {
+      "name": "Clue_Laptop",
+      "path": "Clue_Laptop",
+      "active": true,
+      "position": [5,150, -0,745, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 0,000],
+      "scripts": [
+        "DialogueZone"
+      ]    },
+    {
+      "name": "InputManager_Player2",
+      "path": "InputManager_Player2",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "InputManager"
+      ]    },
+    {
+      "name": "ClueCounter",
+      "path": "ClueCounter",
+      "active": true,
+      "position": [-0,295, 0,296, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "ClueSystemManager",
+      "path": "ClueSystemManager",
+      "active": true,
+      "position": [0,660, 0,788, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "DualClueManager"
+      ]    },
+    {
+      "name": "LaptopScreenCanvas",
+      "path": "LaptopScreenCanvas",
+      "active": true,
+      "position": [531,500, 299,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "CanvasScaler",
+        "GraphicRaycaster"
+      ]    },
+    {
+      "name": "LaptopScreenImage",
+      "path": "LaptopScreenCanvas/LaptopScreenImage",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,620, 0,520, 1,000],
+      "scripts": [
+        "Image",
+        "CloseOnKeyPress"
+      ]    }
+  ]
+}

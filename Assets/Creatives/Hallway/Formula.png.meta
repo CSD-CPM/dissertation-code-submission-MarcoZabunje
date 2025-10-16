@@ -1,0 +1,2712 @@
+fileFormatVersion: 2
+guid: 8d41666142e3a5d43963e617cb25f148
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2394319016991634728
+    second: Formula_0
+  - first:
+      213: 4108463258398106549
+    second: Formula_1
+  - first:
+      213: 9124143920960265768
+    second: Formula_2
+  - first:
+      213: 746152538959843458
+    second: Formula_3
+  - first:
+      213: -8459700608892597345
+    second: Formula_4
+  - first:
+      213: -6416391856096909285
+    second: Formula_5
+  - first:
+      213: -5537776035180526546
+    second: Formula_6
+  - first:
+      213: -5485369119184086602
+    second: Formula_7
+  - first:
+      213: -4021171080871091817
+    second: Formula_8
+  - first:
+      213: 8041361483083705765
+    second: Formula_9
+  - first:
+      213: -193254516814485641
+    second: Formula_10
+  - first:
+      213: 7616342023289146825
+    second: Formula_11
+  - first:
+      213: 318469715913606669
+    second: Formula_12
+  - first:
+      213: -6680652223300933548
+    second: Formula_13
+  - first:
+      213: -3201940746635982171
+    second: Formula_14
+  - first:
+      213: -6034593572955496470
+    second: Formula_15
+  - first:
+      213: -6302819772089000287
+    second: Formula_16
+  - first:
+      213: -3014037975547377480
+    second: Formula_17
+  - first:
+      213: 5565579738850691052
+    second: Formula_18
+  - first:
+      213: -2324215921303317408
+    second: Formula_19
+  - first:
+      213: 5890317201236889268
+    second: Formula_20
+  - first:
+      213: 7460016547241228633
+    second: Formula_21
+  - first:
+      213: -9002901733780696793
+    second: Formula_22
+  - first:
+      213: 8413796110449976923
+    second: Formula_23
+  - first:
+      213: 7043160405336524448
+    second: Formula_24
+  - first:
+      213: 2945516837156496481
+    second: Formula_25
+  - first:
+      213: -6987593289945999269
+    second: Formula_26
+  - first:
+      213: 7564674695300106673
+    second: Formula_27
+  - first:
+      213: 2138848178309899646
+    second: Formula_28
+  - first:
+      213: 8575394889542793919
+    second: Formula_29
+  - first:
+      213: 1511474147241506630
+    second: Formula_30
+  - first:
+      213: -1284726157745160135
+    second: Formula_31
+  - first:
+      213: -9115135557866834038
+    second: Formula_32
+  - first:
+      213: -5800121368405920713
+    second: Formula_33
+  - first:
+      213: 9057709719431102753
+    second: Formula_34
+  - first:
+      213: -1517855775137452175
+    second: Formula_35
+  - first:
+      213: -322566342397604098
+    second: Formula_36
+  - first:
+      213: -8977155136455322557
+    second: Formula_37
+  - first:
+      213: 3032963129818374040
+    second: Formula_38
+  - first:
+      213: -8441458202889288343
+    second: Formula_39
+  - first:
+      213: 8237506397615003375
+    second: Formula_40
+  - first:
+      213: -2555517442904219553
+    second: Formula_41
+  - first:
+      213: 4476995493151076805
+    second: Formula_42
+  - first:
+      213: -6611284764503333377
+    second: Formula_43
+  - first:
+      213: -7622348681949709127
+    second: Formula_44
+  - first:
+      213: 1230533976556844971
+    second: Formula_45
+  - first:
+      213: 8100530999502970551
+    second: Formula_46
+  - first:
+      213: -3876885423176235927
+    second: Formula_47
+  - first:
+      213: -2134673656286348899
+    second: Formula_48
+  - first:
+      213: 6311370023740936119
+    second: Formula_49
+  - first:
+      213: -6951745494596563277
+    second: Formula_50
+  - first:
+      213: -7082199311749458717
+    second: Formula_51
+  - first:
+      213: -6542751314845899541
+    second: Formula_52
+  - first:
+      213: 7914971419168393400
+    second: Formula_53
+  - first:
+      213: 5760677264178680944
+    second: Formula_54
+  - first:
+      213: -2410691350706450723
+    second: Formula_55
+  - first:
+      213: -3743657170589813990
+    second: Formula_56
+  - first:
+      213: -3948394994369549041
+    second: Formula_57
+  - first:
+      213: -8474734393606113583
+    second: Formula_58
+  - first:
+      213: 6682570509188554344
+    second: Formula_59
+  - first:
+      213: 1152198634288600960
+    second: Formula_60
+  - first:
+      213: 5532264163487841300
+    second: Formula_61
+  - first:
+      213: 2851109133418643678
+    second: Formula_62
+  - first:
+      213: -7310123988257627872
+    second: Formula_63
+  - first:
+      213: 2627279970499255681
+    second: Formula_64
+  - first:
+      213: -1954932028596112357
+    second: Formula_65
+  - first:
+      213: -1107528261616447215
+    second: Formula_66
+  - first:
+      213: 2029096825539962153
+    second: Formula_67
+  - first:
+      213: 3334836305267163465
+    second: Formula_68
+  - first:
+      213: -9220982397812251826
+    second: Formula_69
+  - first:
+      213: -2467679076772067884
+    second: Formula_70
+  - first:
+      213: -8736316538401957267
+    second: Formula_71
+  - first:
+      213: -1671874760603925221
+    second: Formula_72
+  - first:
+      213: 5249547497494608710
+    second: Formula_73
+  - first:
+      213: 4406044164145255053
+    second: Formula_74
+  - first:
+      213: -1576019243746184736
+    second: Formula_75
+  - first:
+      213: -1848555594039142128
+    second: Formula_76
+  - first:
+      213: -4787825139610947421
+    second: Formula_77
+  - first:
+      213: 1146078504304662007
+    second: Formula_78
+  - first:
+      213: -5258919025274642769
+    second: Formula_79
+  - first:
+      213: 8608503869937389395
+    second: Formula_80
+  - first:
+      213: 7008730502313103237
+    second: Formula_81
+  - first:
+      213: -5905674934920165708
+    second: Formula_82
+  - first:
+      213: 3855616825129411287
+    second: Formula_83
+  - first:
+      213: 8417610772579345880
+    second: Formula_84
+  - first:
+      213: -6905676861019787990
+    second: Formula_85
+  - first:
+      213: -8151295028914704895
+    second: Formula_86
+  - first:
+      213: -8661754976721111598
+    second: Formula_87
+  - first:
+      213: 8793281256622959094
+    second: Formula_88
+  - first:
+      213: 243803767143279307
+    second: Formula_89
+  - first:
+      213: -6799657880599474880
+    second: Formula_90
+  - first:
+      213: 3650020597025660287
+    second: Formula_91
+  - first:
+      213: -7234174108836785762
+    second: Formula_92
+  - first:
+      213: 4641845084496060440
+    second: Formula_93
+  - first:
+      213: 6418473357278709683
+    second: Formula_94
+  - first:
+      213: 940067354640840826
+    second: Formula_95
+  - first:
+      213: 3504799119241837008
+    second: Formula_96
+  - first:
+      213: 7122454237755281391
+    second: Formula_97
+  - first:
+      213: -5080309547813561442
+    second: Formula_98
+  - first:
+      213: 6545477863978503141
+    second: Formula_99
+  - first:
+      213: 6487666854949312729
+    second: Formula_100
+  - first:
+      213: 4016439364356311801
+    second: Formula_101
+  - first:
+      213: 1773818158532582513
+    second: Formula_102
+  - first:
+      213: 8080987926277021200
+    second: Formula_103
+  - first:
+      213: 1425504724455051583
+    second: Formula_104
+  - first:
+      213: -8134636961755838279
+    second: Formula_105
+  - first:
+      213: 3596519767797680295
+    second: Formula_106
+  - first:
+      213: 2317983329878046854
+    second: Formula_107
+  - first:
+      213: -2369507183812493073
+    second: Formula_108
+  - first:
+      213: 3760116945151149047
+    second: Formula_109
+  - first:
+      213: -1874820367847926574
+    second: Formula_110
+  - first:
+      213: -3771983295545727127
+    second: Formula_111
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Formula_1
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 998
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b32091e091340930800000000000000
+      internalID: 4108463258398106549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Formula_2
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 966
+        width: 10
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 82e5068ed887f9e70800000000000000
+      internalID: 9124143920960265768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Formula_3
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 942
+        width: 10
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28015f8e7cdda5a00800000000000000
+      internalID: 746152538959843458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Formula_4
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 854
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9b0dcc1e1b199a80800000000000000
+      internalID: -8459700608892597345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Formula_5
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 990
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1862a53a9564f6a0800000000000000
+      internalID: -6416391856096909285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Formula_6
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 894
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e24c461590ed523b0800000000000000
+      internalID: -5537776035180526546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Formula_7
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 864
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b9922d49dd00e3b0800000000000000
+      internalID: -5485369119184086602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Formula_8
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 846
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 791ea9ff43ee138c0800000000000000
+      internalID: -4021171080871091817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Formula_9
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 824
+        width: 8
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ad66b5f9a7a89f60800000000000000
+      internalID: 8041361483083705765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Formula_10
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 800
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 77768067a0c615df0800000000000000
+      internalID: -193254516814485641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Formula_11
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 784
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9cd870297bea2b960800000000000000
+      internalID: 7616342023289146825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Formula_12
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 779
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d0600c0f48e6b6400800000000000000
+      internalID: 318469715913606669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Formula_13
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 750
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4586932d23e8943a0800000000000000
+      internalID: -6680652223300933548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Formula_14
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 934
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5aac9e40bdb6093d0800000000000000
+      internalID: -3201940746635982171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Formula_15
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 902
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aefd1283e11d04ca0800000000000000
+      internalID: -6034593572955496470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Formula_16
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 790
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ae9351afc2e788a0800000000000000
+      internalID: -6302819772089000287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Formula_17
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 766
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b806f72e6cfb26d0800000000000000
+      internalID: -3014037975547377480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Formula_18
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 774
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce78e47e849ec3d40800000000000000
+      internalID: 5565579738850691052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Formula_19
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 744
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 064986d0fe9bebfd0800000000000000
+      internalID: -2324215921303317408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Formula_26
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 1008
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b589dd5bce4170f90800000000000000
+      internalID: -6987593289945999269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Formula_27
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 1000
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b9cfb65e8f1bf860800000000000000
+      internalID: 7564674695300106673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Formula_28
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 990
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e7527a80617bead10800000000000000
+      internalID: 2138848178309899646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Formula_29
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 976
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fbaf5e7b73ce10770800000000000000
+      internalID: 8575394889542793919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Formula_30
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 968
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 64734819ab5d9f410800000000000000
+      internalID: 1511474147241506630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Formula_31
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 960
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93082f5cd5cbb2ee0800000000000000
+      internalID: -1284726157745160135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Formula_32
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 952
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a87b0d11188808180800000000000000
+      internalID: -9115135557866834038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Formula_33
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 944
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 73433068854d18fa0800000000000000
+      internalID: -5800121368405920713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Formula_34
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 934
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1214b41000373bd70800000000000000
+      internalID: 9057709719431102753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Formula_35
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 872
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 17f28a6e63e7feae0800000000000000
+      internalID: -1517855775137452175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Formula_36
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 864
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: efec4e0ee93068bf0800000000000000
+      internalID: -322566342397604098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Formula_37
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 824
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 344d10667fcba6380800000000000000
+      internalID: -8977155136455322557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Formula_38
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 768
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 89f5ea1b5ef371a20800000000000000
+      internalID: 3032963129818374040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Formula_39
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 758
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9650a7e3d7ae9da80800000000000000
+      internalID: -8441458202889288343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Formula_40
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 743
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe699d8ac60815270800000000000000
+      internalID: 8237506397615003375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Formula_41
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 858
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f502166ec6af88cd0800000000000000
+      internalID: -2555517442904219553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Formula_43
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 980
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff5a3d6e88fff34a0800000000000000
+      internalID: -6611284764503333377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Formula_44
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 975
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9bc783a324af73690800000000000000
+      internalID: -7622348681949709127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Formula_45
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 959
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba738bcc12cb31110800000000000000
+      internalID: 1230533976556844971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Formula_46
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 943
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7be1a6d860eda6070800000000000000
+      internalID: 8100530999502970551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Formula_47
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 895
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 964c0bc8f39823ac0800000000000000
+      internalID: -3876885423176235927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Formula_48
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 877
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d99faad9e9d1062e0800000000000000
+      internalID: -2134673656286348899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Formula_49
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 871
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7bf8027f89d769750800000000000000
+      internalID: 6311370023740936119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Formula_50
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 863
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3be46a9fd40768f90800000000000000
+      internalID: -6951745494596563277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Formula_51
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 847
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e458a2cf39f6bd90800000000000000
+      internalID: -7082199311749458717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Formula_52
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 797
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be4e3e8185a7335a0800000000000000
+      internalID: -6542751314845899541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Formula_53
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 774
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b8c6e60290a7dd60800000000000000
+      internalID: 7914971419168393400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Formula_54
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 767
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0741a0d437902ff40800000000000000
+      internalID: 5760677264178680944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Formula_55
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 759
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dde090a2df08b8ed0800000000000000
+      internalID: -2410691350706450723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Formula_56
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 743
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a13762a53abdb0cc0800000000000000
+      internalID: -3743657170589813990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Formula_58
+      rect:
+        serializedVersion: 2
+        x: 1087
+        y: 976
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d6725758f1b36a80800000000000000
+      internalID: -8474734393606113583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Formula_59
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 962
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 86e5faae8724dbc50800000000000000
+      internalID: 6682570509188554344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Formula_60
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 874
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0875673ad8e6dff00800000000000000
+      internalID: 1152198634288600960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Formula_61
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 850
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 41cf05c02fc86cc40800000000000000
+      internalID: 5532264163487841300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Formula_62
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 710
+        width: 10
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed04a49a6ac219720800000000000000
+      internalID: 2851109133418643678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Formula_63
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 734
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 021a7df96f83d8a90800000000000000
+      internalID: -7310123988257627872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Formula_64
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 702
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 18d5b179639f57420800000000000000
+      internalID: 2627279970499255681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Formula_65
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 692
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b14be7b7dafaed4e0800000000000000
+      internalID: -1954932028596112357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Formula_66
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 699
+        width: 28
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 11155abf9e441a0f0800000000000000
+      internalID: -1107528261616447215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Formula_67
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 680
+        width: 7
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 925ae2defccc82c10800000000000000
+      internalID: 2029096825539962153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Formula_68
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 707
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 941868f63f7b74e20800000000000000
+      internalID: 3334836305267163465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Formula_69
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 735
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4365423d5d780080800000000000000
+      internalID: -9220982397812251826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Formula_70
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 727
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d5465934fa01cdd0800000000000000
+      internalID: -2467679076772067884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Formula_71
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 717
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d6a5e23356e52c680800000000000000
+      internalID: -8736316538401957267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Formula_72
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 701
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b15034163ce4cc8e0800000000000000
+      internalID: -1671874760603925221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Formula_73
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 693
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 64bf4bbb2a32ad840800000000000000
+      internalID: 5249547497494608710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Formula_74
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 680
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d829f84b2d9652d30800000000000000
+      internalID: 4406044164145255053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Formula_75
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 687
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e1345119dad02ae0800000000000000
+      internalID: -1576019243746184736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Formula_76
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 662
+        width: 8
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0195cb53b7c9856e0800000000000000
+      internalID: -1848555594039142128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Formula_77
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 664
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a0fdca076a3e8db0800000000000000
+      internalID: -4787825139610947421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Formula_78
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 679
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f55ac5d350b7ef00800000000000000
+      internalID: 1146078504304662007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Formula_79
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 667
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fae16fb62019407b0800000000000000
+      internalID: -5258919025274642769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Formula_80
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 671
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35f813fe8ac877770800000000000000
+      internalID: 8608503869937389395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Formula_81
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 648
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58f41dc0243044160800000000000000
+      internalID: 7008730502313103237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Formula_82
+      rect:
+        serializedVersion: 2
+        x: 993
+        y: 651
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b6c721bfe3da0ea0800000000000000
+      internalID: -5905674934920165708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Formula_83
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 645
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d2abd31317e18530800000000000000
+      internalID: 3855616825129411287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Formula_84
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 638
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d5e715366c51d470800000000000000
+      internalID: 8417610772579345880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Formula_86
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 633
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10ea12ecb58c0ee80800000000000000
+      internalID: -8151295028914704895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Formula_87
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 622
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d5f0199db34bc780800000000000000
+      internalID: -8661754976721111598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Formula_88
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 606
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f9ac1fc6b2080a70800000000000000
+      internalID: 8793281256622959094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Formula_91
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 584
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7dd294f46a77a230800000000000000
+      internalID: 3650020597025660287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Formula_92
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 587
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e91947fe9fc0b9b90800000000000000
+      internalID: -7234174108836785762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Formula_93
+      rect:
+        serializedVersion: 2
+        x: 1087
+        y: 555
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 810e7c3c2852b6040800000000000000
+      internalID: 4641845084496060440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Formula_94
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 542
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b708ec038ff21950800000000000000
+      internalID: 6418473357278709683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Formula_95
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 544
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a78fe42474acb0d00800000000000000
+      internalID: 940067354640840826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Formula_96
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 534
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d9f28fca3c83a030800000000000000
+      internalID: 3504799119241837008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Formula_97
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 533
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fef0162946a08d260800000000000000
+      internalID: 7122454237755281391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Formula_98
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 528
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e9b1c85026d1f79b0800000000000000
+      internalID: -5080309547813561442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Formula_99
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 534
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5eb0f97107536da50800000000000000
+      internalID: 6545477863978503141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Formula_100
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 527
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d85456a1a2d80a50800000000000000
+      internalID: 6487666854949312729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Formula_102
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 520
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 17cd873973edd9810800000000000000
+      internalID: 1773818158532582513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Formula_103
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 520
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 01e56fb34bf652070800000000000000
+      internalID: 8080987926277021200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Formula_105
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 487
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b8c7cd48c6fb1f80800000000000000
+      internalID: -8134636961755838279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Formula_106
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 480
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a840437ca769e130800000000000000
+      internalID: 3596519767797680295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Formula_108
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 467
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe0ce1045c1dd1fd0800000000000000
+      internalID: -2369507183812493073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Formula_109
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 10
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f349ad807e9e2430800000000000000
+      internalID: 3760116945151149047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Formula_110
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 5
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d4d1c40fcc4bf5e0800000000000000
+      internalID: -1874820367847926574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Formula_111
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 0
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9672a427d2937abc0800000000000000
+      internalID: -3771983295545727127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 3c7e8f0ace99bcf448f6fdeb0d7ccab6
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Formula_0: -2394319016991634728
+      Formula_1: 4108463258398106549
+      Formula_10: -193254516814485641
+      Formula_100: 6487666854949312729
+      Formula_101: 4016439364356311801
+      Formula_102: 1773818158532582513
+      Formula_103: 8080987926277021200
+      Formula_104: 1425504724455051583
+      Formula_105: -8134636961755838279
+      Formula_106: 3596519767797680295
+      Formula_107: 2317983329878046854
+      Formula_108: -2369507183812493073
+      Formula_109: 3760116945151149047
+      Formula_11: 7616342023289146825
+      Formula_110: -1874820367847926574
+      Formula_111: -3771983295545727127
+      Formula_12: 318469715913606669
+      Formula_13: -6680652223300933548
+      Formula_14: -3201940746635982171
+      Formula_15: -6034593572955496470
+      Formula_16: -6302819772089000287
+      Formula_17: -3014037975547377480
+      Formula_18: 5565579738850691052
+      Formula_19: -2324215921303317408
+      Formula_2: 9124143920960265768
+      Formula_20: 5890317201236889268
+      Formula_21: 7460016547241228633
+      Formula_22: -9002901733780696793
+      Formula_23: 8413796110449976923
+      Formula_24: 7043160405336524448
+      Formula_25: 2945516837156496481
+      Formula_26: -6987593289945999269
+      Formula_27: 7564674695300106673
+      Formula_28: 2138848178309899646
+      Formula_29: 8575394889542793919
+      Formula_3: 746152538959843458
+      Formula_30: 1511474147241506630
+      Formula_31: -1284726157745160135
+      Formula_32: -9115135557866834038
+      Formula_33: -5800121368405920713
+      Formula_34: 9057709719431102753
+      Formula_35: -1517855775137452175
+      Formula_36: -322566342397604098
+      Formula_37: -8977155136455322557
+      Formula_38: 3032963129818374040
+      Formula_39: -8441458202889288343
+      Formula_4: -8459700608892597345
+      Formula_40: 8237506397615003375
+      Formula_41: -2555517442904219553
+      Formula_42: 4476995493151076805
+      Formula_43: -6611284764503333377
+      Formula_44: -7622348681949709127
+      Formula_45: 1230533976556844971
+      Formula_46: 8100530999502970551
+      Formula_47: -3876885423176235927
+      Formula_48: -2134673656286348899
+      Formula_49: 6311370023740936119
+      Formula_5: -6416391856096909285
+      Formula_50: -6951745494596563277
+      Formula_51: -7082199311749458717
+      Formula_52: -6542751314845899541
+      Formula_53: 7914971419168393400
+      Formula_54: 5760677264178680944
+      Formula_55: -2410691350706450723
+      Formula_56: -3743657170589813990
+      Formula_57: -3948394994369549041
+      Formula_58: -8474734393606113583
+      Formula_59: 6682570509188554344
+      Formula_6: -5537776035180526546
+      Formula_60: 1152198634288600960
+      Formula_61: 5532264163487841300
+      Formula_62: 2851109133418643678
+      Formula_63: -7310123988257627872
+      Formula_64: 2627279970499255681
+      Formula_65: -1954932028596112357
+      Formula_66: -1107528261616447215
+      Formula_67: 2029096825539962153
+      Formula_68: 3334836305267163465
+      Formula_69: -9220982397812251826
+      Formula_7: -5485369119184086602
+      Formula_70: -2467679076772067884
+      Formula_71: -8736316538401957267
+      Formula_72: -1671874760603925221
+      Formula_73: 5249547497494608710
+      Formula_74: 4406044164145255053
+      Formula_75: -1576019243746184736
+      Formula_76: -1848555594039142128
+      Formula_77: -4787825139610947421
+      Formula_78: 1146078504304662007
+      Formula_79: -5258919025274642769
+      Formula_8: -4021171080871091817
+      Formula_80: 8608503869937389395
+      Formula_81: 7008730502313103237
+      Formula_82: -5905674934920165708
+      Formula_83: 3855616825129411287
+      Formula_84: 8417610772579345880
+      Formula_85: -6905676861019787990
+      Formula_86: -8151295028914704895
+      Formula_87: -8661754976721111598
+      Formula_88: 8793281256622959094
+      Formula_89: 243803767143279307
+      Formula_9: 8041361483083705765
+      Formula_90: -6799657880599474880
+      Formula_91: 3650020597025660287
+      Formula_92: -7234174108836785762
+      Formula_93: 4641845084496060440
+      Formula_94: 6418473357278709683
+      Formula_95: 940067354640840826
+      Formula_96: 3504799119241837008
+      Formula_97: 7122454237755281391
+      Formula_98: -5080309547813561442
+      Formula_99: 6545477863978503141
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,2884 @@
+{
+  "version": "1.0",
+  "sceneName": "Level3_Platform",
+  "exportTimestamp": "2025-10-14 07.28.05",
+  "gameObjects": [
+    {
+      "name": "Corgi2DPostProcessingVolume Variant",
+      "path": "Corgi2DPostProcessingVolume Variant",
+      "active": true,
+      "position": [-21,900, 3,769, 0,250],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [24,210, 81,500, 25,650],
+      "scripts": [
+        "PostProcessVolume",
+        "MMBloomShaker",
+        "MMChromaticAberrationShaker",
+        "MMColorGradingShaker",
+        "MMLensDistortionShaker",
+        "MMVignetteShaker"
+      ]    },
+    {
+      "name": "Player1_Jovan",
+      "path": "Player1_Jovan",
+      "active": true,
+      "position": [-69,210, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,250, 0,250, 1,000],
+      "scripts": [
+        "CorgiController",
+        "CharacterLevelBounds",
+        "Character",
+        "CharacterHorizontalMovement",
+        "CharacterJump",
+        "CharacterButtonActivation",
+        "CharacterLadder",
+        "Health",
+        "MMHealthBar"
+      ]    },
+    {
+      "name": "Model",
+      "path": "Player1_Jovan/Model",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "Player2_Tia",
+      "path": "Player2_Tia",
+      "active": true,
+      "position": [-66,460, 0,050, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,300, 0,300, 1,000],
+      "scripts": [
+        "CorgiController",
+        "CharacterLevelBounds",
+        "Character",
+        "CharacterHorizontalMovement",
+        "CharacterJump",
+        "CharacterButtonActivation",
+        "Health",
+        "CharacterCrouch",
+        "CharacterDash",
+        "CharacterDive",
+        "CharacterDangling",
+        "CharacterRun",
+        "CharacterJetpack",
+        "CharacterLookUp",
+        "CharacterGrip",
+        "CharacterWallClinging",
+        "CharacterWalljump",
+        "CharacterLadder",
+        "CharacterPause",
+        "CharacterHandleWeapon",
+        "MMHealthBar"
+      ]    },
+    {
+      "name": "Model",
+      "path": "Player2_Tia/Model",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "InputManager",
+      "path": "InputManager",
+      "active": true,
+      "position": [32,055, -28,415, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "InputManager"
+      ]    },
+    {
+      "name": "InputManager_Player2",
+      "path": "InputManager_Player2",
+      "active": true,
+      "position": [32,055, -28,415, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "InputManager"
+      ]    },
+    {
+      "name": "CinemachineCamera",
+      "path": "CinemachineCamera",
+      "active": true,
+      "position": [-65,088, 5,222, -10,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "CinemachineCamera",
+        "CinemachineFollow",
+        "CinemachineConfiner2D"
+      ]    },
+    {
+      "name": "CameraTarget",
+      "path": "CameraTarget",
+      "active": true,
+      "position": [-67,468, 0,032, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "CinemachineTargetGroup"
+      ]    },
+    {
+      "name": "RegularCamera Variant",
+      "path": "RegularCamera Variant",
+      "active": true,
+      "position": [-65,088, 5,222, -10,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "CameraController",
+        "CinemachineBrain",
+        "PostProcessLayer"
+      ]    },
+    {
+      "name": "lava-background",
+      "path": "lava-background",
+      "active": true,
+      "position": [59,955, 45,587, 20,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [8,002, 6,636, 1,000],
+      "scripts": [
+        "LevelBackground"
+      ]    },
+    {
+      "name": "Level",
+      "path": "Level",
+      "active": true,
+      "position": [4,396, 15,088, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "LevelStart",
+      "path": "Level/LevelStart",
+      "active": true,
+      "position": [-74,340, -14,100, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "CheckPoint"
+      ]    },
+    {
+      "name": "Platforms",
+      "path": "Level/Platforms",
+      "active": true,
+      "position": [0,980, 2,959, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "LavaPlatform1",
+      "path": "Level/Platforms/LavaPlatform1",
+      "active": true,
+      "position": [-159,900, 21,300, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "LavaPlatform1T",
+      "path": "Level/Platforms/LavaPlatform1T",
+      "active": true,
+      "position": [57,550, 6,500, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "LavaPlatform2",
+      "path": "Level/Platforms/LavaPlatform2",
+      "active": true,
+      "position": [-159,300, 29,800, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "LavaElevator",
+      "path": "Level/Platforms/LavaElevator",
+      "active": true,
+      "position": [127,570, 75,450, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,700, 1,000, 1,000],
+      "scripts": [
+        "MovingPlatform"
+      ]    },
+    {
+      "name": "LavaPlatform1 (2)",
+      "path": "Level/Platforms/LavaElevator/LavaPlatform1 (2)",
+      "active": true,
+      "position": [-5,258, 0,312, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,550, 0,463, 1,000]
+    },
+    {
+      "name": "LavaPlatform1 (3)",
+      "path": "Level/Platforms/LavaElevator/LavaPlatform1 (3)",
+      "active": true,
+      "position": [4,910, 0,312, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,550, 0,463, 1,000]
+    },
+    {
+      "name": "LavaPlatform1 (1)",
+      "path": "Level/Platforms/LavaPlatform1 (1)",
+      "active": true,
+      "position": [111,000, 45,400, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "LavaPlatform2 (1)",
+      "path": "Level/Platforms/LavaPlatform2 (1)",
+      "active": true,
+      "position": [107,940, 46,514, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "LavaPlatform3",
+      "path": "Level/Platforms/LavaPlatform3",
+      "active": false,
+      "position": [-48,040, -3,210, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "LavaPlatform6",
+      "path": "Level/Platforms/LavaPlatform6",
+      "active": false,
+      "position": [-34,980, -15,320, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [-1,000, 1,000, 1,000]
+    },
+    {
+      "name": "LavaPlatform7",
+      "path": "Level/Platforms/LavaPlatform7",
+      "active": true,
+      "position": [-200,070, 115,090, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "LavaPlatform7 (1)",
+      "path": "Level/Platforms/LavaPlatform7 (1)",
+      "active": true,
+      "position": [61,395, 1,476, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "PressurePadFreeze"
+      ]    },
+    {
+      "name": "LavaPlatform7 (2)",
+      "path": "Level/Platforms/LavaPlatform7 (2)",
+      "active": true,
+      "position": [60,852, 37,817, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,355, 0,257, 1,000],
+      "scripts": [
+        "PressurePadFreeze"
+      ]    },
+    {
+      "name": "LavaPlatform8",
+      "path": "Level/Platforms/LavaPlatform8",
+      "active": true,
+      "position": [-70,640, -20,330, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,583, 1,000, 1,000]
+    },
+    {
+      "name": "LavaPlatform10",
+      "path": "Level/Platforms/LavaPlatform10",
+      "active": true,
+      "position": [-169,500, 3,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "LavaPlatform10 (1)",
+      "path": "Level/Platforms/LavaPlatform10 (1)",
+      "active": true,
+      "position": [102,370, 11,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "LavaPlatformL",
+      "path": "Level/Platforms/LavaPlatformL",
+      "active": true,
+      "position": [53,416, 22,480, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,265, 1,000, 1,000]
+    },
+    {
+      "name": "LavaPlatform12",
+      "path": "Level/Platforms/LavaPlatform12",
+      "active": true,
+      "position": [-78,340, -14,170, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "LavaPlatform13",
+      "path": "Level/Platforms/LavaPlatform13",
+      "active": true,
+      "position": [-228,210, 115,230, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "LavaPlatform13 (1)",
+      "path": "Level/Platforms/LavaPlatform13 (1)",
+      "active": true,
+      "position": [27,145, 1,598, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,112, 1,000, 1,000],
+      "scripts": [
+        "PressurePadFreeze"
+      ]    },
+    {
+      "name": "LavaPlatform15",
+      "path": "Level/Platforms/LavaPlatform15",
+      "active": true,
+      "position": [92,890, 42,980, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "LavaPlatform15 (1)",
+      "path": "Level/Platforms/LavaPlatform15 (1)",
+      "active": true,
+      "position": [87,400, 4,480, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "LavaPlatform16",
+      "path": "Level/Platforms/LavaPlatform16",
+      "active": true,
+      "position": [-159,600, 13,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "LavaPlatform16 (1)",
+      "path": "Level/Platforms/LavaPlatform16 (1)",
+      "active": true,
+      "position": [134,900, 24,200, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "LavaPlatform18",
+      "path": "Level/Platforms/LavaPlatform18",
+      "active": true,
+      "position": [-41,780, 43,600, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "LavaPlatform20",
+      "path": "Level/Platforms/LavaPlatform20",
+      "active": true,
+      "position": [-160,000, -51,500, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "LavaPlatform21",
+      "path": "Level/Platforms/LavaPlatform21",
+      "active": true,
+      "position": [-220,900, 119,900, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [-1,000, 1,000, 1,000]
+    },
+    {
+      "name": "LavaPlatform22",
+      "path": "Level/Platforms/LavaPlatform22",
+      "active": true,
+      "position": [143,000, 29,400, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [-1,000, 1,000, 1,000]
+    },
+    {
+      "name": "LavaPlatform23",
+      "path": "Level/Platforms/LavaPlatform23",
+      "active": true,
+      "position": [-157,900, -6,200, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [-1,000, 1,000, 1,000]
+    },
+    {
+      "name": "LavaPlatform24",
+      "path": "Level/Platforms/LavaPlatform24",
+      "active": true,
+      "position": [-158,300, -14,500, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [-1,000, 1,000, 1,000]
+    },
+    {
+      "name": "LavaPlatform25",
+      "path": "Level/Platforms/LavaPlatform25",
+      "active": true,
+      "position": [-159,700, 60,300, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [-1,000, 1,000, 1,000]
+    },
+    {
+      "name": "LavaPlatform25 (1)",
+      "path": "Level/Platforms/LavaPlatform25 (1)",
+      "active": true,
+      "position": [117,410, 47,830, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [-1,000, 1,000, 1,000]
+    },
+    {
+      "name": "LavaPlatform26",
+      "path": "Level/Platforms/LavaPlatform26",
+      "active": true,
+      "position": [-205,290, 116,870, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "LavaPlatform30",
+      "path": "Level/Platforms/LavaPlatform30",
+      "active": true,
+      "position": [66,740, 5,330, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [-1,000, 1,000, 1,000]
+    },
+    {
+      "name": "LavaPlatform27 (1)",
+      "path": "Level/Platforms/LavaPlatform27 (1)",
+      "active": true,
+      "position": [-50,500, -8,530, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [-0,313, 0,313, 0,313]
+    },
+    {
+      "name": "LavaPlatform28",
+      "path": "Level/Platforms/LavaPlatform28",
+      "active": true,
+      "position": [-54,430, -16,810, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [-1,000, 1,000, 1,000]
+    },
+    {
+      "name": "LavaPlatform29",
+      "path": "Level/Platforms/LavaPlatform29",
+      "active": true,
+      "position": [-215,200, 105,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [-1,000, 1,000, 1,000]
+    },
+    {
+      "name": "LavaPlatform10",
+      "path": "Level/Platforms/LavaPlatform10",
+      "active": true,
+      "position": [4,251, 42,800, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "LavaPlatform16",
+      "path": "Level/Platforms/LavaPlatform16",
+      "active": true,
+      "position": [-44,530, -13,220, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "LavaPlatform14",
+      "path": "Level/Platforms/LavaPlatform14",
+      "active": true,
+      "position": [0,340, -1,450, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "LavaPlatform9",
+      "path": "Level/Platforms/LavaPlatform9",
+      "active": true,
+      "position": [-20,642, 43,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "LavaPlatform17",
+      "path": "Level/Platforms/LavaPlatform17",
+      "active": true,
+      "position": [-60,084, -6,810, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,263, 1,000, 1,000]
+    },
+    {
+      "name": "LavaPlatform32",
+      "path": "Level/Platforms/LavaPlatform32",
+      "active": false,
+      "position": [3,200, 11,900, 0,000],
+      "rotation": [0,000, 0,000, 90,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "Background",
+      "path": "Level/Background",
+      "active": true,
+      "position": [-30,392, -4,031, 5,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "ParallaxElement"
+      ]    },
+    {
+      "name": "lava-background_9",
+      "path": "Level/Background/lava-background_9",
+      "active": true,
+      "position": [73,062, 33,510, -5,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [3,322, 1,928, 1,000]
+    },
+    {
+      "name": "lava-background_1",
+      "path": "Level/Background/lava-background_1",
+      "active": true,
+      "position": [17,026, -18,897, -5,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [3,322, 1,928, 1,000]
+    },
+    {
+      "name": "lava-background_9",
+      "path": "Level/Background/lava-background_9",
+      "active": true,
+      "position": [97,675, -10,066, -5,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [3,322, 1,928, 1,000]
+    },
+    {
+      "name": "lava-background_11",
+      "path": "Level/Background/lava-background_11",
+      "active": true,
+      "position": [112,058, -18,743, -5,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [3,322, 1,928, 1,000]
+    },
+    {
+      "name": "lava-background_2",
+      "path": "Level/Background/lava-background_2",
+      "active": true,
+      "position": [47,485, 2,698, -5,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [3,322, 1,928, 1,000]
+    },
+    {
+      "name": "lava-background_3",
+      "path": "Level/Background/lava-background_3",
+      "active": true,
+      "position": [166,766, 3,200, -5,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [3,322, 1,928, 1,000]
+    },
+    {
+      "name": "lava-background_13",
+      "path": "Level/Background/lava-background_13",
+      "active": true,
+      "position": [73,427, -3,356, -5,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [3,322, 1,928, 1,000]
+    },
+    {
+      "name": "lava-background_4",
+      "path": "Level/Background/lava-background_4",
+      "active": true,
+      "position": [53,132, -0,888, -5,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [3,322, 1,928, 1,000]
+    },
+    {
+      "name": "lava-background_5",
+      "path": "Level/Background/lava-background_5",
+      "active": true,
+      "position": [-23,001, 2,043, -5,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [3,322, 1,928, 1,000]
+    },
+    {
+      "name": "lava-background_6",
+      "path": "Level/Background/lava-background_6",
+      "active": true,
+      "position": [-15,693, 2,698, -5,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [3,322, 1,928, 1,000]
+    },
+    {
+      "name": "lava-background_7",
+      "path": "Level/Background/lava-background_7",
+      "active": true,
+      "position": [-1,011, 2,216, -5,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [3,322, 1,928, 1,000]
+    },
+    {
+      "name": "lava-background_9",
+      "path": "Level/Background/lava-background_9",
+      "active": true,
+      "position": [37,055, -9,410, -5,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [3,322, 1,928, 1,000]
+    },
+    {
+      "name": "lava-background_10",
+      "path": "Level/Background/lava-background_10",
+      "active": true,
+      "position": [149,560, -23,640, -5,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [3,322, 1,928, 1,000]
+    },
+    {
+      "name": "lava-background_13",
+      "path": "Level/Background/lava-background_13",
+      "active": true,
+      "position": [105,581, 37,559, -5,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [3,322, 1,928, 1,000]
+    },
+    {
+      "name": "lava-background_8",
+      "path": "Level/Background/lava-background_8",
+      "active": true,
+      "position": [134,347, 2,276, -5,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [3,322, 1,928, 1,000]
+    },
+    {
+      "name": "LavaMistGenerator",
+      "path": "Level/LavaMistGenerator",
+      "active": true,
+      "position": [-8,149, -17,295, 3,000],
+      "rotation": [270,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMAutoDestroyParticleSystem"
+      ]    },
+    {
+      "name": "LavaSparksGenerator",
+      "path": "Level/LavaSparksGenerator",
+      "active": true,
+      "position": [-7,980, -14,731, 3,000],
+      "rotation": [270,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMAutoDestroyParticleSystem"
+      ]    },
+    {
+      "name": "LavaAshGenerator",
+      "path": "Level/LavaAshGenerator",
+      "active": true,
+      "position": [-8,020, 27,459, 3,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMAutoDestroyParticleSystem"
+      ]    },
+    {
+      "name": "Foreground",
+      "path": "Level/Foreground",
+      "active": true,
+      "position": [-20,398, 3,859, -2,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "ParallaxElement"
+      ]    },
+    {
+      "name": "lava-background_12",
+      "path": "Level/Foreground/lava-background_12",
+      "active": true,
+      "position": [0,510, -30,400, 2,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "lava-background_13",
+      "path": "Level/Foreground/lava-background_13",
+      "active": true,
+      "position": [15,380, -30,400, 2,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "lava-background_14",
+      "path": "Level/Foreground/lava-background_14",
+      "active": true,
+      "position": [34,500, -30,700, 2,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "lava-background_15",
+      "path": "Level/Foreground/lava-background_15",
+      "active": true,
+      "position": [-13,930, -30,700, 2,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "lava-background_15 (1)",
+      "path": "Level/Foreground/lava-background_15 (1)",
+      "active": true,
+      "position": [-27,200, -31,300, 2,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "lava-background_15 (2)",
+      "path": "Level/Foreground/lava-background_15 (2)",
+      "active": true,
+      "position": [-37,700, -30,930, 2,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "LavaBridge",
+      "path": "LavaBridge",
+      "active": true,
+      "position": [-29,490, 14,640, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [-1,371, 1,000, 1,000],
+      "scripts": [
+        "MovingPlatform"
+      ]    },
+    {
+      "name": "LavaBridge2",
+      "path": "LavaBridge2",
+      "active": true,
+      "position": [-6,713, -4,790, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [-0,551, 0,762, 1,000],
+      "scripts": [
+        "MovingPlatform"
+      ]    },
+    {
+      "name": "LavaBridge3",
+      "path": "LavaBridge3",
+      "active": true,
+      "position": [73,100, 29,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [-0,551, 0,762, 1,000],
+      "scripts": [
+        "MovingPlatform"
+      ]    },
+    {
+      "name": "LavaBridge4",
+      "path": "LavaBridge4",
+      "active": true,
+      "position": [83,230, 57,510, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [-0,551, 0,762, 1,000],
+      "scripts": [
+        "MovingPlatform"
+      ]    },
+    {
+      "name": "LavaBridge5",
+      "path": "LavaBridge5",
+      "active": true,
+      "position": [128,600, 30,800, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [-0,551, 0,762, 1,000],
+      "scripts": [
+        "MovingPlatform"
+      ]    },
+    {
+      "name": "Level 1",
+      "path": "Level 1",
+      "active": true,
+      "position": [218,100, 144,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "Particles",
+      "path": "Level 1/Particles",
+      "active": true,
+      "position": [-1,748, -14,193, 100,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "MistGenerator",
+      "path": "Level 1/Particles/MistGenerator",
+      "active": true,
+      "position": [5,034, -15,256, -97,000],
+      "rotation": [270,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMAutoDestroyParticleSystem"
+      ]    },
+    {
+      "name": "LightRaysGenerator",
+      "path": "Level 1/Particles/LightRaysGenerator",
+      "active": true,
+      "position": [6,084, -3,526, -97,000],
+      "rotation": [270,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMAutoDestroyParticleSystem"
+      ]    },
+    {
+      "name": "DialogueZones",
+      "path": "Level 1/DialogueZones",
+      "active": true,
+      "position": [37,943, -14,962, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "DialogueZone 3",
+      "path": "Level 1/DialogueZones/DialogueZone 3",
+      "active": true,
+      "position": [-34,498, -8,192, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "DialogueZone"
+      ]    },
+    {
+      "name": "DialogueZone 2",
+      "path": "Level 1/DialogueZones/DialogueZone 2",
+      "active": true,
+      "position": [-57,028, -8,402, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "DialogueZone"
+      ]    },
+    {
+      "name": "DialogueZone 1",
+      "path": "Level 1/DialogueZones/DialogueZone 1",
+      "active": true,
+      "position": [-48,418, 4,228, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "DialogueZone"
+      ]    },
+    {
+      "name": "DialogueZone 7",
+      "path": "Level 1/DialogueZones/DialogueZone 7",
+      "active": true,
+      "position": [-26,490, -1,370, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "DialogueZone"
+      ]    },
+    {
+      "name": "DialogueZone",
+      "path": "Level 1/DialogueZones/DialogueZone",
+      "active": true,
+      "position": [-58,458, 4,228, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "DialogueZone"
+      ]    },
+    {
+      "name": "DialogueZone 5",
+      "path": "Level 1/DialogueZones/DialogueZone 5",
+      "active": true,
+      "position": [-62,820, -0,560, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "DialogueZone"
+      ]    },
+    {
+      "name": "DialogueZone 8",
+      "path": "Level 1/DialogueZones/DialogueZone 8",
+      "active": true,
+      "position": [-9,380, 13,470, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "DialogueZone"
+      ]    },
+    {
+      "name": "DialogueZone 9",
+      "path": "Level 1/DialogueZones/DialogueZone 9",
+      "active": true,
+      "position": [-7,620, -7,240, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "DialogueZone"
+      ]    },
+    {
+      "name": "DialogueZone 10",
+      "path": "Level 1/DialogueZones/DialogueZone 10",
+      "active": true,
+      "position": [9,470, -9,020, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "DialogueZone"
+      ]    },
+    {
+      "name": "Background",
+      "path": "Level 1/Background",
+      "active": true,
+      "position": [-13,133, -15,691, 5,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "ParallaxElement"
+      ]    },
+    {
+      "name": "bg-background-mountain-1",
+      "path": "Level 1/Background/bg-background-mountain-1",
+      "active": true,
+      "position": [-4,870, -1,100, -2,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "bg-background-mountain-2",
+      "path": "Level 1/Background/bg-background-mountain-2",
+      "active": true,
+      "position": [24,413, -1,000, -2,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "bg-background-mountain-3",
+      "path": "Level 1/Background/bg-background-mountain-3",
+      "active": true,
+      "position": [57,160, -0,400, -2,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,195, 1,000, 1,000]
+    },
+    {
+      "name": "bg-background-mountain-4",
+      "path": "Level 1/Background/bg-background-mountain-4",
+      "active": true,
+      "position": [-52,400, -1,500, -2,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "ControlBoard",
+      "path": "Level 1/Background/ControlBoard",
+      "active": false,
+      "position": [-64,572, -5,184, -5,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "Platforms",
+      "path": "Level 1/Platforms",
+      "active": true,
+      "position": [-6,202, -12,145, 17,552],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "DialogueZone 6",
+      "path": "Level 1/Platforms/DialogueZone 6",
+      "active": true,
+      "position": [3,426, -1,977, -17,552],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "DialogueZone"
+      ]    },
+    {
+      "name": "RocketPlatform",
+      "path": "Level 1/Platforms/RocketPlatform",
+      "active": true,
+      "position": [39,500, 7,200, -17,550],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MovingPlatform"
+      ]    },
+    {
+      "name": "MovingPlatformReactor",
+      "path": "Level 1/Platforms/RocketPlatform/MovingPlatformReactor",
+      "active": true,
+      "position": [-1,120, -0,292, 1,000],
+      "rotation": [89,354, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "MovingPlatformReactor",
+      "path": "Level 1/Platforms/RocketPlatform/MovingPlatformReactor",
+      "active": true,
+      "position": [0,002, -0,279, 1,000],
+      "rotation": [89,354, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "MovingPlatformReactor",
+      "path": "Level 1/Platforms/RocketPlatform/MovingPlatformReactor",
+      "active": true,
+      "position": [1,195, -0,265, 1,000],
+      "rotation": [89,354, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "OneWayPlatform",
+      "path": "Level 1/Platforms/OneWayPlatform",
+      "active": true,
+      "position": [-24,421, -4,454, -17,552],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "Platform19",
+      "path": "Level 1/Platforms/Platform19",
+      "active": true,
+      "position": [-18,163, 0,127, -17,552],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "Platform16",
+      "path": "Level 1/Platforms/Platform16",
+      "active": true,
+      "position": [-19,665, -8,834, -17,552],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "Platform6",
+      "path": "Level 1/Platforms/Platform6",
+      "active": true,
+      "position": [-3,623, -6,003, -17,552],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "Platform20",
+      "path": "Level 1/Platforms/Platform20",
+      "active": true,
+      "position": [-9,199, -0,098, -17,552],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "Platform4",
+      "path": "Level 1/Platforms/Platform4",
+      "active": true,
+      "position": [-4,021, -11,764, -17,552],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "Platform5",
+      "path": "Level 1/Platforms/Platform5",
+      "active": true,
+      "position": [-85,500, -7,800, -17,500],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "ground",
+      "path": "Level 1/Platforms/ground",
+      "active": true,
+      "position": [-29,531, -11,499, -17,552],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "ground",
+      "path": "Level 1/Platforms/ground",
+      "active": true,
+      "position": [11,429, -11,499, -17,552],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "ground",
+      "path": "Level 1/Platforms/ground",
+      "active": true,
+      "position": [61,268, -11,499, -17,552],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,434, 1,000, 1,000]
+    },
+    {
+      "name": "Platform19",
+      "path": "Level 1/Platforms/Platform19",
+      "active": true,
+      "position": [-20,845, 2,238, -17,552],
+      "rotation": [0,000, 0,000, 270,000],
+      "scale": [0,409, -1,951, 1,000]
+    },
+    {
+      "name": "Platform7",
+      "path": "Level 1/Platforms/Platform7",
+      "active": true,
+      "position": [28,539, -5,824, -17,552],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "Platform19",
+      "path": "Level 1/Platforms/Platform19",
+      "active": true,
+      "position": [22,160, 3,410, -17,550],
+      "rotation": [0,000, 0,000, 90,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "Platform14",
+      "path": "Level 1/Platforms/Platform14",
+      "active": true,
+      "position": [18,660, 1,910, -17,550],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "Platform2",
+      "path": "Level 1/Platforms/Platform2",
+      "active": true,
+      "position": [16,389, -6,974, -17,552],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "ladder",
+      "path": "Level 1/Platforms/ladder",
+      "active": true,
+      "position": [-6,700, 40,200, -17,552],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "Ladder"
+      ]    },
+    {
+      "name": "ladderPlatform",
+      "path": "Level 1/Platforms/ladder/ladderPlatform",
+      "active": true,
+      "position": [-0,130, 5,013, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,600, 1,000, 1,000]
+    },
+    {
+      "name": "Platform1",
+      "path": "Level 1/Platforms/Platform1",
+      "active": true,
+      "position": [5,600, 17,800, -17,552],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MovingPlatform"
+      ]    },
+    {
+      "name": "Platform16",
+      "path": "Level 1/Platforms/Platform16",
+      "active": true,
+      "position": [14,670, 5,560, -17,550],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "Platform18",
+      "path": "Level 1/Platforms/Platform18",
+      "active": true,
+      "position": [22,989, 11,356, -17,552],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "Platform10",
+      "path": "Level 1/Platforms/Platform10",
+      "active": true,
+      "position": [-21,271, 5,111, -17,552],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "OneWayPlatform",
+      "path": "Level 1/Platforms/OneWayPlatform",
+      "active": true,
+      "position": [22,859, -9,864, -17,552],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "Platform20",
+      "path": "Level 1/Platforms/Platform20",
+      "active": true,
+      "position": [81,400, 67,100, -17,552],
+      "rotation": [0,000, 0,000, 90,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "Platform16",
+      "path": "Level 1/Platforms/Platform16",
+      "active": true,
+      "position": [50,494, -5,126, -17,552],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "Platform2",
+      "path": "Level 1/Platforms/Platform2",
+      "active": true,
+      "position": [53,160, 2,650, -17,552],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "Platform2",
+      "path": "Level 1/Platforms/Platform2",
+      "active": true,
+      "position": [35,669, 0,376, -17,552],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,417, 0,417, 0,417]
+    },
+    {
+      "name": "Platform5",
+      "path": "Level 1/Platforms/Platform5",
+      "active": true,
+      "position": [97,300, 72,300, -17,552],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [-2,019, 2,019, 2,019]
+    },
+    {
+      "name": "Platform17",
+      "path": "Level 1/Platforms/Platform17",
+      "active": true,
+      "position": [2,800, 42,100, -17,550],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "Platform24",
+      "path": "Level 1/Platforms/Platform24",
+      "active": true,
+      "position": [30,963, 6,164, -17,552],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "Platform23",
+      "path": "Level 1/Platforms/Platform23",
+      "active": true,
+      "position": [27,300, 8,190, -17,550],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,197, 0,641, 0,855]
+    },
+    {
+      "name": "Platform1",
+      "path": "Level 1/Platforms/Platform1",
+      "active": true,
+      "position": [35,307, -11,378, -17,552],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,149, 1,359, 1,000]
+    },
+    {
+      "name": "ladder",
+      "path": "Level 1/Platforms/ladder",
+      "active": true,
+      "position": [53,154, 6,150, -17,552],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "Ladder"
+      ]    },
+    {
+      "name": "ladderPlatform",
+      "path": "Level 1/Platforms/ladder/ladderPlatform",
+      "active": true,
+      "position": [-0,130, 5,013, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,600, 1,000, 1,000]
+    },
+    {
+      "name": "ladder",
+      "path": "Level 1/Platforms/ladder",
+      "active": true,
+      "position": [47,964, -0,604, -17,552],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "Ladder"
+      ]    },
+    {
+      "name": "ladderPlatform",
+      "path": "Level 1/Platforms/ladder/ladderPlatform",
+      "active": true,
+      "position": [-0,130, 5,013, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,600, 1,000, 1,000]
+    },
+    {
+      "name": "Platform15",
+      "path": "Level 1/Platforms/Platform15",
+      "active": true,
+      "position": [28,950, -5,184, -17,552],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,352, 0,366, 1,000]
+    },
+    {
+      "name": "Platform12",
+      "path": "Level 1/Platforms/Platform12",
+      "active": true,
+      "position": [15,650, -5,340, -17,550],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,197, 0,723, 1,000]
+    },
+    {
+      "name": "Platform10",
+      "path": "Level 1/Platforms/Platform10",
+      "active": true,
+      "position": [35,190, 7,370, -17,550],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [-0,236, 0,518, 1,000]
+    },
+    {
+      "name": "destructibleBlock",
+      "path": "Level 1/Platforms/destructibleBlock",
+      "active": true,
+      "position": [14,040, 7,850, -17,550],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "Health"
+      ]    },
+    {
+      "name": "DeathFeedbacks",
+      "path": "Level 1/Platforms/destructibleBlock/DeathFeedbacks",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "DamageFeedbacks",
+      "path": "Level 1/Platforms/destructibleBlock/DamageFeedbacks",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "destructibleBlock",
+      "path": "Level 1/Platforms/destructibleBlock",
+      "active": true,
+      "position": [17,600, -12,080, -17,550],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "Health"
+      ]    },
+    {
+      "name": "DeathFeedbacks",
+      "path": "Level 1/Platforms/destructibleBlock/DeathFeedbacks",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "DamageFeedbacks",
+      "path": "Level 1/Platforms/destructibleBlock/DamageFeedbacks",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "OneWayPlatform",
+      "path": "Level 1/Platforms/OneWayPlatform",
+      "active": true,
+      "position": [-30,780, -0,670, -17,550],
+      "rotation": [0,000, 0,000, 342,970],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "destructibleBlock",
+      "path": "Level 1/Platforms/destructibleBlock",
+      "active": true,
+      "position": [9,732, -11,030, -17,550],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,253, 1,159, 1,159],
+      "scripts": [
+        "Health"
+      ]    },
+    {
+      "name": "DeathFeedbacks",
+      "path": "Level 1/Platforms/destructibleBlock/DeathFeedbacks",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "DamageFeedbacks",
+      "path": "Level 1/Platforms/destructibleBlock/DamageFeedbacks",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "OneWayPlatform",
+      "path": "Level 1/Platforms/OneWayPlatform",
+      "active": true,
+      "position": [-26,820, 6,500, -17,550],
+      "rotation": [0,000, 0,000, 30,120],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "rocketPlatform2",
+      "path": "Level 1/Platforms/rocketPlatform2",
+      "active": true,
+      "position": [8,600, 0,710, -17,550],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MovingPlatform"
+      ]    },
+    {
+      "name": "MovingPlatformReactor",
+      "path": "Level 1/Platforms/rocketPlatform2/MovingPlatformReactor",
+      "active": true,
+      "position": [-1,164, -0,292, 1,000],
+      "rotation": [89,354, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "MovingPlatformReactor",
+      "path": "Level 1/Platforms/rocketPlatform2/MovingPlatformReactor",
+      "active": true,
+      "position": [0,002, -0,335, 1,000],
+      "rotation": [89,354, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "MovingPlatformReactor",
+      "path": "Level 1/Platforms/rocketPlatform2/MovingPlatformReactor",
+      "active": true,
+      "position": [1,195, -0,265, 1,000],
+      "rotation": [89,354, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "OneWayPlatform",
+      "path": "Level 1/Platforms/OneWayPlatform",
+      "active": true,
+      "position": [-36,790, 3,880, -17,550],
+      "rotation": [0,000, 0,000, 329,880],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "ground 1",
+      "path": "Level 1/Platforms/ground 1",
+      "active": true,
+      "position": [-69,700, -11,500, -17,600],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "Platform3",
+      "path": "Level 1/Platforms/Platform3",
+      "active": true,
+      "position": [19,690, -14,020, -17,550],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [-1,000, 1,000, 1,000]
+    },
+    {
+      "name": "Brick5",
+      "path": "Level 1/Platforms/Brick5",
+      "active": true,
+      "position": [28,748, -11,460, -17,552],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "ladder (1)",
+      "path": "Level 1/Platforms/ladder (1)",
+      "active": true,
+      "position": [-1,860, -1,570, -17,552],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "Ladder"
+      ]    },
+    {
+      "name": "ladderPlatform",
+      "path": "Level 1/Platforms/ladder (1)/ladderPlatform",
+      "active": true,
+      "position": [-0,130, 5,013, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,600, 1,000, 1,000]
+    },
+    {
+      "name": "ladder (2)",
+      "path": "Level 1/Platforms/ladder (2)",
+      "active": true,
+      "position": [-1,860, 6,540, -17,552],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "Ladder"
+      ]    },
+    {
+      "name": "ladderPlatform",
+      "path": "Level 1/Platforms/ladder (2)/ladderPlatform",
+      "active": true,
+      "position": [-0,130, 5,013, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,600, 1,000, 1,000]
+    },
+    {
+      "name": "Trees",
+      "path": "Level 1/Trees",
+      "active": true,
+      "position": [24,271, -14,995, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "Tree11",
+      "path": "Level 1/Trees/Tree11",
+      "active": true,
+      "position": [-53,718, -10,202, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "BackgroundTree"
+      ]    },
+    {
+      "name": "Grass4",
+      "path": "Level 1/Trees/Grass4",
+      "active": true,
+      "position": [-37,599, -9,460, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "BackgroundTree"
+      ]    },
+    {
+      "name": "Tree12",
+      "path": "Level 1/Trees/Tree12",
+      "active": true,
+      "position": [4,534, -1,197, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "BackgroundTree"
+      ]    },
+    {
+      "name": "Grass6",
+      "path": "Level 1/Trees/Grass6",
+      "active": true,
+      "position": [-3,279, -2,438, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "BackgroundTree"
+      ]    },
+    {
+      "name": "Tree11",
+      "path": "Level 1/Trees/Tree11",
+      "active": true,
+      "position": [-17,510, 9,680, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "BackgroundTree"
+      ]    },
+    {
+      "name": "Tree12",
+      "path": "Level 1/Trees/Tree12",
+      "active": true,
+      "position": [23,670, -0,953, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "BackgroundTree"
+      ]    },
+    {
+      "name": "Grass6",
+      "path": "Level 1/Trees/Grass6",
+      "active": true,
+      "position": [1,984, 9,360, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "BackgroundTree"
+      ]    },
+    {
+      "name": "Grass6",
+      "path": "Level 1/Trees/Grass6",
+      "active": true,
+      "position": [-3,253, -10,147, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "BackgroundTree"
+      ]    },
+    {
+      "name": "Grass1",
+      "path": "Level 1/Trees/Grass1",
+      "active": true,
+      "position": [-13,788, -10,243, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "BackgroundTree"
+      ]    },
+    {
+      "name": "Tree9",
+      "path": "Level 1/Trees/Tree9",
+      "active": true,
+      "position": [21,243, 13,862, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "BackgroundTree"
+      ]    },
+    {
+      "name": "Grass6",
+      "path": "Level 1/Trees/Grass6",
+      "active": true,
+      "position": [-91,043, -10,054, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "BackgroundTree"
+      ]    },
+    {
+      "name": "Grass5",
+      "path": "Level 1/Trees/Grass5",
+      "active": true,
+      "position": [-94,495, -10,190, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "BackgroundTree"
+      ]    },
+    {
+      "name": "Enemies",
+      "path": "Level 1/Enemies",
+      "active": true,
+      "position": [-15,338, -20,941, 1,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "Buzzsaw",
+      "path": "Level 1/Enemies/Buzzsaw",
+      "active": true,
+      "position": [8,934, 4,462, -1,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,500, 0,500, 1,000]
+    },
+    {
+      "name": "buzzsaw",
+      "path": "Level 1/Enemies/Buzzsaw/buzzsaw",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMAutoRotate",
+        "DamageOnTouch",
+        "MMPathMovement"
+      ]    },
+    {
+      "name": "Urchin",
+      "path": "Level 1/Enemies/Urchin",
+      "active": true,
+      "position": [46,620, 4,250, -1,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "KillPlayerOnTouch"
+      ]    },
+    {
+      "name": "urchinBurst",
+      "path": "Level 1/Enemies/Urchin/urchinBurst",
+      "active": true,
+      "position": [0,020, -0,051, 0,000],
+      "rotation": [270,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMAutoDestroyParticleSystem"
+      ]    },
+    {
+      "name": "RocketCannon",
+      "path": "Level 1/Enemies/RocketCannon",
+      "active": true,
+      "position": [40,689, 5,916, -1,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "ProjectileSpawner",
+      "path": "Level 1/Enemies/RocketCannon/ProjectileSpawner",
+      "active": true,
+      "position": [-1,080, 0,030, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "PathedProjectileSpawner"
+      ]    },
+    {
+      "name": "Destination",
+      "path": "Level 1/Enemies/RocketCannon/Destination",
+      "active": true,
+      "position": [-12,530, 0,070, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "RocketCannon (1)",
+      "path": "Level 1/Enemies/RocketCannon (1)",
+      "active": true,
+      "position": [17,710, 10,420, -1,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "ProjectileSpawner",
+      "path": "Level 1/Enemies/RocketCannon (1)/ProjectileSpawner",
+      "active": true,
+      "position": [-1,080, 0,030, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "PathedProjectileSpawner"
+      ]    },
+    {
+      "name": "Destination",
+      "path": "Level 1/Enemies/RocketCannon (1)/Destination",
+      "active": true,
+      "position": [-10,500, 0,070, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "Cactus",
+      "path": "Level 1/Enemies/Cactus",
+      "active": true,
+      "position": [64,755, 14,440, -1,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "DamageOnTouch"
+      ]    },
+    {
+      "name": "redRobot",
+      "path": "Level 1/Enemies/redRobot",
+      "active": true,
+      "position": [39,570, 17,470, -2,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "CorgiController",
+        "DamageOnTouch",
+        "Health",
+        "AutoRespawn",
+        "Character",
+        "CharacterHorizontalMovement",
+        "CharacterHandleWeapon",
+        "AIWalk",
+        "AIShootOnSight"
+      ]    },
+    {
+      "name": "DeathFeedbacks",
+      "path": "Level 1/Enemies/redRobot/DeathFeedbacks",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "DamageFeedbacks",
+      "path": "Level 1/Enemies/redRobot/DamageFeedbacks",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "redRobot (1)",
+      "path": "Level 1/Enemies/redRobot (1)",
+      "active": true,
+      "position": [-0,310, 10,250, -2,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "CorgiController",
+        "DamageOnTouch",
+        "Health",
+        "AutoRespawn",
+        "Character",
+        "CharacterHorizontalMovement",
+        "CharacterHandleWeapon",
+        "AIWalk",
+        "AIShootOnSight"
+      ]    },
+    {
+      "name": "DeathFeedbacks",
+      "path": "Level 1/Enemies/redRobot (1)/DeathFeedbacks",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "DamageFeedbacks",
+      "path": "Level 1/Enemies/redRobot (1)/DamageFeedbacks",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "Urchin",
+      "path": "Level 1/Enemies/Urchin",
+      "active": true,
+      "position": [3,850, -0,270, -1,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "KillPlayerOnTouch"
+      ]    },
+    {
+      "name": "Blob 1",
+      "path": "Level 1/Enemies/Blob 1",
+      "active": true,
+      "position": [54,914, -3,974, -1,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,800, 0,800, 0,800],
+      "scripts": [
+        "CorgiController",
+        "Health",
+        "AIWalk",
+        "DamageOnTouch",
+        "Stompable",
+        "Character",
+        "CharacterHorizontalMovement"
+      ]    },
+    {
+      "name": "DamageFeedbacks",
+      "path": "Level 1/Enemies/Blob 1/DamageFeedbacks",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "DeathFeedbacks",
+      "path": "Level 1/Enemies/Blob 1/DeathFeedbacks",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "Items",
+      "path": "Level 1/Items",
+      "active": true,
+      "position": [10,186, -19,119, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "stimpack",
+      "path": "Level 1/Items/stimpack",
+      "active": true,
+      "position": [-12,388, 0,086, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "stimpack",
+      "path": "Level 1/Items/stimpack/stimpack",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "Stimpack",
+        "AutoRespawn"
+      ]    },
+    {
+      "name": "PickFeedback",
+      "path": "Level 1/Items/stimpack/stimpack/PickFeedback",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "stimpack",
+      "path": "Level 1/Items/stimpack",
+      "active": true,
+      "position": [15,090, 5,550, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "stimpack",
+      "path": "Level 1/Items/stimpack/stimpack",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "Stimpack",
+        "AutoRespawn"
+      ]    },
+    {
+      "name": "PickFeedback",
+      "path": "Level 1/Items/stimpack/stimpack/PickFeedback",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "stimpack",
+      "path": "Level 1/Items/stimpack",
+      "active": true,
+      "position": [-35,480, 8,080, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "stimpack",
+      "path": "Level 1/Items/stimpack/stimpack",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "Stimpack",
+        "AutoRespawn"
+      ]    },
+    {
+      "name": "PickFeedback",
+      "path": "Level 1/Items/stimpack/stimpack/PickFeedback",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "Stimpack",
+      "path": "Level 1/Items/Stimpack",
+      "active": true,
+      "position": [8,440, -5,190, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "stimpack",
+      "path": "Level 1/Items/Stimpack/stimpack",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "Stimpack",
+        "AutoRespawn"
+      ]    },
+    {
+      "name": "PickFeedback",
+      "path": "Level 1/Items/Stimpack/stimpack/PickFeedback",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "stimpack",
+      "path": "Level 1/Items/stimpack",
+      "active": true,
+      "position": [10,960, 17,520, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "stimpack",
+      "path": "Level 1/Items/stimpack/stimpack",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "Stimpack",
+        "AutoRespawn"
+      ]    },
+    {
+      "name": "PickFeedback",
+      "path": "Level 1/Items/stimpack/stimpack/PickFeedback",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "timeSlower",
+      "path": "Level 1/Items/timeSlower",
+      "active": true,
+      "position": [18,390, 17,610, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "TimeModifier",
+        "AutoRespawn"
+      ]    },
+    {
+      "name": "PickFeedback",
+      "path": "Level 1/Items/timeSlower/PickFeedback",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "Checkpoints",
+      "path": "Level 1/Checkpoints",
+      "active": true,
+      "position": [1,279, -12,347, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "LevelStart",
+      "path": "Level 1/Checkpoints/LevelStart",
+      "active": true,
+      "position": [-86,500, -7,700, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "CheckPoint"
+      ]    },
+    {
+      "name": "CheckPoint1",
+      "path": "Level 1/Checkpoints/CheckPoint1",
+      "active": true,
+      "position": [-45,700, 1,100, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "CheckPoint"
+      ]    },
+    {
+      "name": "Restarter",
+      "path": "Level 1/Checkpoints/Restarter",
+      "active": true,
+      "position": [26,288, -20,897, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "LevelRestarter"
+      ]    },
+    {
+      "name": "NextLevel",
+      "path": "Level 1/Checkpoints/NextLevel",
+      "active": true,
+      "position": [51,630, -10,430, -10,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "FinishLevel"
+      ]    },
+    {
+      "name": "finalFlag",
+      "path": "Level 1/Checkpoints/NextLevel/finalFlag",
+      "active": true,
+      "position": [0,307, 0,028, 10,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "CheckPoint2",
+      "path": "Level 1/Checkpoints/CheckPoint2",
+      "active": true,
+      "position": [17,800, 1,300, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "CheckPoint"
+      ]    },
+    {
+      "name": "mesa-background",
+      "path": "Level 1/mesa-background",
+      "active": true,
+      "position": [-3,063, -4,161, 20,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [6,770, 2,596, 1,000],
+      "scripts": [
+        "LevelBackground"
+      ]    },
+    {
+      "name": "NPCs",
+      "path": "Level 1/NPCs",
+      "active": true,
+      "position": [4,622, -8,483, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "Dude",
+      "path": "Level 1/NPCs/Dude",
+      "active": true,
+      "position": [-54,890, -17,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,500, 1,500, 1,000],
+      "scripts": [
+        "CorgiController",
+        "Character",
+        "CharacterHorizontalMovement",
+        "AIWalk"
+      ]    },
+    {
+      "name": "DialogueZone",
+      "path": "Level 1/NPCs/Dude/DialogueZone",
+      "active": true,
+      "position": [-0,097, 1,784, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,667, 0,667, 1,000],
+      "scripts": [
+        "DialogueZone"
+      ]    },
+    {
+      "name": "PushableBlock",
+      "path": "PushableBlock",
+      "active": true,
+      "position": [-53,500, 4,422, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,594, 1,594, 1,594],
+      "scripts": [
+        "Pushable"
+      ]    },
+    {
+      "name": "PushableBlock2",
+      "path": "PushableBlock2",
+      "active": true,
+      "position": [-50,740, 12,760, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "Pushable"
+      ]    },
+    {
+      "name": "PushableBlock2 (1)",
+      "path": "PushableBlock2 (1)",
+      "active": true,
+      "position": [-38,170, 17,775, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [2,735, 2,735, 2,735],
+      "scripts": [
+        "Pushable"
+      ]    },
+    {
+      "name": "PushableBlock2 (2)",
+      "path": "PushableBlock2 (2)",
+      "active": true,
+      "position": [205,400, 145,730, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [2,735, 2,735, 2,735],
+      "scripts": [
+        "Pushable"
+      ]    },
+    {
+      "name": "PushableBlock2 (3)",
+      "path": "PushableBlock2 (3)",
+      "active": true,
+      "position": [229,960, 140,150, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,196, 1,472, 1,196],
+      "scripts": [
+        "Pushable"
+      ]    },
+    {
+      "name": "PushableBlock3",
+      "path": "PushableBlock3",
+      "active": true,
+      "position": [-58,030, 12,760, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "Pushable"
+      ]    },
+    {
+      "name": "RetroPressurePad1",
+      "path": "RetroPressurePad1",
+      "active": true,
+      "position": [-54,340, 12,400, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMAnimationParameter"
+      ]    },
+    {
+      "name": "PressurePadZone",
+      "path": "RetroPressurePad1/PressurePadZone",
+      "active": true,
+      "position": [0,000, -0,250, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "KeyOperatedZone",
+        "PressurePadFreeze"
+      ]    },
+    {
+      "name": "RetroPressurePadParticles",
+      "path": "RetroPressurePad1/RetroPressurePadParticles",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "PressurePadActivationFeedback",
+      "path": "RetroPressurePad1/PressurePadActivationFeedback",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "PressurePadDesactivationFeedback",
+      "path": "RetroPressurePad1/PressurePadDesactivationFeedback",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "RetroPressurePad3",
+      "path": "RetroPressurePad3",
+      "active": true,
+      "position": [55,120, 41,550, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMAnimationParameter"
+      ]    },
+    {
+      "name": "PressurePadZone",
+      "path": "RetroPressurePad3/PressurePadZone",
+      "active": true,
+      "position": [0,000, -0,250, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "KeyOperatedZone",
+        "PressurePadActivatePlatform"
+      ]    },
+    {
+      "name": "RetroPressurePadParticles",
+      "path": "RetroPressurePad3/RetroPressurePadParticles",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "PressurePadActivationFeedback",
+      "path": "RetroPressurePad3/PressurePadActivationFeedback",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "PressurePadDesactivationFeedback",
+      "path": "RetroPressurePad3/PressurePadDesactivationFeedback",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "RetroPressurePad3 (1)",
+      "path": "RetroPressurePad3 (1)",
+      "active": true,
+      "position": [231,683, 122,681, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMAnimationParameter",
+        "PressurePadActivatePlatform"
+      ]    },
+    {
+      "name": "PressurePadZone",
+      "path": "RetroPressurePad3 (1)/PressurePadZone",
+      "active": true,
+      "position": [0,000, -0,250, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "KeyOperatedZone",
+        "PressurePadActivatePlatform"
+      ]    },
+    {
+      "name": "RetroPressurePadParticles",
+      "path": "RetroPressurePad3 (1)/RetroPressurePadParticles",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "PressurePadActivationFeedback",
+      "path": "RetroPressurePad3 (1)/PressurePadActivationFeedback",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "PressurePadDesactivationFeedback",
+      "path": "RetroPressurePad3 (1)/PressurePadDesactivationFeedback",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "RetroPressurePad4",
+      "path": "RetroPressurePad4",
+      "active": true,
+      "position": [99,280, 61,815, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMAnimationParameter"
+      ]    },
+    {
+      "name": "PressurePadZone",
+      "path": "RetroPressurePad4/PressurePadZone",
+      "active": true,
+      "position": [0,000, -0,250, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "KeyOperatedZone",
+        "PressurePadActivatePlatform"
+      ]    },
+    {
+      "name": "RetroPressurePadParticles",
+      "path": "RetroPressurePad4/RetroPressurePadParticles",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "PressurePadActivationFeedback",
+      "path": "RetroPressurePad4/PressurePadActivationFeedback",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "PressurePadDesactivationFeedback",
+      "path": "RetroPressurePad4/PressurePadDesactivationFeedback",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "RetroPressurePad5",
+      "path": "RetroPressurePad5",
+      "active": true,
+      "position": [144,600, 36,100, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMAnimationParameter"
+      ]    },
+    {
+      "name": "PressurePadZone",
+      "path": "RetroPressurePad5/PressurePadZone",
+      "active": true,
+      "position": [0,420, -0,190, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "KeyOperatedZone",
+        "PressurePadActivatePlatform"
+      ]    },
+    {
+      "name": "RetroPressurePadParticles",
+      "path": "RetroPressurePad5/RetroPressurePadParticles",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "PressurePadActivationFeedback",
+      "path": "RetroPressurePad5/PressurePadActivationFeedback",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "PressurePadDesactivationFeedback",
+      "path": "RetroPressurePad5/PressurePadDesactivationFeedback",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "RetroPressurePad6",
+      "path": "RetroPressurePad6",
+      "active": true,
+      "position": [138,580, 72,100, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMAnimationParameter"
+      ]    },
+    {
+      "name": "PressurePadZone",
+      "path": "RetroPressurePad6/PressurePadZone",
+      "active": true,
+      "position": [0,000, -0,250, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "KeyOperatedZone"
+      ]    },
+    {
+      "name": "RetroPressurePadParticles",
+      "path": "RetroPressurePad6/RetroPressurePadParticles",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "PressurePadActivationFeedback",
+      "path": "RetroPressurePad6/PressurePadActivationFeedback",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "PressurePadDesactivationFeedback",
+      "path": "RetroPressurePad6/PressurePadDesactivationFeedback",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "LavaPlatform16 (1)",
+      "path": "LavaPlatform16 (1)",
+      "active": true,
+      "position": [127,360, 70,230, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,909, 1,000, 1,000]
+    },
+    {
+      "name": "RetroPressurePad7",
+      "path": "RetroPressurePad7",
+      "active": true,
+      "position": [127,360, 72,100, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMAnimationParameter"
+      ]    },
+    {
+      "name": "PressurePadZone",
+      "path": "RetroPressurePad7/PressurePadZone",
+      "active": true,
+      "position": [0,000, -0,250, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "KeyOperatedZone"
+      ]    },
+    {
+      "name": "RetroPressurePadParticles",
+      "path": "RetroPressurePad7/RetroPressurePadParticles",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "PressurePadActivationFeedback",
+      "path": "RetroPressurePad7/PressurePadActivationFeedback",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "PressurePadDesactivationFeedback",
+      "path": "RetroPressurePad7/PressurePadDesactivationFeedback",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "RetroPressurePad2",
+      "path": "RetroPressurePad2",
+      "active": true,
+      "position": [5,750, 19,820, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMAnimationParameter"
+      ]    },
+    {
+      "name": "PressurePadZone",
+      "path": "RetroPressurePad2/PressurePadZone",
+      "active": true,
+      "position": [0,000, -0,250, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "KeyOperatedZone",
+        "PressurePadActivatePlatform",
+        "PressurePadFreeze"
+      ]    },
+    {
+      "name": "RetroPressurePadParticles",
+      "path": "RetroPressurePad2/RetroPressurePadParticles",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "PressurePadActivationFeedback",
+      "path": "RetroPressurePad2/PressurePadActivationFeedback",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "PressurePadDesactivationFeedback",
+      "path": "RetroPressurePad2/PressurePadDesactivationFeedback",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "ladder",
+      "path": "ladder",
+      "active": true,
+      "position": [59,186, 46,967, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,836, 1,000],
+      "scripts": [
+        "Ladder"
+      ]    },
+    {
+      "name": "ladderPlatform",
+      "path": "ladder/ladderPlatform",
+      "active": true,
+      "position": [-0,130, 5,013, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,600, 1,000, 1,000]
+    },
+    {
+      "name": "LavaPlatform17",
+      "path": "LavaPlatform17",
+      "active": true,
+      "position": [-132,661, -29,938, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "LavaPlatform11",
+      "path": "LavaPlatform11",
+      "active": true,
+      "position": [-136,360, -22,390, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "LavaPlatform1",
+      "path": "LavaPlatform1",
+      "active": true,
+      "position": [144,500, 34,200, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,865, 1,000, 1,000]
+    },
+    {
+      "name": "lava-platforms_1",
+      "path": "lava-platforms_1",
+      "active": true,
+      "position": [154,510, 49,900, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,317, 0,560, 1,000]
+    },
+    {
+      "name": "LavaPlatform9",
+      "path": "LavaPlatform9",
+      "active": true,
+      "position": [140,667, 56,570, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 0,556, 1,000]
+    },
+    {
+      "name": "LavaPlatform13",
+      "path": "LavaPlatform13",
+      "active": true,
+      "position": [174,500, 67,400, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,428, 0,522, 1,000],
+      "scripts": [
+        "MovingPlatform"
+      ]    },
+    {
+      "name": "LavaPlatform16",
+      "path": "LavaPlatform16",
+      "active": true,
+      "position": [138,680, 70,230, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,909, 1,000, 1,000]
+    },
+    {
+      "name": "DeathZone",
+      "path": "DeathZone",
+      "active": true,
+      "position": [-71,700, -7,510, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "DamageOnTouch"
+      ]    },
+    {
+      "name": "CheckPointStart",
+      "path": "CheckPointStart",
+      "active": true,
+      "position": [-67,900, 1,100, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "CheckPoint",
+        "CheckpointUpdater"
+      ]    },
+    {
+      "name": "CheckPointSecond",
+      "path": "CheckPointSecond",
+      "active": true,
+      "position": [17,580, 22,830, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "CheckPoint",
+        "CheckpointUpdater"
+      ]    },
+    {
+      "name": "CheckPointSecond (1)",
+      "path": "CheckPointSecond (1)",
+      "active": true,
+      "position": [133,500, 121,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "CheckPoint",
+        "CheckpointUpdater"
+      ]    },
+    {
+      "name": "LensChanger",
+      "path": "LensChanger",
+      "active": true,
+      "position": [44,700, 23,140, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,950, 1,000, 1,000],
+      "scripts": [
+        "CameraLensZone"
+      ]    },
+    {
+      "name": "LevelManagers",
+      "path": "LevelManagers",
+      "active": true,
+      "position": [12,659, 14,734, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "LevelManager"
+      ]    },
+    {
+      "name": "CoopDeathManager",
+      "path": "CoopDeathManager",
+      "active": true,
+      "position": [-69,626, 5,033, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "CoopDeathManager"
+      ]    },
+    {
+      "name": "DualPadController",
+      "path": "DualPadController",
+      "active": true,
+      "position": [115,339, 53,455, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "DualPressurePadActivator"
+      ]    },
+    {
+      "name": "RocketCannon (1)",
+      "path": "RocketCannon (1)",
+      "active": true,
+      "position": [154,312, 51,009, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "ProjectileSpawner",
+      "path": "RocketCannon (1)/ProjectileSpawner",
+      "active": true,
+      "position": [-1,080, 0,030, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "PathedProjectileSpawner"
+      ]    },
+    {
+      "name": "Destination",
+      "path": "RocketCannon (1)/Destination",
+      "active": true,
+      "position": [-12,530, 0,070, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "redRobot (1)",
+      "path": "redRobot (1)",
+      "active": true,
+      "position": [68,815, 57,157, -1,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "CorgiController",
+        "DamageOnTouch",
+        "Health",
+        "AutoRespawn",
+        "Character",
+        "CharacterHorizontalMovement",
+        "CharacterHandleWeapon",
+        "AIWalk",
+        "AIShootOnSight"
+      ]    },
+    {
+      "name": "DeathFeedbacks",
+      "path": "redRobot (1)/DeathFeedbacks",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "DamageFeedbacks",
+      "path": "redRobot (1)/DamageFeedbacks",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "Platform19",
+      "path": "Platform19",
+      "active": true,
+      "position": [205,445, 143,232, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,582, 0,520, 1,000]
+    }
+  ]
+}

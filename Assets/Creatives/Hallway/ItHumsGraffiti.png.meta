@@ -1,0 +1,1040 @@
+fileFormatVersion: 2
+guid: 2ba46c5059f2cf447bc012849d5987b7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2897428114789271165
+    second: ItHumsGraffiti_0
+  - first:
+      213: 4967173669325504109
+    second: ItHumsGraffiti_1
+  - first:
+      213: -7160701915175264916
+    second: ItHumsGraffiti_2
+  - first:
+      213: -2806881554132996761
+    second: ItHumsGraffiti_3
+  - first:
+      213: 949016369373163998
+    second: ItHumsGraffiti_4
+  - first:
+      213: -1985223181307209982
+    second: ItHumsGraffiti_5
+  - first:
+      213: 2174315360845966673
+    second: ItHumsGraffiti_6
+  - first:
+      213: 8983677115574087325
+    second: ItHumsGraffiti_7
+  - first:
+      213: 8114498864701189206
+    second: ItHumsGraffiti_8
+  - first:
+      213: -7458398319673401024
+    second: ItHumsGraffiti_9
+  - first:
+      213: 1132679472281002065
+    second: ItHumsGraffiti_10
+  - first:
+      213: 5886511319360101462
+    second: ItHumsGraffiti_11
+  - first:
+      213: 5812696252030954749
+    second: ItHumsGraffiti_12
+  - first:
+      213: -2542070624177036852
+    second: ItHumsGraffiti_13
+  - first:
+      213: 5731339365834632471
+    second: ItHumsGraffiti_14
+  - first:
+      213: -1005229012573582975
+    second: ItHumsGraffiti_15
+  - first:
+      213: -5345109232622196748
+    second: ItHumsGraffiti_16
+  - first:
+      213: 2481629872106087379
+    second: ItHumsGraffiti_17
+  - first:
+      213: -1250197314411069858
+    second: ItHumsGraffiti_18
+  - first:
+      213: 7277149621330933583
+    second: ItHumsGraffiti_19
+  - first:
+      213: 5966147053633543854
+    second: ItHumsGraffiti_20
+  - first:
+      213: -9012515652100338026
+    second: ItHumsGraffiti_21
+  - first:
+      213: -7216691001582072309
+    second: ItHumsGraffiti_22
+  - first:
+      213: -8585746352047558576
+    second: ItHumsGraffiti_23
+  - first:
+      213: 2994011446187611577
+    second: ItHumsGraffiti_24
+  - first:
+      213: 4592755587609242873
+    second: ItHumsGraffiti_25
+  - first:
+      213: -7263815191437593571
+    second: ItHumsGraffiti_26
+  - first:
+      213: -7205164051636089711
+    second: ItHumsGraffiti_27
+  - first:
+      213: 2835192625246844791
+    second: ItHumsGraffiti_28
+  - first:
+      213: -2699036379554040445
+    second: ItHumsGraffiti_29
+  - first:
+      213: 1486826805503778076
+    second: ItHumsGraffiti_30
+  - first:
+      213: -3375494519269854462
+    second: ItHumsGraffiti_31
+  - first:
+      213: -1326394247481442577
+    second: ItHumsGraffiti_32
+  - first:
+      213: 8457654932175316374
+    second: ItHumsGraffiti_33
+  - first:
+      213: 4146716941870353052
+    second: ItHumsGraffiti_34
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ItHumsGraffiti_0
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 759
+        width: 24
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d768e38e48bb53820800000000000000
+      internalID: 2897428114789271165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItHumsGraffiti_1
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 647
+        width: 67
+        height: 170
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6ef1d19222fee440800000000000000
+      internalID: 4967173669325504109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItHumsGraffiti_2
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 647
+        width: 86
+        height: 236
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6dd4831c8310ac90800000000000000
+      internalID: -7160701915175264916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItHumsGraffiti_3
+      rect:
+        serializedVersion: 2
+        x: 735
+        y: 647
+        width: 93
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76d6e471914fb09d0800000000000000
+      internalID: -2806881554132996761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItHumsGraffiti_4
+      rect:
+        serializedVersion: 2
+        x: 827
+        y: 655
+        width: 94
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed1b48e1c559b2d00800000000000000
+      internalID: 949016369373163998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItHumsGraffiti_5
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 649
+        width: 30
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2071056e8021374e0800000000000000
+      internalID: -1985223181307209982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItHumsGraffiti_6
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 651
+        width: 85
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15d26e8fc48bc2e10800000000000000
+      internalID: 2174315360845966673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItHumsGraffiti_7
+      rect:
+        serializedVersion: 2
+        x: 445
+        y: 653
+        width: 124
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9e69923dbe6cac70800000000000000
+      internalID: 8983677115574087325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItHumsGraffiti_8
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 653
+        width: 66
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65c23d899bd7c9070800000000000000
+      internalID: 8114498864701189206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItHumsGraffiti_9
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 471
+        width: 89
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0412f7a9e327e7890800000000000000
+      internalID: -7458398319673401024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItHumsGraffiti_10
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 471
+        width: 86
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 150afa59af518bf00800000000000000
+      internalID: 1132679472281002065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItHumsGraffiti_11
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 472
+        width: 104
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65c56cc5bd611b150800000000000000
+      internalID: 5886511319360101462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItHumsGraffiti_12
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 481
+        width: 32
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfcac89b178daa050800000000000000
+      internalID: 5812696252030954749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItHumsGraffiti_13
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 479
+        width: 89
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc1e8fb5c30c8bcd0800000000000000
+      internalID: -2542070624177036852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItHumsGraffiti_14
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 479
+        width: 35
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71d29cb89cec98f40800000000000000
+      internalID: 5731339365834632471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItHumsGraffiti_15
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 484
+        width: 98
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18982abf985bc02f0800000000000000
+      internalID: -1005229012573582975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItHumsGraffiti_16
+      rect:
+        serializedVersion: 2
+        x: 735
+        y: 484
+        width: 72
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f7a4e7f87b52d5b0800000000000000
+      internalID: -5345109232622196748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItHumsGraffiti_17
+      rect:
+        serializedVersion: 2
+        x: 807
+        y: 455
+        width: 69
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d3a1ee6835807220800000000000000
+      internalID: 2481629872106087379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItHumsGraffiti_18
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 484
+        width: 70
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5e71679a2866aee0800000000000000
+      internalID: -1250197314411069858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItHumsGraffiti_19
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 303
+        width: 82
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f477ccc4601adf460800000000000000
+      internalID: 7277149621330933583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItHumsGraffiti_20
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 303
+        width: 91
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eae1291a2230cc250800000000000000
+      internalID: 5966147053633543854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItHumsGraffiti_21
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 303
+        width: 98
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69e49e7c3cc1de280800000000000000
+      internalID: -9012515652100338026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItHumsGraffiti_22
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 311
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0e41fc05c929db90800000000000000
+      internalID: -7216691001582072309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItHumsGraffiti_23
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 304
+        width: 78
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 050799a9e2d49d880800000000000000
+      internalID: -8585746352047558576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItHumsGraffiti_24
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 311
+        width: 80
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b5577f1c8ddc8920800000000000000
+      internalID: 2994011446187611577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItHumsGraffiti_25
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 311
+        width: 78
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fca3ab9fdebcbf30800000000000000
+      internalID: 4592755587609242873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItHumsGraffiti_26
+      rect:
+        serializedVersion: 2
+        x: 748
+        y: 311
+        width: 56
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d14b648919eb13b90800000000000000
+      internalID: -7263815191437593571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItHumsGraffiti_27
+      rect:
+        serializedVersion: 2
+        x: 805
+        y: 57
+        width: 73
+        height: 339
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19c01d9387d120c90800000000000000
+      internalID: -7205164051636089711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItHumsGraffiti_28
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 239
+        width: 24
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77735a1dba0a85720800000000000000
+      internalID: 2835192625246844791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItHumsGraffiti_29
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 141
+        width: 67
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38533d086b81b8ad0800000000000000
+      internalID: -2699036379554040445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItHumsGraffiti_30
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 143
+        width: 79
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1dd4902a1542a410800000000000000
+      internalID: 1486826805503778076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItHumsGraffiti_31
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 143
+        width: 65
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20374ad6e95d721d0800000000000000
+      internalID: -3375494519269854462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItHumsGraffiti_32
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 143
+        width: 28
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fee3fbe9573b79de0800000000000000
+      internalID: -1326394247481442577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItHumsGraffiti_33
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 88
+        width: 90
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 695e329a950af5570800000000000000
+      internalID: 8457654932175316374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItHumsGraffiti_34
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 143
+        width: 32
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9ac640a6191c8930800000000000000
+      internalID: 4146716941870353052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ItHumsGraffiti_0: 2897428114789271165
+      ItHumsGraffiti_1: 4967173669325504109
+      ItHumsGraffiti_10: 1132679472281002065
+      ItHumsGraffiti_11: 5886511319360101462
+      ItHumsGraffiti_12: 5812696252030954749
+      ItHumsGraffiti_13: -2542070624177036852
+      ItHumsGraffiti_14: 5731339365834632471
+      ItHumsGraffiti_15: -1005229012573582975
+      ItHumsGraffiti_16: -5345109232622196748
+      ItHumsGraffiti_17: 2481629872106087379
+      ItHumsGraffiti_18: -1250197314411069858
+      ItHumsGraffiti_19: 7277149621330933583
+      ItHumsGraffiti_2: -7160701915175264916
+      ItHumsGraffiti_20: 5966147053633543854
+      ItHumsGraffiti_21: -9012515652100338026
+      ItHumsGraffiti_22: -7216691001582072309
+      ItHumsGraffiti_23: -8585746352047558576
+      ItHumsGraffiti_24: 2994011446187611577
+      ItHumsGraffiti_25: 4592755587609242873
+      ItHumsGraffiti_26: -7263815191437593571
+      ItHumsGraffiti_27: -7205164051636089711
+      ItHumsGraffiti_28: 2835192625246844791
+      ItHumsGraffiti_29: -2699036379554040445
+      ItHumsGraffiti_3: -2806881554132996761
+      ItHumsGraffiti_30: 1486826805503778076
+      ItHumsGraffiti_31: -3375494519269854462
+      ItHumsGraffiti_32: -1326394247481442577
+      ItHumsGraffiti_33: 8457654932175316374
+      ItHumsGraffiti_34: 4146716941870353052
+      ItHumsGraffiti_4: 949016369373163998
+      ItHumsGraffiti_5: -1985223181307209982
+      ItHumsGraffiti_6: 2174315360845966673
+      ItHumsGraffiti_7: 8983677115574087325
+      ItHumsGraffiti_8: 8114498864701189206
+      ItHumsGraffiti_9: -7458398319673401024
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

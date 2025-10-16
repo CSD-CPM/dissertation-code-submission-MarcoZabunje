@@ -1,0 +1,68 @@
+{
+  "version": "1.0",
+  "sceneName": "ApartmentTest",
+  "exportTimestamp": "2025-09-15 00.46.15",
+  "gameObjects": [
+    {
+      "name": "Main Camera",
+      "path": "Main Camera",
+      "active": true,
+      "position": [2,000, -52,000, -10,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "UniversalAdditionalCameraData"
+      ]    },
+    {
+      "name": "ApartmentBackground",
+      "path": "ApartmentBackground",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,010, 0,010, 0,010]
+    },
+    {
+      "name": "Bedroom_1_NoDoor_0",
+      "path": "ApartmentBackground/Bedroom_1_NoDoor_0",
+      "active": true,
+      "position": [2,000, -52,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [77,686, 77,686, 3,884]
+    },
+    {
+      "name": "Floor",
+      "path": "Floor",
+      "active": true,
+      "position": [2,000, -475,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "LeftWall",
+      "path": "LeftWall",
+      "active": true,
+      "position": [-75,000, -52,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "RightWall",
+      "path": "RightWall",
+      "active": true,
+      "position": [754,000, -52,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "JovanPlayer",
+      "path": "JovanPlayer",
+      "active": true,
+      "position": [-3,560, -2,040, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,412, 0,412, 0,412],
+      "scripts": [
+        "PlayerController",
+        "PlayerInputNew"
+      ]    }
+  ]
+}

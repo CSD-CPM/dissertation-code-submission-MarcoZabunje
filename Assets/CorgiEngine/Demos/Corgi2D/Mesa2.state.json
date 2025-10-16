@@ -1,0 +1,3766 @@
+{
+  "version": "1.0",
+  "sceneName": "Mesa2",
+  "exportTimestamp": "2025-10-07 01.51.14",
+  "gameObjects": [
+    {
+      "name": "GameManagers",
+      "path": "GameManagers",
+      "active": true,
+      "position": [-170,000, 14,300, 100,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "GameManager",
+        "AchievementRules",
+        "MMTimeManager"
+      ]    },
+    {
+      "name": "MMSoundManager",
+      "path": "MMSoundManager",
+      "active": true,
+      "position": [-70,444, -0,590, -35,360],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMSoundManager"
+      ]    },
+    {
+      "name": "LevelManager",
+      "path": "LevelManager",
+      "active": true,
+      "position": [-169,500, 6,500, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "LevelManager"
+      ]    },
+    {
+      "name": "BgMusicUniformMotionVictory",
+      "path": "BgMusicUniformMotionVictory",
+      "active": true,
+      "position": [0,000, 0,000, -1,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "BackgroundMusic"
+      ]    },
+    {
+      "name": "UICamera",
+      "path": "UICamera",
+      "active": true,
+      "position": [-230,900, 12,500, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "GUIManager",
+        "InputManager"
+      ]    },
+    {
+      "name": "Canvas",
+      "path": "UICamera/Canvas",
+      "active": true,
+      "position": [0,000, 0,000, 100,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,017, 0,017, 0,017],
+      "scripts": [
+        "CanvasScaler",
+        "GraphicRaycaster"
+      ]    },
+    {
+      "name": "HUD",
+      "path": "UICamera/Canvas/HUD",
+      "active": true,
+      "position": [-832,000, 501,110, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [31,200, 31,200, 31,200]
+    },
+    {
+      "name": "JetpackBar",
+      "path": "UICamera/Canvas/HUD/JetpackBar",
+      "active": true,
+      "position": [1,330, -1,056, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,015, 0,015, 0,015],
+      "scripts": [
+        "MMProgressBar"
+      ]    },
+    {
+      "name": "JetpackBarBackground",
+      "path": "UICamera/Canvas/HUD/JetpackBar/JetpackBarBackground",
+      "active": true,
+      "position": [-164,931, 1,600, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "Image"
+      ]    },
+    {
+      "name": "JetpackBarFront",
+      "path": "UICamera/Canvas/HUD/JetpackBar/JetpackBarFront",
+      "active": true,
+      "position": [-164,930, 1,600, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "Image"
+      ]    },
+    {
+      "name": "HealthBar",
+      "path": "UICamera/Canvas/HUD/HealthBar",
+      "active": true,
+      "position": [1,080, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,015, 0,015, 0,015],
+      "scripts": [
+        "MMProgressBar"
+      ]    },
+    {
+      "name": "HealthBarBackground",
+      "path": "UICamera/Canvas/HUD/HealthBar/HealthBarBackground",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "Image"
+      ]    },
+    {
+      "name": "HealthBarFront",
+      "path": "UICamera/Canvas/HUD/HealthBar/HealthBarFront",
+      "active": true,
+      "position": [-137,800, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "Image"
+      ]    },
+    {
+      "name": "AvatarBackground",
+      "path": "UICamera/Canvas/HUD/AvatarBackground",
+      "active": true,
+      "position": [-1,900, -0,230, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,032, 0,032, 0,032],
+      "scripts": [
+        "Image"
+      ]    },
+    {
+      "name": "AvatarHead",
+      "path": "UICamera/Canvas/HUD/AvatarHead",
+      "active": true,
+      "position": [-1,900, 0,260, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,025, 0,025, 0,025],
+      "scripts": [
+        "Image"
+      ]    },
+    {
+      "name": "TimeSplash",
+      "path": "UICamera/Canvas/TimeSplash",
+      "active": false,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,162, 1,000, 1,000],
+      "scripts": [
+        "Image"
+      ]    },
+    {
+      "name": "Arrows",
+      "path": "UICamera/Canvas/Arrows",
+      "active": false,
+      "position": [-798,000, -386,110, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,200, 1,200, 1,200]
+    },
+    {
+      "name": "ArrowDown",
+      "path": "UICamera/Canvas/Arrows/ArrowDown",
+      "active": false,
+      "position": [4,000, -77,600, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,250, 0,250, 0,250],
+      "scripts": [
+        "Image",
+        "MMTouchAxis"
+      ]    },
+    {
+      "name": "ArrowUp",
+      "path": "UICamera/Canvas/Arrows/ArrowUp",
+      "active": false,
+      "position": [4,000, 62,400, 0,000],
+      "rotation": [0,000, 0,000, 180,000],
+      "scale": [0,250, 0,250, 0,250],
+      "scripts": [
+        "Image",
+        "MMTouchAxis"
+      ]    },
+    {
+      "name": "ArrowRight",
+      "path": "UICamera/Canvas/Arrows/ArrowRight",
+      "active": false,
+      "position": [74,000, -7,600, 0,000],
+      "rotation": [0,000, 0,000, 90,000],
+      "scale": [0,250, 0,250, 0,250],
+      "scripts": [
+        "Image",
+        "MMTouchAxis"
+      ]    },
+    {
+      "name": "ArrowLeft",
+      "path": "UICamera/Canvas/Arrows/ArrowLeft",
+      "active": false,
+      "position": [-66,000, -7,600, 0,000],
+      "rotation": [0,000, 0,000, 270,000],
+      "scale": [0,250, 0,250, 0,250],
+      "scripts": [
+        "Image",
+        "MMTouchAxis"
+      ]    },
+    {
+      "name": "Joystick",
+      "path": "UICamera/Canvas/Joystick",
+      "active": false,
+      "position": [-832,000, -444,110, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,300, 0,300, 0,300],
+      "scripts": [
+        "Image"
+      ]    },
+    {
+      "name": "JoystickKnob",
+      "path": "UICamera/Canvas/Joystick/JoystickKnob",
+      "active": false,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "Image",
+        "MMTouchJoystick"
+      ]    },
+    {
+      "name": "Buttons",
+      "path": "UICamera/Canvas/Buttons",
+      "active": false,
+      "position": [256,000, -28,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "ButtonA",
+      "path": "UICamera/Canvas/Buttons/ButtonA",
+      "active": false,
+      "position": [530,000, -458,110, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,300, 0,300, 0,300],
+      "scripts": [
+        "Image",
+        "MMTouchButton"
+      ]    },
+    {
+      "name": "ButtonRT",
+      "path": "UICamera/Canvas/Buttons/ButtonRT",
+      "active": false,
+      "position": [615,000, -313,110, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,300, 0,300, 0,300],
+      "scripts": [
+        "Image",
+        "MMTouchButton"
+      ]    },
+    {
+      "name": "ButtonY",
+      "path": "UICamera/Canvas/Buttons/ButtonY",
+      "active": false,
+      "position": [530,000, -338,110, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,300, 0,300, 0,300],
+      "scripts": [
+        "Image",
+        "MMTouchButton"
+      ]    },
+    {
+      "name": "ButtonX",
+      "path": "UICamera/Canvas/Buttons/ButtonX",
+      "active": false,
+      "position": [470,000, -398,110, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,300, 0,300, 0,300],
+      "scripts": [
+        "Image",
+        "MMTouchButton"
+      ]    },
+    {
+      "name": "ButtonB",
+      "path": "UICamera/Canvas/Buttons/ButtonB",
+      "active": false,
+      "position": [590,000, -398,110, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,300, 0,300, 0,300],
+      "scripts": [
+        "Image",
+        "MMTouchButton"
+      ]    },
+    {
+      "name": "PointsText",
+      "path": "UICamera/Canvas/PointsText",
+      "active": true,
+      "position": [840,000, 540,110, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,678, 0,678, 0,678],
+      "text": "000000",
+      "scripts": [
+        "Text"
+      ]    },
+    {
+      "name": "LevelText",
+      "path": "UICamera/Canvas/LevelText",
+      "active": true,
+      "position": [651,500, 518,610, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,678, 0,678, 0,678],
+      "scripts": [
+        "Text"
+      ]    },
+    {
+      "name": "PauseSplash",
+      "path": "UICamera/Canvas/PauseSplash",
+      "active": false,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "Image"
+      ]    },
+    {
+      "name": "WhiteBand",
+      "path": "UICamera/Canvas/PauseSplash/WhiteBand",
+      "active": false,
+      "position": [-594,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "Image"
+      ]    },
+    {
+      "name": "TextTitle",
+      "path": "UICamera/Canvas/PauseSplash/WhiteBand/TextTitle",
+      "active": false,
+      "position": [-2,700, -104,110, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "text": "Pause",
+      "scripts": [
+        "Text",
+        "Shadow"
+      ]    },
+    {
+      "name": "ButtonResume",
+      "path": "UICamera/Canvas/PauseSplash/WhiteBand/TextTitle/ButtonResume",
+      "active": false,
+      "position": [0,000, -121,079, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMSelectionBase"
+      ]    },
+    {
+      "name": "Container",
+      "path": "UICamera/Canvas/PauseSplash/WhiteBand/TextTitle/ButtonResume/Container",
+      "active": false,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "Background",
+      "path": "UICamera/Canvas/PauseSplash/WhiteBand/TextTitle/ButtonResume/Container/Background",
+      "active": false,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "Image",
+        "MMTouchButton",
+        "PauseButton",
+        "MMGetFocusOnEnable",
+        "Selectable"
+      ]    },
+    {
+      "name": "Text",
+      "path": "UICamera/Canvas/PauseSplash/WhiteBand/TextTitle/ButtonResume/Container/Text",
+      "active": false,
+      "position": [0,001, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "text": "RESUME",
+      "scripts": [
+        "Text",
+        "Shadow"
+      ]    },
+    {
+      "name": "ButtonRestart",
+      "path": "UICamera/Canvas/PauseSplash/WhiteBand/TextTitle/ButtonRestart",
+      "active": false,
+      "position": [0,000, -227,947, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMSelectionBase"
+      ]    },
+    {
+      "name": "Container",
+      "path": "UICamera/Canvas/PauseSplash/WhiteBand/TextTitle/ButtonRestart/Container",
+      "active": false,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "Background",
+      "path": "UICamera/Canvas/PauseSplash/WhiteBand/TextTitle/ButtonRestart/Container/Background",
+      "active": false,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "Image",
+        "MMTouchButton",
+        "LevelSelector",
+        "Selectable"
+      ]    },
+    {
+      "name": "Text",
+      "path": "UICamera/Canvas/PauseSplash/WhiteBand/TextTitle/ButtonRestart/Container/Text",
+      "active": false,
+      "position": [3,300, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "text": "RESTART LEVEL",
+      "scripts": [
+        "Text",
+        "Shadow"
+      ]    },
+    {
+      "name": "ButtonLevelSelection",
+      "path": "UICamera/Canvas/PauseSplash/WhiteBand/TextTitle/ButtonLevelSelection",
+      "active": false,
+      "position": [0,001, -334,915, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMSelectionBase"
+      ]    },
+    {
+      "name": "Container",
+      "path": "UICamera/Canvas/PauseSplash/WhiteBand/TextTitle/ButtonLevelSelection/Container",
+      "active": false,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "Background",
+      "path": "UICamera/Canvas/PauseSplash/WhiteBand/TextTitle/ButtonLevelSelection/Container/Background",
+      "active": false,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "Image",
+        "MMTouchButton",
+        "LevelSelector",
+        "Selectable"
+      ]    },
+    {
+      "name": "Text",
+      "path": "UICamera/Canvas/PauseSplash/WhiteBand/TextTitle/ButtonLevelSelection/Container/Text",
+      "active": false,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "text": "BACK TO LEVEL SELECTION",
+      "scripts": [
+        "Text",
+        "Shadow"
+      ]    },
+    {
+      "name": "PauseButton",
+      "path": "UICamera/Canvas/PauseButton",
+      "active": true,
+      "position": [-806,100, 500,710, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "text": "Button",
+      "scripts": [
+        "Image",
+        "Button",
+        "PauseButton"
+      ]    },
+    {
+      "name": "Text",
+      "path": "UICamera/Canvas/PauseButton/Text",
+      "active": true,
+      "position": [-100,925, 22,410, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "text": "Button",
+      "scripts": [
+        "Text"
+      ]    },
+    {
+      "name": "FPSCounter",
+      "path": "UICamera/Canvas/FPSCounter",
+      "active": true,
+      "position": [-846,000, -554,110, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,678, 0,678, 0,678],
+      "text": "FPS",
+      "scripts": [
+        "Text",
+        "MMFPSCounter"
+      ]    },
+    {
+      "name": "MMFlash",
+      "path": "UICamera/Canvas/MMFlash",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "Image",
+        "MMFlash"
+      ]    },
+    {
+      "name": "AchievementsVerticalLayoutGroup",
+      "path": "UICamera/Canvas/AchievementsVerticalLayoutGroup",
+      "active": true,
+      "position": [810,000, -311,110, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,500, 0,500, 0,500],
+      "scripts": [
+        "VerticalLayoutGroup",
+        "MMAchievementDisplayer"
+      ]    },
+    {
+      "name": "Fader",
+      "path": "UICamera/Canvas/Fader",
+      "active": true,
+      "position": [-0,001, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "Image",
+        "MMFader"
+      ]    },
+    {
+      "name": "MMFaderRound",
+      "path": "UICamera/Canvas/MMFaderRound",
+      "active": true,
+      "position": [0,000, 0,000, 1544,400],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMFaderRound"
+      ]    },
+    {
+      "name": "FaderRoundMask",
+      "path": "UICamera/Canvas/MMFaderRound/FaderRoundMask",
+      "active": true,
+      "position": [-406,000, 167,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [2,000, 2,000, 2,000],
+      "scripts": [
+        "Image"
+      ]    },
+    {
+      "name": "FaderRoundBackground",
+      "path": "UICamera/Canvas/MMFaderRound/FaderRoundBackground",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "Image"
+      ]    },
+    {
+      "name": "EventSystem",
+      "path": "UICamera/EventSystem",
+      "active": true,
+      "position": [44,000, -26,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "EventSystem",
+        "StandaloneInputModule"
+      ]    },
+    {
+      "name": "Corgi2DPostProcessingVolume",
+      "path": "Corgi2DPostProcessingVolume",
+      "active": true,
+      "position": [-104,820, 14,047, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "PostProcessVolume",
+        "MMBloomShaker",
+        "MMChromaticAberrationShaker",
+        "MMColorGradingShaker",
+        "MMLensDistortionShaker",
+        "MMVignetteShaker"
+      ]    },
+    {
+      "name": "Main Camera",
+      "path": "Main Camera",
+      "active": true,
+      "position": [-47,100, 0,800, -10,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "CameraController",
+        "ParallaxCamera",
+        "PostProcessLayer"
+      ]    },
+    {
+      "name": "Level",
+      "path": "Level",
+      "active": true,
+      "position": [-31,900, 5,400, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "OrangeVortex",
+      "path": "Level/OrangeVortex",
+      "active": true,
+      "position": [15,883, -4,086, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMAutoRotate",
+        "Teleporter"
+      ]    },
+    {
+      "name": "WhitePixels",
+      "path": "Level/OrangeVortex/WhitePixels",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "VortexFeedback",
+      "path": "Level/OrangeVortex/VortexFeedback",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "VortexBurst",
+      "path": "Level/OrangeVortex/VortexBurst",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "BlueVortex",
+      "path": "Level/BlueVortex",
+      "active": true,
+      "position": [23,133, -13,316, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMAutoRotate",
+        "Teleporter"
+      ]    },
+    {
+      "name": "WhitePixels",
+      "path": "Level/BlueVortex/WhitePixels",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "VortexFeedback",
+      "path": "Level/BlueVortex/VortexFeedback",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "VortexBurst",
+      "path": "Level/BlueVortex/VortexBurst",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "PushableBlock",
+      "path": "Level/PushableBlock",
+      "active": true,
+      "position": [28,409, -8,229, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "Pushable"
+      ]    },
+    {
+      "name": "Background",
+      "path": "Level/Background",
+      "active": true,
+      "position": [-5,826, -6,238, 5,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "ParallaxElement"
+      ]    },
+    {
+      "name": "bg-background-mountain-1-green",
+      "path": "Level/Background/bg-background-mountain-1-green",
+      "active": true,
+      "position": [-0,428, -1,929, -5,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "bg-background-mountain-2-green",
+      "path": "Level/Background/bg-background-mountain-2-green",
+      "active": true,
+      "position": [26,692, -0,269, -5,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "bg-background-mountain-3-green",
+      "path": "Level/Background/bg-background-mountain-3-green",
+      "active": true,
+      "position": [56,482, -0,049, -5,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "bg-background-mountain-1-green",
+      "path": "Level/Background/bg-background-mountain-1-green",
+      "active": true,
+      "position": [-68,411, -1,788, -5,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "bg-background-mountain-3",
+      "path": "Level/Background/bg-background-mountain-3",
+      "active": true,
+      "position": [-35,911, -3,200, -5,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "bg-background-mountain-1",
+      "path": "Level/Background/bg-background-mountain-1",
+      "active": true,
+      "position": [83,189, 1,712, -5,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "mesa-background-4",
+      "path": "Level/Background/mesa-background-4",
+      "active": true,
+      "position": [-9,374, 1,638, 15,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "LevelBackground"
+      ]    },
+    {
+      "name": "Ground",
+      "path": "Level/Ground",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "ground",
+      "path": "Level/Ground/ground",
+      "active": true,
+      "position": [-13,438, -14,610, 0,002],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "ground",
+      "path": "Level/Ground/ground/ground",
+      "active": true,
+      "position": [50,550, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "ground",
+      "path": "Level/Ground/ground/ground",
+      "active": true,
+      "position": [24,669, 0,001, -0,002],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "ground",
+      "path": "Level/Ground/ground/ground",
+      "active": true,
+      "position": [91,511, 0,004, -0,002],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "ground",
+      "path": "Level/Ground/ground/ground",
+      "active": true,
+      "position": [132,690, -0,014, 0,046],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "ground",
+      "path": "Level/Ground/ground/ground",
+      "active": true,
+      "position": [173,650, -0,014, 0,046],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "ground 1",
+      "path": "Level/Ground/ground/ground 1",
+      "active": true,
+      "position": [-81,639, -0,016, -0,002],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "ground 2",
+      "path": "Level/Ground/ground/ground 2",
+      "active": true,
+      "position": [-40,439, -0,016, -0,002],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "Platforms",
+      "path": "Level/Platforms",
+      "active": true,
+      "position": [-0,198, -3,110, 17,552],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "Platform20",
+      "path": "Level/Platforms/Platform20",
+      "active": true,
+      "position": [-20,500, 3,390, -17,550],
+      "rotation": [0,000, 0,000, 90,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "Platform5",
+      "path": "Level/Platforms/Platform5",
+      "active": true,
+      "position": [-28,700, -7,790, -17,550],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "OneWayPlatform",
+      "path": "Level/Platforms/OneWayPlatform",
+      "active": true,
+      "position": [-10,950, -5,680, -17,550],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "Platform17",
+      "path": "Level/Platforms/Platform17",
+      "active": true,
+      "position": [-6,080, -9,810, -17,550],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "Platform18",
+      "path": "Level/Platforms/Platform18",
+      "active": true,
+      "position": [50,350, -7,440, -17,550],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "Platform2",
+      "path": "Level/Platforms/Platform2",
+      "active": true,
+      "position": [36,820, -2,340, -17,550],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "Platform7",
+      "path": "Level/Platforms/Platform7",
+      "active": true,
+      "position": [4,445, 2,318, -17,552],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "Platform0",
+      "path": "Level/Platforms/Platform0",
+      "active": true,
+      "position": [28,440, -9,660, -17,550],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [-1,000, 1,000, 1,000]
+    },
+    {
+      "name": "Platform2",
+      "path": "Level/Platforms/Platform2",
+      "active": true,
+      "position": [-22,684, -5,947, -17,552],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "destructibleBlock",
+      "path": "Level/Platforms/destructibleBlock",
+      "active": true,
+      "position": [1,669, -12,124, -17,552],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "Health"
+      ]    },
+    {
+      "name": "DeathFeedbacks",
+      "path": "Level/Platforms/destructibleBlock/DeathFeedbacks",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "DamageFeedbacks",
+      "path": "Level/Platforms/destructibleBlock/DamageFeedbacks",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "Platform26",
+      "path": "Level/Platforms/Platform26",
+      "active": true,
+      "position": [-0,820, 20,200, -17,550],
+      "rotation": [0,000, 0,000, 90,000],
+      "scale": [1,000, -1,000, 1,000]
+    },
+    {
+      "name": "Platform27",
+      "path": "Level/Platforms/Platform27",
+      "active": true,
+      "position": [-96,600, 4,300, -17,500],
+      "rotation": [0,000, 0,000, 90,000],
+      "scale": [1,000, -1,000, 1,000]
+    },
+    {
+      "name": "destructibleBlock",
+      "path": "Level/Platforms/destructibleBlock",
+      "active": true,
+      "position": [1,090, -10,390, -17,550],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "Health"
+      ]    },
+    {
+      "name": "DeathFeedbacks",
+      "path": "Level/Platforms/destructibleBlock/DeathFeedbacks",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "DamageFeedbacks",
+      "path": "Level/Platforms/destructibleBlock/DamageFeedbacks",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "Jumper",
+      "path": "Level/Platforms/Jumper",
+      "active": true,
+      "position": [44,100, -12,104, -17,552],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "Jumper"
+      ]    },
+    {
+      "name": "Platform3",
+      "path": "Level/Platforms/Platform3",
+      "active": true,
+      "position": [-62,700, -6,300, -17,500],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "destructibleBlock",
+      "path": "Level/Platforms/destructibleBlock",
+      "active": true,
+      "position": [108,660, -12,150, -17,500],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "Health"
+      ]    },
+    {
+      "name": "DeathFeedbacks",
+      "path": "Level/Platforms/destructibleBlock/DeathFeedbacks",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "DamageFeedbacks",
+      "path": "Level/Platforms/destructibleBlock/DamageFeedbacks",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "Platform5",
+      "path": "Level/Platforms/Platform5",
+      "active": true,
+      "position": [-35,729, -7,816, -17,452],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [-1,000, 1,000, 1,000]
+    },
+    {
+      "name": "destructibleBlock",
+      "path": "Level/Platforms/destructibleBlock",
+      "active": true,
+      "position": [121,110, -12,180, -17,504],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "Health"
+      ]    },
+    {
+      "name": "DeathFeedbacks",
+      "path": "Level/Platforms/destructibleBlock/DeathFeedbacks",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "DamageFeedbacks",
+      "path": "Level/Platforms/destructibleBlock/DamageFeedbacks",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "Platform5",
+      "path": "Level/Platforms/Platform5",
+      "active": true,
+      "position": [173,381, -3,886, -17,502],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [-2,019, 2,019, 2,019]
+    },
+    {
+      "name": "Platform17",
+      "path": "Level/Platforms/Platform17",
+      "active": true,
+      "position": [93,480, -14,406, -17,502],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [-1,000, 1,000, 1,000]
+    },
+    {
+      "name": "OneWayPlatform",
+      "path": "Level/Platforms/OneWayPlatform",
+      "active": true,
+      "position": [96,127, -2,267, -17,504],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "Platform26",
+      "path": "Level/Platforms/Platform26",
+      "active": true,
+      "position": [155,666, -13,095, -17,504],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "Platform18",
+      "path": "Level/Platforms/Platform18",
+      "active": true,
+      "position": [158,375, -9,602, -17,504],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "Platform16",
+      "path": "Level/Platforms/Platform16",
+      "active": true,
+      "position": [132,141, 0,520, -17,504],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "Platform7",
+      "path": "Level/Platforms/Platform7",
+      "active": true,
+      "position": [112,466, 2,302, -17,504],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "Platform2",
+      "path": "Level/Platforms/Platform2",
+      "active": true,
+      "position": [145,187, -6,038, -17,504],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "Platform0",
+      "path": "Level/Platforms/Platform0",
+      "active": true,
+      "position": [134,421, -10,026, -17,502],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "Platform2",
+      "path": "Level/Platforms/Platform2",
+      "active": true,
+      "position": [85,337, -5,963, -17,504],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "Platform10",
+      "path": "Level/Platforms/Platform10",
+      "active": true,
+      "position": [77,350, -2,006, -17,504],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "Jumper",
+      "path": "Level/Platforms/Jumper",
+      "active": true,
+      "position": [123,490, -12,120, -17,504],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "Jumper"
+      ]    },
+    {
+      "name": "Jumper",
+      "path": "Level/Platforms/Jumper",
+      "active": true,
+      "position": [93,771, -12,096, -17,502],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "Jumper"
+      ]    },
+    {
+      "name": "OneWayPlatform 1",
+      "path": "Level/Platforms/OneWayPlatform 1",
+      "active": true,
+      "position": [-76,979, -2,316, -17,552],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "destructibleBlock",
+      "path": "Level/Platforms/destructibleBlock",
+      "active": true,
+      "position": [107,030, 3,760, -17,500],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "Health"
+      ]    },
+    {
+      "name": "DeathFeedbacks",
+      "path": "Level/Platforms/destructibleBlock/DeathFeedbacks",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "DamageFeedbacks",
+      "path": "Level/Platforms/destructibleBlock/DamageFeedbacks",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "destructibleBlock 1",
+      "path": "Level/Platforms/destructibleBlock 1",
+      "active": true,
+      "position": [-61,320, -3,760, -17,550],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "Health"
+      ]    },
+    {
+      "name": "DeathFeedbacks",
+      "path": "Level/Platforms/destructibleBlock 1/DeathFeedbacks",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "DamageFeedbacks",
+      "path": "Level/Platforms/destructibleBlock 1/DamageFeedbacks",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "destructibleBlock 2",
+      "path": "Level/Platforms/destructibleBlock 2",
+      "active": true,
+      "position": [-64,480, -12,120, -17,450],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "Health"
+      ]    },
+    {
+      "name": "DeathFeedbacks",
+      "path": "Level/Platforms/destructibleBlock 2/DeathFeedbacks",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "DamageFeedbacks",
+      "path": "Level/Platforms/destructibleBlock 2/DamageFeedbacks",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "Platform3",
+      "path": "Level/Platforms/Platform3",
+      "active": true,
+      "position": [-87,779, -5,916, -17,552],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "destructibleBlock 3",
+      "path": "Level/Platforms/destructibleBlock 3",
+      "active": true,
+      "position": [-47,090, -6,690, -17,550],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "Health"
+      ]    },
+    {
+      "name": "DeathFeedbacks",
+      "path": "Level/Platforms/destructibleBlock 3/DeathFeedbacks",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "DamageFeedbacks",
+      "path": "Level/Platforms/destructibleBlock 3/DamageFeedbacks",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "OneWayPlatform 2",
+      "path": "Level/Platforms/OneWayPlatform 2",
+      "active": true,
+      "position": [57,621, -7,316, -17,552],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "OneWayPlatform 3",
+      "path": "Level/Platforms/OneWayPlatform 3",
+      "active": true,
+      "position": [65,521, -5,016, -17,552],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "Platform19",
+      "path": "Level/Platforms/Platform19",
+      "active": true,
+      "position": [-72,079, -14,926, -17,452],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [-1,000, 1,000, 1,000]
+    },
+    {
+      "name": "Platform8",
+      "path": "Level/Platforms/Platform8",
+      "active": true,
+      "position": [-45,229, -8,136, -17,552],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "Jumper 1",
+      "path": "Level/Platforms/Jumper 1",
+      "active": true,
+      "position": [-56,139, -12,116, -17,552],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "Jumper"
+      ]    },
+    {
+      "name": "Platform17 (1)",
+      "path": "Level/Platforms/Platform17 (1)",
+      "active": true,
+      "position": [59,950, -14,406, -17,502],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [-1,000, 1,000, 1,000]
+    },
+    {
+      "name": "Trees",
+      "path": "Level/Trees",
+      "active": true,
+      "position": [30,275, -5,960, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "Grass8",
+      "path": "Level/Trees/Grass8",
+      "active": true,
+      "position": [8,050, 2,240, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "BackgroundTree"
+      ]    },
+    {
+      "name": "Tree6",
+      "path": "Level/Trees/Tree6",
+      "active": true,
+      "position": [5,080, 2,080, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "BackgroundTree"
+      ]    },
+    {
+      "name": "Tree9",
+      "path": "Level/Trees/Tree9",
+      "active": true,
+      "position": [-3,285, -3,535, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "BackgroundTree"
+      ]    },
+    {
+      "name": "Tree7",
+      "path": "Level/Trees/Tree7",
+      "active": true,
+      "position": [-80,880, -4,690, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "BackgroundTree"
+      ]    },
+    {
+      "name": "Tree1",
+      "path": "Level/Trees/Tree1",
+      "active": true,
+      "position": [-25,555, -10,260, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "BackgroundTree"
+      ]    },
+    {
+      "name": "Tree15",
+      "path": "Level/Trees/Tree15",
+      "active": true,
+      "position": [-50,525, -1,551, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "BackgroundTree"
+      ]    },
+    {
+      "name": "Tree4",
+      "path": "Level/Trees/Tree4",
+      "active": true,
+      "position": [-27,925, 5,725, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "BackgroundTree"
+      ]    },
+    {
+      "name": "Grass9",
+      "path": "Level/Trees/Grass9",
+      "active": true,
+      "position": [-27,925, -10,150, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "BackgroundTree"
+      ]    },
+    {
+      "name": "Tree1",
+      "path": "Level/Trees/Tree1",
+      "active": true,
+      "position": [-53,557, -1,772, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "BackgroundTree"
+      ]    },
+    {
+      "name": "Grass6",
+      "path": "Level/Trees/Grass6",
+      "active": true,
+      "position": [-38,360, -10,110, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "BackgroundTree"
+      ]    },
+    {
+      "name": "Grass3",
+      "path": "Level/Trees/Grass3",
+      "active": true,
+      "position": [-55,762, -1,386, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "BackgroundTree"
+      ]    },
+    {
+      "name": "Grass2",
+      "path": "Level/Trees/Grass2",
+      "active": true,
+      "position": [-117,252, -10,166, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "BackgroundTree"
+      ]    },
+    {
+      "name": "Grass3",
+      "path": "Level/Trees/Grass3",
+      "active": true,
+      "position": [-120,852, -1,366, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "BackgroundTree"
+      ]    },
+    {
+      "name": "Tree11",
+      "path": "Level/Trees/Tree11",
+      "active": true,
+      "position": [-115,752, -10,266, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "BackgroundTree"
+      ]    },
+    {
+      "name": "Tree1",
+      "path": "Level/Trees/Tree1",
+      "active": true,
+      "position": [-107,652, -10,366, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "BackgroundTree"
+      ]    },
+    {
+      "name": "Grass6",
+      "path": "Level/Trees/Grass6",
+      "active": true,
+      "position": [-122,752, -9,966, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "BackgroundTree"
+      ]    },
+    {
+      "name": "Tree2",
+      "path": "Level/Trees/Tree2",
+      "active": true,
+      "position": [-90,652, -10,266, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "BackgroundTree"
+      ]    },
+    {
+      "name": "Tree4",
+      "path": "Level/Trees/Tree4",
+      "active": true,
+      "position": [-72,912, -2,976, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "BackgroundTree"
+      ]    },
+    {
+      "name": "Tree3",
+      "path": "Level/Trees/Tree3",
+      "active": true,
+      "position": [-118,652, -1,766, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "BackgroundTree"
+      ]    },
+    {
+      "name": "Tree7",
+      "path": "Level/Trees/Tree7",
+      "active": true,
+      "position": [-125,370, -10,070, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "BackgroundTree"
+      ]    },
+    {
+      "name": "Tree15",
+      "path": "Level/Trees/Tree15",
+      "active": true,
+      "position": [-115,552, -1,566, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "BackgroundTree"
+      ]    },
+    {
+      "name": "Grass5",
+      "path": "Level/Trees/Grass5",
+      "active": true,
+      "position": [-110,352, -10,066, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "BackgroundTree"
+      ]    },
+    {
+      "name": "Grass9",
+      "path": "Level/Trees/Grass9",
+      "active": true,
+      "position": [-92,952, -10,166, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "BackgroundTree"
+      ]    },
+    {
+      "name": "Grass8",
+      "path": "Level/Trees/Grass8",
+      "active": true,
+      "position": [116,448, -1,407, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "BackgroundTree"
+      ]    },
+    {
+      "name": "Tree10",
+      "path": "Level/Trees/Tree10",
+      "active": true,
+      "position": [138,497, -10,006, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "BackgroundTree"
+      ]    },
+    {
+      "name": "Tree6",
+      "path": "Level/Trees/Tree6",
+      "active": true,
+      "position": [113,472, -1,572, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "BackgroundTree"
+      ]    },
+    {
+      "name": "Tree9",
+      "path": "Level/Trees/Tree9",
+      "active": true,
+      "position": [104,758, -4,146, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "BackgroundTree"
+      ]    },
+    {
+      "name": "Tree1",
+      "path": "Level/Trees/Tree1",
+      "active": true,
+      "position": [82,493, -10,226, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "BackgroundTree"
+      ]    },
+    {
+      "name": "Tree7",
+      "path": "Level/Trees/Tree7",
+      "active": true,
+      "position": [48,648, 1,184, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "BackgroundTree"
+      ]    },
+    {
+      "name": "Tree15",
+      "path": "Level/Trees/Tree15",
+      "active": true,
+      "position": [57,523, -1,517, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "BackgroundTree"
+      ]    },
+    {
+      "name": "Tree4",
+      "path": "Level/Trees/Tree4",
+      "active": true,
+      "position": [80,123, 5,759, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "BackgroundTree"
+      ]    },
+    {
+      "name": "Grass9",
+      "path": "Level/Trees/Grass9",
+      "active": true,
+      "position": [80,123, -10,116, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "BackgroundTree"
+      ]    },
+    {
+      "name": "Tree1",
+      "path": "Level/Trees/Tree1",
+      "active": true,
+      "position": [54,491, -1,737, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "BackgroundTree"
+      ]    },
+    {
+      "name": "Grass5",
+      "path": "Level/Trees/Grass5",
+      "active": true,
+      "position": [62,759, -10,061, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "BackgroundTree"
+      ]    },
+    {
+      "name": "Grass2",
+      "path": "Level/Trees/Grass2",
+      "active": true,
+      "position": [55,814, -10,116, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "BackgroundTree"
+      ]    },
+    {
+      "name": "Grass6",
+      "path": "Level/Trees/Grass6",
+      "active": true,
+      "position": [50,303, -9,950, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "BackgroundTree"
+      ]    },
+    {
+      "name": "Tree11",
+      "path": "Level/Trees/Tree11",
+      "active": true,
+      "position": [57,357, -10,226, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "BackgroundTree"
+      ]    },
+    {
+      "name": "Tree1",
+      "path": "Level/Trees/Tree1",
+      "active": true,
+      "position": [72,588, -10,336, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "BackgroundTree"
+      ]    },
+    {
+      "name": "Grass3",
+      "path": "Level/Trees/Grass3",
+      "active": true,
+      "position": [52,286, -1,352, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "BackgroundTree"
+      ]    },
+    {
+      "name": "Enemies",
+      "path": "Level/Enemies",
+      "active": true,
+      "position": [-9,334, -11,906, 1,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "blueRobot",
+      "path": "Level/Enemies/blueRobot",
+      "active": true,
+      "position": [17,626, -2,555, -2,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "CorgiController",
+        "DamageOnTouch",
+        "Health",
+        "AutoRespawn",
+        "Character",
+        "CharacterHorizontalMovement",
+        "CharacterHandleWeapon",
+        "AIWalk",
+        "AIShootOnSight",
+        "MMPoolableObject"
+      ]    },
+    {
+      "name": "DeathFeedbacks",
+      "path": "Level/Enemies/blueRobot/DeathFeedbacks",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "DamageFeedbacks",
+      "path": "Level/Enemies/blueRobot/DamageFeedbacks",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "Cactus",
+      "path": "Level/Enemies/Cactus",
+      "active": true,
+      "position": [16,976, 14,703, -2,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "DamageOnTouch"
+      ]    },
+    {
+      "name": "Urchin",
+      "path": "Level/Enemies/Urchin",
+      "active": true,
+      "position": [-9,980, 0,390, -2,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "KillPlayerOnTouch"
+      ]    },
+    {
+      "name": "urchinBurst",
+      "path": "Level/Enemies/Urchin/urchinBurst",
+      "active": true,
+      "position": [0,020, -0,051, 0,000],
+      "rotation": [270,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMAutoDestroyParticleSystem"
+      ]    },
+    {
+      "name": "Blob 2",
+      "path": "Level/Enemies/Blob 2",
+      "active": true,
+      "position": [91,877, -4,080, -1,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,500, 1,500, 1,000],
+      "scripts": [
+        "CorgiController",
+        "Health",
+        "AIWalk",
+        "DamageOnTouch",
+        "Stompable",
+        "Character",
+        "CharacterHorizontalMovement"
+      ]    },
+    {
+      "name": "DamageFeedbacks",
+      "path": "Level/Enemies/Blob 2/DamageFeedbacks",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "DeathFeedbacks",
+      "path": "Level/Enemies/Blob 2/DeathFeedbacks",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "Blob",
+      "path": "Level/Enemies/Blob",
+      "active": true,
+      "position": [85,787, -3,970, -1,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,800, 0,800, 0,800],
+      "scripts": [
+        "CorgiController",
+        "Health",
+        "AIWalk",
+        "DamageOnTouch",
+        "Stompable",
+        "Character",
+        "CharacterHorizontalMovement"
+      ]    },
+    {
+      "name": "DamageFeedbacks",
+      "path": "Level/Enemies/Blob/DamageFeedbacks",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "DeathFeedbacks",
+      "path": "Level/Enemies/Blob/DeathFeedbacks",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "Blob 3",
+      "path": "Level/Enemies/Blob 3",
+      "active": true,
+      "position": [96,877, -4,140, -1,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,300, 0,300, 0,800],
+      "scripts": [
+        "CorgiController",
+        "Health",
+        "AIWalk",
+        "DamageOnTouch",
+        "Stompable",
+        "Character",
+        "CharacterHorizontalMovement"
+      ]    },
+    {
+      "name": "DamageFeedbacks",
+      "path": "Level/Enemies/Blob 3/DamageFeedbacks",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "DeathFeedbacks",
+      "path": "Level/Enemies/Blob 3/DeathFeedbacks",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "Blob 1",
+      "path": "Level/Enemies/Blob 1",
+      "active": true,
+      "position": [81,167, -4,080, -1,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "CorgiController",
+        "Health",
+        "AIWalk",
+        "DamageOnTouch",
+        "Stompable",
+        "Character",
+        "CharacterHorizontalMovement"
+      ]    },
+    {
+      "name": "DamageFeedbacks",
+      "path": "Level/Enemies/Blob 1/DamageFeedbacks",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "DeathFeedbacks",
+      "path": "Level/Enemies/Blob 1/DeathFeedbacks",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "Cactus",
+      "path": "Level/Enemies/Cactus",
+      "active": true,
+      "position": [125,033, 14,683, -2,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "DamageOnTouch"
+      ]    },
+    {
+      "name": "Buzzsaw",
+      "path": "Level/Enemies/Buzzsaw",
+      "active": true,
+      "position": [142,621, 9,782, -2,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,500, 0,500, 1,000]
+    },
+    {
+      "name": "buzzsaw",
+      "path": "Level/Enemies/Buzzsaw/buzzsaw",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMAutoRotate",
+        "DamageOnTouch",
+        "MMPathMovement"
+      ]    },
+    {
+      "name": "Buzzsaw",
+      "path": "Level/Enemies/Buzzsaw",
+      "active": true,
+      "position": [140,251, 10,002, -2,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,500, 0,500, 1,000]
+    },
+    {
+      "name": "buzzsaw",
+      "path": "Level/Enemies/Buzzsaw/buzzsaw",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMAutoRotate",
+        "DamageOnTouch",
+        "MMPathMovement"
+      ]    },
+    {
+      "name": "RocketCannon",
+      "path": "Level/Enemies/RocketCannon",
+      "active": true,
+      "position": [164,807, -2,270, -1,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "ProjectileSpawner",
+      "path": "Level/Enemies/RocketCannon/ProjectileSpawner",
+      "active": true,
+      "position": [-1,080, 0,030, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "PathedProjectileSpawner"
+      ]    },
+    {
+      "name": "Destination",
+      "path": "Level/Enemies/RocketCannon/Destination",
+      "active": true,
+      "position": [-22,880, 0,070, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "Buzzsaw",
+      "path": "Level/Enemies/Buzzsaw",
+      "active": true,
+      "position": [-32,023, 2,250, -2,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,500, 0,500, 1,000]
+    },
+    {
+      "name": "buzzsaw",
+      "path": "Level/Enemies/Buzzsaw/buzzsaw",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMAutoRotate",
+        "DamageOnTouch",
+        "MMPathMovement"
+      ]    },
+    {
+      "name": "Blob",
+      "path": "Level/Enemies/Blob",
+      "active": true,
+      "position": [-60,793, -3,860, -1,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,800, 0,800, 0,800],
+      "scripts": [
+        "CorgiController",
+        "Health",
+        "AIWalk",
+        "DamageOnTouch",
+        "Stompable",
+        "Character",
+        "CharacterHorizontalMovement"
+      ]    },
+    {
+      "name": "DamageFeedbacks",
+      "path": "Level/Enemies/Blob/DamageFeedbacks",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "DeathFeedbacks",
+      "path": "Level/Enemies/Blob/DeathFeedbacks",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "Items",
+      "path": "Level/Items",
+      "active": true,
+      "position": [16,191, -10,084, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "stimpack",
+      "path": "Level/Items/stimpack",
+      "active": true,
+      "position": [-5,682, 12,605, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "stimpack",
+      "path": "Level/Items/stimpack/stimpack",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "Stimpack",
+        "AutoRespawn"
+      ]    },
+    {
+      "name": "PickFeedback",
+      "path": "Level/Items/stimpack/stimpack/PickFeedback",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "coin",
+      "path": "Level/Items/coin",
+      "active": true,
+      "position": [-46,570, 7,240, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "Coin",
+        "AutoRespawn"
+      ]    },
+    {
+      "name": "PickFeedback",
+      "path": "Level/Items/coin/PickFeedback",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "coin",
+      "path": "Level/Items/coin",
+      "active": true,
+      "position": [-38,180, 3,840, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "Coin",
+        "AutoRespawn"
+      ]    },
+    {
+      "name": "PickFeedback",
+      "path": "Level/Items/coin/PickFeedback",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "coin",
+      "path": "Level/Items/coin",
+      "active": true,
+      "position": [35,830, -2,970, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "Coin",
+        "AutoRespawn"
+      ]    },
+    {
+      "name": "PickFeedback",
+      "path": "Level/Items/coin/PickFeedback",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "stimpack",
+      "path": "Level/Items/stimpack",
+      "active": true,
+      "position": [34,230, 4,770, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "stimpack",
+      "path": "Level/Items/stimpack/stimpack",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "Stimpack",
+        "AutoRespawn"
+      ]    },
+    {
+      "name": "PickFeedback",
+      "path": "Level/Items/stimpack/stimpack/PickFeedback",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "coin",
+      "path": "Level/Items/coin",
+      "active": true,
+      "position": [10,726, -3,183, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "Coin",
+        "AutoRespawn"
+      ]    },
+    {
+      "name": "PickFeedback",
+      "path": "Level/Items/coin/PickFeedback",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "coin",
+      "path": "Level/Items/coin",
+      "active": true,
+      "position": [-18,518, -4,760, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "Coin",
+        "AutoRespawn"
+      ]    },
+    {
+      "name": "PickFeedback",
+      "path": "Level/Items/coin/PickFeedback",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "coin",
+      "path": "Level/Items/coin",
+      "active": true,
+      "position": [-6,475, -4,815, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "Coin",
+        "AutoRespawn"
+      ]    },
+    {
+      "name": "PickFeedback",
+      "path": "Level/Items/coin/PickFeedback",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "coin 2",
+      "path": "Level/Items/coin 2",
+      "active": true,
+      "position": [-55,267, 1,572, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "Coin",
+        "AutoRespawn"
+      ]    },
+    {
+      "name": "PickFeedback",
+      "path": "Level/Items/coin 2/PickFeedback",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "coin 10",
+      "path": "Level/Items/coin 10",
+      "active": true,
+      "position": [20,244, 7,018, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "Coin",
+        "AutoRespawn"
+      ]    },
+    {
+      "name": "PickFeedback",
+      "path": "Level/Items/coin 10/PickFeedback",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "coin 9",
+      "path": "Level/Items/coin 9",
+      "active": true,
+      "position": [-15,088, 10,628, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "Coin",
+        "AutoRespawn"
+      ]    },
+    {
+      "name": "PickFeedback",
+      "path": "Level/Items/coin 9/PickFeedback",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "coin 13",
+      "path": "Level/Items/coin 13",
+      "active": true,
+      "position": [116,753, 0,809, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "Coin",
+        "AutoRespawn"
+      ]    },
+    {
+      "name": "PickFeedback",
+      "path": "Level/Items/coin 13/PickFeedback",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "coin 8",
+      "path": "Level/Items/coin 8",
+      "active": true,
+      "position": [-16,414, 10,624, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "Coin",
+        "AutoRespawn"
+      ]    },
+    {
+      "name": "PickFeedback",
+      "path": "Level/Items/coin 8/PickFeedback",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "coin 5",
+      "path": "Level/Items/coin 5",
+      "active": true,
+      "position": [-28,740, 2,087, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "Coin",
+        "AutoRespawn"
+      ]    },
+    {
+      "name": "PickFeedback",
+      "path": "Level/Items/coin 5/PickFeedback",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "coin 11",
+      "path": "Level/Items/coin 11",
+      "active": true,
+      "position": [22,712, 7,018, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "Coin",
+        "AutoRespawn"
+      ]    },
+    {
+      "name": "PickFeedback",
+      "path": "Level/Items/coin 11/PickFeedback",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "coin 7",
+      "path": "Level/Items/coin 7",
+      "active": true,
+      "position": [-27,558, -5,172, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "Coin",
+        "AutoRespawn"
+      ]    },
+    {
+      "name": "PickFeedback",
+      "path": "Level/Items/coin 7/PickFeedback",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "coin 6",
+      "path": "Level/Items/coin 6",
+      "active": true,
+      "position": [-29,151, -5,171, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "Coin",
+        "AutoRespawn"
+      ]    },
+    {
+      "name": "PickFeedback",
+      "path": "Level/Items/coin 6/PickFeedback",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "coin 3",
+      "path": "Level/Items/coin 3",
+      "active": true,
+      "position": [-61,260, 1,801, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "Coin",
+        "AutoRespawn"
+      ]    },
+    {
+      "name": "PickFeedback",
+      "path": "Level/Items/coin 3/PickFeedback",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "coin 12",
+      "path": "Level/Items/coin 12",
+      "active": true,
+      "position": [60,281, -2,113, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "Coin",
+        "AutoRespawn"
+      ]    },
+    {
+      "name": "PickFeedback",
+      "path": "Level/Items/coin 12/PickFeedback",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "coin 4",
+      "path": "Level/Items/coin 4",
+      "active": true,
+      "position": [-90,738, -4,142, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "Coin",
+        "AutoRespawn"
+      ]    },
+    {
+      "name": "PickFeedback",
+      "path": "Level/Items/coin 4/PickFeedback",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "stimpack",
+      "path": "Level/Items/stimpack",
+      "active": true,
+      "position": [102,351, 12,564, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "stimpack",
+      "path": "Level/Items/stimpack/stimpack",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "Stimpack",
+        "AutoRespawn"
+      ]    },
+    {
+      "name": "PickFeedback",
+      "path": "Level/Items/stimpack/stimpack/PickFeedback",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "coin",
+      "path": "Level/Items/coin",
+      "active": true,
+      "position": [143,858, -3,697, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "Coin",
+        "AutoRespawn"
+      ]    },
+    {
+      "name": "PickFeedback",
+      "path": "Level/Items/coin/PickFeedback",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "stimpack",
+      "path": "Level/Items/stimpack",
+      "active": true,
+      "position": [142,259, 2,587, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "stimpack",
+      "path": "Level/Items/stimpack/stimpack",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "Stimpack",
+        "AutoRespawn"
+      ]    },
+    {
+      "name": "PickFeedback",
+      "path": "Level/Items/stimpack/stimpack/PickFeedback",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "stimpack",
+      "path": "Level/Items/stimpack",
+      "active": true,
+      "position": [115,855, 9,477, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "stimpack",
+      "path": "Level/Items/stimpack/stimpack",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "Stimpack",
+        "AutoRespawn"
+      ]    },
+    {
+      "name": "PickFeedback",
+      "path": "Level/Items/stimpack/stimpack/PickFeedback",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "coin",
+      "path": "Level/Items/coin",
+      "active": true,
+      "position": [118,501, 9,532, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "Coin",
+        "AutoRespawn"
+      ]    },
+    {
+      "name": "PickFeedback",
+      "path": "Level/Items/coin/PickFeedback",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "coin",
+      "path": "Level/Items/coin",
+      "active": true,
+      "position": [112,658, 9,477, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "Coin",
+        "AutoRespawn"
+      ]    },
+    {
+      "name": "PickFeedback",
+      "path": "Level/Items/coin/PickFeedback",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "coin",
+      "path": "Level/Items/coin",
+      "active": true,
+      "position": [118,758, -3,225, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "Coin",
+        "AutoRespawn"
+      ]    },
+    {
+      "name": "PickFeedback",
+      "path": "Level/Items/coin/PickFeedback",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "coin",
+      "path": "Level/Items/coin",
+      "active": true,
+      "position": [89,514, -4,802, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "Coin",
+        "AutoRespawn"
+      ]    },
+    {
+      "name": "PickFeedback",
+      "path": "Level/Items/coin/PickFeedback",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "coin",
+      "path": "Level/Items/coin",
+      "active": true,
+      "position": [101,557, -4,856, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "Coin",
+        "AutoRespawn"
+      ]    },
+    {
+      "name": "PickFeedback",
+      "path": "Level/Items/coin/PickFeedback",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "coin",
+      "path": "Level/Items/coin",
+      "active": true,
+      "position": [-71,818, 0,048, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "Coin",
+        "AutoRespawn"
+      ]    },
+    {
+      "name": "PickFeedback",
+      "path": "Level/Items/coin/PickFeedback",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "coin 1",
+      "path": "Level/Items/coin 1",
+      "active": true,
+      "position": [-66,098, 0,168, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "Coin",
+        "AutoRespawn"
+      ]    },
+    {
+      "name": "PickFeedback",
+      "path": "Level/Items/coin 1/PickFeedback",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "coin 3",
+      "path": "Level/Items/coin 3",
+      "active": true,
+      "position": [-83,568, -4,842, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "Coin",
+        "AutoRespawn"
+      ]    },
+    {
+      "name": "PickFeedback",
+      "path": "Level/Items/coin 3/PickFeedback",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "coin 14",
+      "path": "Level/Items/coin 14",
+      "active": true,
+      "position": [-44,910, 10,850, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "Coin",
+        "AutoRespawn"
+      ]    },
+    {
+      "name": "PickFeedback",
+      "path": "Level/Items/coin 14/PickFeedback",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "coin 15",
+      "path": "Level/Items/coin 15",
+      "active": true,
+      "position": [-43,400, 10,320, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "Coin",
+        "AutoRespawn"
+      ]    },
+    {
+      "name": "PickFeedback",
+      "path": "Level/Items/coin 15/PickFeedback",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "Checkpoints",
+      "path": "Level/Checkpoints",
+      "active": true,
+      "position": [7,283, -3,313, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "LevelStart",
+      "path": "Level/Checkpoints/LevelStart",
+      "active": true,
+      "position": [-99,500, -8,200, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "CheckPoint"
+      ]    },
+    {
+      "name": "CheckPoint1",
+      "path": "Level/Checkpoints/CheckPoint1",
+      "active": true,
+      "position": [-0,800, 2,400, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "CheckPoint"
+      ]    },
+    {
+      "name": "Restarter",
+      "path": "Level/Checkpoints/Restarter",
+      "active": true,
+      "position": [26,288, -20,897, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "LevelRestarter"
+      ]    },
+    {
+      "name": "GateToNextLevel",
+      "path": "Level/Checkpoints/GateToNextLevel",
+      "active": true,
+      "position": [158,440, -11,600, -10,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "FinishLevel"
+      ]    },
+    {
+      "name": "finalFlag",
+      "path": "Level/Checkpoints/GateToNextLevel/finalFlag",
+      "active": true,
+      "position": [0,307, 0,028, 10,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "OneWayPlatform",
+      "path": "Level/Checkpoints/OneWayPlatform",
+      "active": true,
+      "position": [-21,920, 9,230, 0,000],
+      "rotation": [0,000, 0,000, 342,970],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "OneWayPlatform",
+      "path": "Level/Checkpoints/OneWayPlatform",
+      "active": true,
+      "position": [-17,340, 0,290, 0,000],
+      "rotation": [0,000, 0,000, 11,340],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "OneWayPlatform 1",
+      "path": "Level/Checkpoints/OneWayPlatform 1",
+      "active": true,
+      "position": [-34,650, 2,530, 0,000],
+      "rotation": [0,000, 0,000, 342,970],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "Particles",
+      "path": "Level/Particles",
+      "active": true,
+      "position": [4,257, -5,158, 100,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "MistGenerator",
+      "path": "Level/Particles/MistGenerator",
+      "active": true,
+      "position": [36,600, -15,500, -97,000],
+      "rotation": [270,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMAutoDestroyParticleSystem"
+      ]    },
+    {
+      "name": "LightRaysGenerator",
+      "path": "Level/Particles/LightRaysGenerator",
+      "active": true,
+      "position": [31,500, -3,500, -97,000],
+      "rotation": [270,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMAutoDestroyParticleSystem"
+      ]    },
+    {
+      "name": "NPCs",
+      "path": "Level/NPCs",
+      "active": true,
+      "position": [-89,664, -13,330, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "HeavyCorgi",
+      "path": "Level/NPCs/HeavyCorgi",
+      "active": true,
+      "position": [11,667, -2,716, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [-1,000, 1,000, 1,000]
+    },
+    {
+      "name": "Model",
+      "path": "Level/NPCs/HeavyCorgi/Model",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,250, 0,250, 0,250]
+    },
+    {
+      "name": "root",
+      "path": "Level/NPCs/HeavyCorgi/Model/root",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "body",
+      "path": "Level/NPCs/HeavyCorgi/Model/root/body",
+      "active": true,
+      "position": [0,313, 4,455, 0,000],
+      "rotation": [0,000, 0,000, 81,930],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "head",
+      "path": "Level/NPCs/HeavyCorgi/Model/root/body/head",
+      "active": true,
+      "position": [4,793, 1,193, 0,000],
+      "rotation": [0,000, 0,000, 300,340],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "eyes",
+      "path": "Level/NPCs/HeavyCorgi/Model/root/body/head/eyes",
+      "active": true,
+      "position": [0,512, 0,377, 0,000],
+      "rotation": [0,000, 0,000, 339,700],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "eyes",
+      "path": "Level/NPCs/HeavyCorgi/Model/root/body/head/eyes/eyes",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "eyes",
+      "path": "Level/NPCs/HeavyCorgi/Model/root/body/head/eyes/eyes/eyes",
+      "active": true,
+      "position": [0,698, -0,003, 0,000],
+      "rotation": [0,000, 0,000, 358,050],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "left ear",
+      "path": "Level/NPCs/HeavyCorgi/Model/root/body/head/left ear",
+      "active": true,
+      "position": [0,245, 1,035, 0,000],
+      "rotation": [0,000, 0,000, 70,430],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "ear1",
+      "path": "Level/NPCs/HeavyCorgi/Model/root/body/head/left ear/ear1",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "ear1",
+      "path": "Level/NPCs/HeavyCorgi/Model/root/body/head/left ear/ear1/ear1",
+      "active": true,
+      "position": [0,618, 0,082, 0,000],
+      "rotation": [0,000, 0,000, 267,300],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "right ear",
+      "path": "Level/NPCs/HeavyCorgi/Model/root/body/head/right ear",
+      "active": true,
+      "position": [1,742, 0,576, 0,000],
+      "rotation": [0,000, 0,000, 69,080],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "ear2",
+      "path": "Level/NPCs/HeavyCorgi/Model/root/body/head/right ear/ear2",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "ear2",
+      "path": "Level/NPCs/HeavyCorgi/Model/root/body/head/right ear/ear2/ear2",
+      "active": true,
+      "position": [0,471, -0,046, 0,000],
+      "rotation": [0,000, 0,000, 268,650],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "head",
+      "path": "Level/NPCs/HeavyCorgi/Model/root/body/head/head",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "head",
+      "path": "Level/NPCs/HeavyCorgi/Model/root/body/head/head/head",
+      "active": true,
+      "position": [0,811, 0,229, 0,000],
+      "rotation": [0,000, 0,000, 337,740],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "nose",
+      "path": "Level/NPCs/HeavyCorgi/Model/root/body/head/nose",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "nose",
+      "path": "Level/NPCs/HeavyCorgi/Model/root/body/head/nose/nose",
+      "active": true,
+      "position": [1,153, -0,321, 0,000],
+      "rotation": [0,000, 0,000, 337,740],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "left arm top",
+      "path": "Level/NPCs/HeavyCorgi/Model/root/body/left arm top",
+      "active": true,
+      "position": [3,262, 3,455, 0,000],
+      "rotation": [0,000, 0,000, 181,360],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "left arm bottom",
+      "path": "Level/NPCs/HeavyCorgi/Model/root/body/left arm top/left arm bottom",
+      "active": true,
+      "position": [3,279, 0,003, 0,000],
+      "rotation": [0,000, 0,000, 359,080],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "left hand",
+      "path": "Level/NPCs/HeavyCorgi/Model/root/body/left arm top/left arm bottom/left hand",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "left hand",
+      "path": "Level/NPCs/HeavyCorgi/Model/root/body/left arm top/left arm bottom/left hand/left hand",
+      "active": true,
+      "position": [2,926, 0,546, 0,000],
+      "rotation": [0,000, 0,000, 97,340],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "left arm",
+      "path": "Level/NPCs/HeavyCorgi/Model/root/body/left arm top/left arm",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "left arm",
+      "path": "Level/NPCs/HeavyCorgi/Model/root/body/left arm top/left arm/left arm",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "left leg top",
+      "path": "Level/NPCs/HeavyCorgi/Model/root/body/left leg top",
+      "active": true,
+      "position": [-0,168, 1,364, 0,000],
+      "rotation": [0,000, 0,000, 199,620],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "left leg bottom",
+      "path": "Level/NPCs/HeavyCorgi/Model/root/body/left leg top/left leg bottom",
+      "active": true,
+      "position": [1,985, 0,015, 0,000],
+      "rotation": [0,000, 0,000, 324,240],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "left foot",
+      "path": "Level/NPCs/HeavyCorgi/Model/root/body/left leg top/left leg bottom/left foot",
+      "active": true,
+      "position": [2,583, -0,004, 0,000],
+      "rotation": [0,000, 0,000, 108,840],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "left foot",
+      "path": "Level/NPCs/HeavyCorgi/Model/root/body/left leg top/left leg bottom/left foot/left foot",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "left foot",
+      "path": "Level/NPCs/HeavyCorgi/Model/root/body/left leg top/left leg bottom/left foot/left foot/left foot",
+      "active": true,
+      "position": [0,284, 0,030, 0,000],
+      "rotation": [0,000, 0,000, 5,380],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "left leg bottom",
+      "path": "Level/NPCs/HeavyCorgi/Model/root/body/left leg top/left leg bottom/left leg bottom",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "left leg bottom",
+      "path": "Level/NPCs/HeavyCorgi/Model/root/body/left leg top/left leg bottom/left leg bottom/left leg bottom",
+      "active": true,
+      "position": [1,231, -0,151, 0,000],
+      "rotation": [0,000, 0,000, 114,220],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "left leg top",
+      "path": "Level/NPCs/HeavyCorgi/Model/root/body/left leg top/left leg top",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "left leg top",
+      "path": "Level/NPCs/HeavyCorgi/Model/root/body/left leg top/left leg top/left leg top",
+      "active": true,
+      "position": [0,999, 0,030, 0,000],
+      "rotation": [0,000, 0,000, 78,450],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "light",
+      "path": "Level/NPCs/HeavyCorgi/Model/root/body/light",
+      "active": true,
+      "position": [2,482, -0,816, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "light",
+      "path": "Level/NPCs/HeavyCorgi/Model/root/body/light/light",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "light",
+      "path": "Level/NPCs/HeavyCorgi/Model/root/body/light/light/light",
+      "active": true,
+      "position": [-0,091, 0,104, 0,000],
+      "rotation": [0,000, 0,000, 278,070],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "right arm top",
+      "path": "Level/NPCs/HeavyCorgi/Model/root/body/right arm top",
+      "active": true,
+      "position": [4,065, -2,019, 0,000],
+      "rotation": [0,000, 0,000, 184,020],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "right arm bottom",
+      "path": "Level/NPCs/HeavyCorgi/Model/root/body/right arm top/right arm bottom",
+      "active": true,
+      "position": [2,861, -0,019, 0,000],
+      "rotation": [0,000, 0,000, 3,170],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "hand",
+      "path": "Level/NPCs/HeavyCorgi/Model/root/body/right arm top/right arm bottom/hand",
+      "active": true,
+      "position": [3,060, -0,010, 0,000],
+      "rotation": [0,000, 0,000, 0,450],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "right hand",
+      "path": "Level/NPCs/HeavyCorgi/Model/root/body/right arm top/right arm bottom/hand/right hand",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "right hand",
+      "path": "Level/NPCs/HeavyCorgi/Model/root/body/right arm top/right arm bottom/hand/right hand/right hand",
+      "active": true,
+      "position": [0,113, -0,305, 0,000],
+      "rotation": [0,000, 0,000, 90,700],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "right arm",
+      "path": "Level/NPCs/HeavyCorgi/Model/root/body/right arm top/right arm",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "right arm",
+      "path": "Level/NPCs/HeavyCorgi/Model/root/body/right arm top/right arm/right arm",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "right leg top",
+      "path": "Level/NPCs/HeavyCorgi/Model/root/body/right leg top",
+      "active": true,
+      "position": [0,177, -0,929, 0,000],
+      "rotation": [0,000, 0,000, 210,720],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "right leg bottom",
+      "path": "Level/NPCs/HeavyCorgi/Model/root/body/right leg top/right leg bottom",
+      "active": true,
+      "position": [2,207, 0,014, 0,000],
+      "rotation": [0,000, 0,000, 316,160],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "right leg foot",
+      "path": "Level/NPCs/HeavyCorgi/Model/root/body/right leg top/right leg bottom/right leg foot",
+      "active": true,
+      "position": [2,445, -0,003, 0,000],
+      "rotation": [0,000, 0,000, 100,340],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "right foot",
+      "path": "Level/NPCs/HeavyCorgi/Model/root/body/right leg top/right leg bottom/right leg foot/right foot",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "right foot",
+      "path": "Level/NPCs/HeavyCorgi/Model/root/body/right leg top/right leg bottom/right leg foot/right foot/right foot",
+      "active": true,
+      "position": [0,137, 0,025, 0,000],
+      "rotation": [0,000, 0,000, 10,850],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "right leg bottom",
+      "path": "Level/NPCs/HeavyCorgi/Model/root/body/right leg top/right leg bottom/right leg bottom",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "right leg bottom",
+      "path": "Level/NPCs/HeavyCorgi/Model/root/body/right leg top/right leg bottom/right leg bottom/right leg bottom",
+      "active": true,
+      "position": [1,144, -0,212, 0,000],
+      "rotation": [0,000, 0,000, 111,190],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "right leg top",
+      "path": "Level/NPCs/HeavyCorgi/Model/root/body/right leg top/right leg top",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "right leg top",
+      "path": "Level/NPCs/HeavyCorgi/Model/root/body/right leg top/right leg top/right leg top",
+      "active": true,
+      "position": [1,128, 0,025, 0,000],
+      "rotation": [0,000, 0,000, 67,270],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "body",
+      "path": "Level/NPCs/HeavyCorgi/Model/root/body/body",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "body",
+      "path": "Level/NPCs/HeavyCorgi/Model/root/body/body/body",
+      "active": true,
+      "position": [2,740, 0,782, 0,000],
+      "rotation": [0,000, 0,000, 278,070],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "gem",
+      "path": "Level/NPCs/HeavyCorgi/Model/root/body/gem",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "gem",
+      "path": "Level/NPCs/HeavyCorgi/Model/root/body/gem/gem",
+      "active": true,
+      "position": [2,445, -0,770, 0,000],
+      "rotation": [0,000, 0,000, 278,070],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "collar",
+      "path": "Level/NPCs/HeavyCorgi/Model/root/body/collar",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "collar",
+      "path": "Level/NPCs/HeavyCorgi/Model/root/body/collar/collar",
+      "active": true,
+      "position": [5,967, 1,028, 0,000],
+      "rotation": [0,000, 0,000, 278,070],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "left foot2",
+      "path": "Level/NPCs/HeavyCorgi/Model/root/left foot2",
+      "active": true,
+      "position": [-0,006, 0,071, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "left hand",
+      "path": "Level/NPCs/HeavyCorgi/Model/root/left hand",
+      "active": true,
+      "position": [-3,139, 0,977, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "left leg",
+      "path": "Level/NPCs/HeavyCorgi/Model/root/left leg",
+      "active": true,
+      "position": [-1,010, 0,179, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "right foot",
+      "path": "Level/NPCs/HeavyCorgi/Model/root/right foot",
+      "active": true,
+      "position": [1,990, 0,059, 0,000],
+      "rotation": [0,000, 0,000, 347,260],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "right hand",
+      "path": "Level/NPCs/HeavyCorgi/Model/root/right hand",
+      "active": true,
+      "position": [2,742, 1,238, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "right leg",
+      "path": "Level/NPCs/HeavyCorgi/Model/root/right leg",
+      "active": true,
+      "position": [1,341, 0,189, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "DialogueZone",
+      "path": "Level/NPCs/DialogueZone",
+      "active": true,
+      "position": [11,237, -1,246, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "DialogueZone"
+      ]    },
+    {
+      "name": "Follower",
+      "path": "Level/NPCs/Follower",
+      "active": true,
+      "position": [-5,660, 3,060, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,750, 0,750, 1,000],
+      "scripts": [
+        "CorgiController",
+        "Character",
+        "CharacterHorizontalMovement",
+        "CharacterRun",
+        "CharacterJump",
+        "CharacterJetpack",
+        "AIFollow"
+      ]    },
+    {
+      "name": "headCollider",
+      "path": "Level/NPCs/Follower/headCollider",
+      "active": true,
+      "position": [-0,158, 0,377, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "jetpackFlamesEmitter",
+      "path": "Level/NPCs/Follower/jetpackFlamesEmitter",
+      "active": true,
+      "position": [-0,456, -0,571, 0,000],
+      "rotation": [74,630, 270,000, 270,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "projectileFireLocation",
+      "path": "Level/NPCs/Follower/projectileFireLocation",
+      "active": true,
+      "position": [1,060, -0,319, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "shellsFireLocation",
+      "path": "Level/NPCs/Follower/shellsFireLocation",
+      "active": true,
+      "position": [-0,350, -0,320, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "flamesFireLocation",
+      "path": "Level/NPCs/Follower/flamesFireLocation",
+      "active": true,
+      "position": [1,250, -0,320, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "Water",
+      "path": "Level/Water",
+      "active": true,
+      "position": [-17,429, -13,644, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [2,700, 0,510, 1,000],
+      "scripts": [
+        "CorgiControllerPhysicsVolume2D",
+        "Water",
+        "CharacterJumpOverride"
+      ]    },
+    {
+      "name": "water-top",
+      "path": "Level/Water/water-top",
+      "active": true,
+      "position": [-0,078, 4,875, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,741, 1,961, 1,000]
+    },
+    {
+      "name": "BubblesEmitter",
+      "path": "Level/Water/BubblesEmitter",
+      "active": true,
+      "position": [0,093, -4,627, 0,000],
+      "rotation": [270,000, 0,000, 0,000],
+      "scale": [0,370, 1,000, 1,961],
+      "scripts": [
+        "MMAutoDestroyParticleSystem"
+      ]    },
+    {
+      "name": "RocketPlatform",
+      "path": "Level/RocketPlatform",
+      "active": true,
+      "position": [0,629, -9,495, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MovingPlatform"
+      ]    },
+    {
+      "name": "MovingPlatformReactor",
+      "path": "Level/RocketPlatform/MovingPlatformReactor",
+      "active": true,
+      "position": [-1,120, -0,292, 1,000],
+      "rotation": [89,354, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "MovingPlatformReactor",
+      "path": "Level/RocketPlatform/MovingPlatformReactor",
+      "active": true,
+      "position": [0,002, -0,279, 1,000],
+      "rotation": [89,354, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "MovingPlatformReactor",
+      "path": "Level/RocketPlatform/MovingPlatformReactor",
+      "active": true,
+      "position": [1,195, -0,265, 1,000],
+      "rotation": [89,354, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "RocketPlatform (2)",
+      "path": "Level/RocketPlatform (2)",
+      "active": true,
+      "position": [-7,870, 1,410, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MovingPlatform"
+      ]    },
+    {
+      "name": "MovingPlatformReactor",
+      "path": "Level/RocketPlatform (2)/MovingPlatformReactor",
+      "active": true,
+      "position": [-1,120, -0,292, 1,000],
+      "rotation": [89,354, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "MovingPlatformReactor",
+      "path": "Level/RocketPlatform (2)/MovingPlatformReactor",
+      "active": true,
+      "position": [0,002, -0,279, 1,000],
+      "rotation": [89,354, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "MovingPlatformReactor",
+      "path": "Level/RocketPlatform (2)/MovingPlatformReactor",
+      "active": true,
+      "position": [1,195, -0,265, 1,000],
+      "rotation": [89,354, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "RocketPlatform (1)",
+      "path": "Level/RocketPlatform (1)",
+      "active": true,
+      "position": [18,900, 0,300, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MovingPlatform"
+      ]    },
+    {
+      "name": "MovingPlatformReactor",
+      "path": "Level/RocketPlatform (1)/MovingPlatformReactor",
+      "active": true,
+      "position": [-1,120, -0,292, 1,000],
+      "rotation": [89,354, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "MovingPlatformReactor",
+      "path": "Level/RocketPlatform (1)/MovingPlatformReactor",
+      "active": true,
+      "position": [0,002, -0,279, 1,000],
+      "rotation": [89,354, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "MovingPlatformReactor",
+      "path": "Level/RocketPlatform (1)/MovingPlatformReactor",
+      "active": true,
+      "position": [1,195, -0,265, 1,000],
+      "rotation": [89,354, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "Background",
+      "path": "Level/Background",
+      "active": true,
+      "position": [96,100, -9,200, 5,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "ParallaxElement"
+      ]    },
+    {
+      "name": "bg-background-mountain-1-green",
+      "path": "Level/Background/bg-background-mountain-1-green",
+      "active": true,
+      "position": [-0,428, -1,929, -5,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "bg-background-mountain-2-green",
+      "path": "Level/Background/bg-background-mountain-2-green",
+      "active": true,
+      "position": [26,692, -0,269, -5,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "bg-background-mountain-3-green",
+      "path": "Level/Background/bg-background-mountain-3-green",
+      "active": true,
+      "position": [56,482, -0,049, -5,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    }
+  ]
+}

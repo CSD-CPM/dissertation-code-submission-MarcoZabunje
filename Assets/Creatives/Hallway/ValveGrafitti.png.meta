@@ -1,0 +1,988 @@
+fileFormatVersion: 2
+guid: a12360730719a414d9f0b0b217071aac
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1401189113922457411
+    second: ValveGrafitti_0
+  - first:
+      213: -1202129644242893098
+    second: ValveGrafitti_1
+  - first:
+      213: 4069886600535385415
+    second: ValveGrafitti_2
+  - first:
+      213: 3753114628700713683
+    second: ValveGrafitti_3
+  - first:
+      213: 2942241311020969228
+    second: ValveGrafitti_4
+  - first:
+      213: -161079342407217373
+    second: ValveGrafitti_5
+  - first:
+      213: -8561538659894235486
+    second: ValveGrafitti_6
+  - first:
+      213: 2191110744548002884
+    second: ValveGrafitti_7
+  - first:
+      213: -6174086114281684949
+    second: ValveGrafitti_8
+  - first:
+      213: -2715223981789575825
+    second: ValveGrafitti_9
+  - first:
+      213: -1068217750923542913
+    second: ValveGrafitti_10
+  - first:
+      213: -53806813134668201
+    second: ValveGrafitti_11
+  - first:
+      213: 8523812645303687044
+    second: ValveGrafitti_12
+  - first:
+      213: 8447671892974527854
+    second: ValveGrafitti_13
+  - first:
+      213: -3842072639146754841
+    second: ValveGrafitti_14
+  - first:
+      213: 196337891711670739
+    second: ValveGrafitti_15
+  - first:
+      213: -297722317896173051
+    second: ValveGrafitti_16
+  - first:
+      213: -1788275272033899390
+    second: ValveGrafitti_17
+  - first:
+      213: 9024085956515325150
+    second: ValveGrafitti_18
+  - first:
+      213: 6621021374417091558
+    second: ValveGrafitti_19
+  - first:
+      213: -2067387376848989423
+    second: ValveGrafitti_20
+  - first:
+      213: 4890520306095655488
+    second: ValveGrafitti_21
+  - first:
+      213: 1575106219599434670
+    second: ValveGrafitti_22
+  - first:
+      213: -8525719665343532112
+    second: ValveGrafitti_23
+  - first:
+      213: -426092299906733808
+    second: ValveGrafitti_24
+  - first:
+      213: -8298063043541335269
+    second: ValveGrafitti_25
+  - first:
+      213: -2056213085149697939
+    second: ValveGrafitti_26
+  - first:
+      213: 5826333893613341596
+    second: ValveGrafitti_27
+  - first:
+      213: -1824206803445391983
+    second: ValveGrafitti_28
+  - first:
+      213: -4142033276367773605
+    second: ValveGrafitti_29
+  - first:
+      213: -1971041298564715018
+    second: ValveGrafitti_30
+  - first:
+      213: 5751897745975338886
+    second: ValveGrafitti_31
+  - first:
+      213: -2134143346956272953
+    second: ValveGrafitti_32
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ValveGrafitti_0
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 0
+        width: 775
+        height: 1024
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34f0e764316027310800000000000000
+      internalID: 1401189113922457411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ValveGrafitti_1
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 527
+        width: 115
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d68fec257d215fe0800000000000000
+      internalID: -1202129644242893098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ValveGrafitti_2
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 639
+        width: 40
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 745a80dcc442b7830800000000000000
+      internalID: 4069886600535385415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ValveGrafitti_3
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 657
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d23705beddb51430800000000000000
+      internalID: 3753114628700713683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ValveGrafitti_4
+      rect:
+        serializedVersion: 2
+        x: 827
+        y: 1
+        width: 697
+        height: 1023
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0d62ea32e0f4d820800000000000000
+      internalID: 2942241311020969228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ValveGrafitti_5
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 622
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32f0a27013bb3cdf0800000000000000
+      internalID: -161079342407217373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ValveGrafitti_6
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 527
+        width: 140
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2aeea3623fd4f2980800000000000000
+      internalID: -8561538659894235486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ValveGrafitti_7
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 527
+        width: 91
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44c4358fc93686e10800000000000000
+      internalID: 2191110744548002884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ValveGrafitti_8
+      rect:
+        serializedVersion: 2
+        x: 774
+        y: 519
+        width: 110
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b208199046d315aa0800000000000000
+      internalID: -6174086114281684949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ValveGrafitti_9
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 523
+        width: 107
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f658fc7ac26915ad0800000000000000
+      internalID: -2715223981789575825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ValveGrafitti_10
+      rect:
+        serializedVersion: 2
+        x: 1049
+        y: 522
+        width: 112
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7e7f6d7d9dec21f0800000000000000
+      internalID: -1068217750923542913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ValveGrafitti_11
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 525
+        width: 116
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75ebc901df6d04ff0800000000000000
+      internalID: -53806813134668201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ValveGrafitti_12
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 519
+        width: 40
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4871f47907aaa4670800000000000000
+      internalID: 8523812645303687044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ValveGrafitti_13
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 317
+        width: 113
+        height: 180
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e656cc734d82c3570800000000000000
+      internalID: 8447671892974527854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ValveGrafitti_14
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 438
+        width: 41
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ecf8667a473eaac0800000000000000
+      internalID: -3842072639146754841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ValveGrafitti_15
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 321
+        width: 93
+        height: 171
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d95c63b54889b200800000000000000
+      internalID: 196337891711670739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ValveGrafitti_16
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 321
+        width: 101
+        height: 163
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50ab71811274edbf0800000000000000
+      internalID: -297722317896173051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ValveGrafitti_17
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 323
+        width: 100
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28cedc16d15ce27e0800000000000000
+      internalID: -1788275272033899390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ValveGrafitti_18
+      rect:
+        serializedVersion: 2
+        x: 993
+        y: 320
+        width: 93
+        height: 180
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed4efa4ad5efb3d70800000000000000
+      internalID: 9024085956515325150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ValveGrafitti_19
+      rect:
+        serializedVersion: 2
+        x: 1078
+        y: 425
+        width: 32
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6eb36604cd792eb50800000000000000
+      internalID: 6621021374417091558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ValveGrafitti_20
+      rect:
+        serializedVersion: 2
+        x: 1124
+        y: 323
+        width: 73
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1131acd522a2f43e0800000000000000
+      internalID: -2067387376848989423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ValveGrafitti_21
+      rect:
+        serializedVersion: 2
+        x: 1276
+        y: 325
+        width: 94
+        height: 164
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04a8aabae4e9ed340800000000000000
+      internalID: 4890520306095655488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ValveGrafitti_22
+      rect:
+        serializedVersion: 2
+        x: 1365
+        y: 395
+        width: 93
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea39bbee2c6ebd510800000000000000
+      internalID: 1575106219599434670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ValveGrafitti_23
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 323
+        width: 37
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b3f2a4b22f8ea980800000000000000
+      internalID: -8525719665343532112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ValveGrafitti_24
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 325
+        width: 96
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 019a78e8f47361af0800000000000000
+      internalID: -426092299906733808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ValveGrafitti_25
+      rect:
+        serializedVersion: 2
+        x: 757
+        y: 326
+        width: 80
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b130ced70ab57dc80800000000000000
+      internalID: -8298063043541335269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ValveGrafitti_26
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 325
+        width: 99
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d686425e71dd673e0800000000000000
+      internalID: -2056213085149697939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ValveGrafitti_27
+      rect:
+        serializedVersion: 2
+        x: 1082
+        y: 322
+        width: 39
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9b44a79ecb4bd050800000000000000
+      internalID: 5826333893613341596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ValveGrafitti_28
+      rect:
+        serializedVersion: 2
+        x: 1087
+        y: 410
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19d59cbc39d1fa6e0800000000000000
+      internalID: -1824206803445391983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ValveGrafitti_29
+      rect:
+        serializedVersion: 2
+        x: 1197
+        y: 323
+        width: 92
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b50604a3eaa8486c0800000000000000
+      internalID: -4142033276367773605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ValveGrafitti_30
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 387
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fdec69c16475a4e0800000000000000
+      internalID: -1971041298564715018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ValveGrafitti_31
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 350
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 687ea3d6688d2df40800000000000000
+      internalID: 5751897745975338886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ValveGrafitti_32
+      rect:
+        serializedVersion: 2
+        x: 1399
+        y: 335
+        width: 37
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ca78e0eeeff162e0800000000000000
+      internalID: -2134143346956272953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ValveGrafitti_0: 1401189113922457411
+      ValveGrafitti_1: -1202129644242893098
+      ValveGrafitti_10: -1068217750923542913
+      ValveGrafitti_11: -53806813134668201
+      ValveGrafitti_12: 8523812645303687044
+      ValveGrafitti_13: 8447671892974527854
+      ValveGrafitti_14: -3842072639146754841
+      ValveGrafitti_15: 196337891711670739
+      ValveGrafitti_16: -297722317896173051
+      ValveGrafitti_17: -1788275272033899390
+      ValveGrafitti_18: 9024085956515325150
+      ValveGrafitti_19: 6621021374417091558
+      ValveGrafitti_2: 4069886600535385415
+      ValveGrafitti_20: -2067387376848989423
+      ValveGrafitti_21: 4890520306095655488
+      ValveGrafitti_22: 1575106219599434670
+      ValveGrafitti_23: -8525719665343532112
+      ValveGrafitti_24: -426092299906733808
+      ValveGrafitti_25: -8298063043541335269
+      ValveGrafitti_26: -2056213085149697939
+      ValveGrafitti_27: 5826333893613341596
+      ValveGrafitti_28: -1824206803445391983
+      ValveGrafitti_29: -4142033276367773605
+      ValveGrafitti_3: 3753114628700713683
+      ValveGrafitti_30: -1971041298564715018
+      ValveGrafitti_31: 5751897745975338886
+      ValveGrafitti_32: -2134143346956272953
+      ValveGrafitti_4: 2942241311020969228
+      ValveGrafitti_5: -161079342407217373
+      ValveGrafitti_6: -8561538659894235486
+      ValveGrafitti_7: 2191110744548002884
+      ValveGrafitti_8: -6174086114281684949
+      ValveGrafitti_9: -2715223981789575825
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,11 @@
+{
+    "asset": "21b25491c51788f4196847457c0e5c30",
+    "fileName": "01993b75-b089-7cf8-b9ee-9b5d699cd7e7.pose.json",
+    "prompt": "We want to animate this character (Jovan) to idle, he is a 2D sprite, so we have to keep that in mind, it just has to be a subtle breathing motion\n",
+    "negativePrompt": "",
+    "model": "a9c27ca4-3ec9-43e8-96cd-ee891aba64c5",
+    "modelName": "Text to Motion",
+    "customSeed": 1186598931,
+    "w3CTraceId": "0b0e52d31d5b817f947a6e8e5bce8fa9",
+    "isTrimmed": false
+}

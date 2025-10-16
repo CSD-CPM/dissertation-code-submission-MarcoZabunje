@@ -1,0 +1,267 @@
+fileFormatVersion: 2
+guid: c9964628b5063ea46b00a511cff5c25d
+labels:
+- UnityAI
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8894201953851282084
+    second: Buttons_0
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Buttons_0
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 118
+        width: 421
+        height: 792
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 122.5, y: 118}
+        - {x: 155.5, y: 165}
+        - {x: 167.5, y: 193}
+        - {x: 171.5, y: 287}
+        - {x: 143.5, y: 363}
+        - {x: 104.5, y: 396}
+        - {x: -104.5, y: 396}
+        - {x: -133.5, y: 391}
+        - {x: -210.5, y: 329}
+        - {x: -210.5, y: -396}
+        - {x: 210.5, y: -396}
+        - {x: 210.5, y: 113}
+        - {x: 194.5, y: 118}
+      physicsShape:
+      - - {x: 206.5, y: 103}
+        - {x: 190.5, y: 116}
+        - {x: 88.5, y: 116}
+        - {x: 88.5, y: 126}
+        - {x: 108.5, y: 124}
+        - {x: 137.5, y: 150}
+        - {x: 150.5, y: 165}
+        - {x: 165.5, y: 194}
+        - {x: 164.5, y: 199}
+        - {x: 165.5, y: 285}
+        - {x: 152.5, y: 288}
+        - {x: 151.5, y: 322}
+        - {x: 148.5, y: 325}
+        - {x: 139.5, y: 337}
+        - {x: 124.5, y: 356}
+        - {x: 97.5, y: 381}
+        - {x: 61.5, y: 394}
+        - {x: -57.5, y: 394}
+        - {x: -60.5, y: 391}
+        - {x: -60.5, y: 379}
+        - {x: -85.5, y: 379}
+        - {x: -87.5, y: 377}
+        - {x: -88.5, y: 373}
+        - {x: -107.5, y: 366}
+        - {x: -112.5, y: 364}
+        - {x: -151.5, y: 323}
+        - {x: -164.5, y: 283}
+        - {x: -164.5, y: 195}
+        - {x: -162.5, y: 191}
+        - {x: -151.5, y: 191}
+        - {x: -150.5, y: 167}
+        - {x: -147.5, y: 160}
+        - {x: -129.5, y: 147}
+        - {x: -124.5, y: 137}
+        - {x: -94.5, y: 115}
+        - {x: -188.5, y: 115}
+        - {x: -195.5, y: 112}
+        - {x: -208.5, y: 99}
+        - {x: -208.5, y: -329}
+        - {x: -209.5, y: -330}
+        - {x: -209.5, y: -380}
+        - {x: -193.5, y: -394}
+        - {x: 191.5, y: -394}
+        - {x: 193.5, y: -392}
+        - {x: 208.5, y: -378}
+        - {x: 208.5, y: 99}
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a214e3bd8d8e6b70800000000000000
+      internalID: 8894201953851282084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Buttons_1
+      rect:
+        serializedVersion: 2
+        x: 517
+        y: 119
+        width: 436
+        height: 791
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 40e891582ef224b4e96b03c565be4548
+      internalID: -468603882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Buttons_2
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 118
+        width: 417
+        height: 791
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ea9c47fc4fe81a4e8a5fd3e23dd6531
+      internalID: -253391924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 8b3f5e9fcd9edc543bc4f3a9d5d19e4b
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: com.unity.2d.enhancers.customdata
+        value: '{"selectedArtifact":"C:\\Users\\Uki\\ReunionInTheDark\\GeneratedAssets\\c9964628b5063ea46b00a511cff5c25d\\01999765-9807-7db0-83b3-dda46de7d20c.png"}'
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Buttons_0: 8894201953851282084
+      Buttons_1: -468603882
+      Buttons_2: -253391924
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

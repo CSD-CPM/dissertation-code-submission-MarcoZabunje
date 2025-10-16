@@ -1,0 +1,1 @@
+// This file is intentionally empty - script disabled to prevent errors

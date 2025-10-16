@@ -1,0 +1,1580 @@
+{
+  "version": "1.0",
+  "sceneName": "Level2_LivingRoom",
+  "exportTimestamp": "2025-10-07 17.34.03",
+  "gameObjects": [
+    {
+      "name": "LevelManager",
+      "path": "LevelManager",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "LevelManager",
+        "LevelManagerSetup",
+        "MultiplayerLevelManager"
+      ]    },
+    {
+      "name": "GameManagers",
+      "path": "GameManagers",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "GameManager",
+        "MMTimeManager"
+      ]    },
+    {
+      "name": "InputManager_Player2",
+      "path": "InputManager_Player2",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "InputManager"
+      ]    },
+    {
+      "name": "InputManager",
+      "path": "InputManager",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "InputManager"
+      ]    },
+    {
+      "name": "RegularCamera",
+      "path": "RegularCamera",
+      "active": true,
+      "position": [-10,647, 1,866, -10,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "CameraController",
+        "CinemachineBrain"
+      ]    },
+    {
+      "name": "RegularCamera (1)",
+      "path": "RegularCamera (1)",
+      "active": false,
+      "position": [-6,020, 1,160, -10,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "CameraController",
+        "ParallaxCamera",
+        "CoopCameraController",
+        "MultiplayerCameraController",
+        "SimpleCoopCamera"
+      ]    },
+    {
+      "name": "Floor",
+      "path": "Floor",
+      "active": true,
+      "position": [-7,385, -2,200, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,450, -0,490, 1,000]
+    },
+    {
+      "name": "Floor (1)",
+      "path": "Floor (1)",
+      "active": true,
+      "position": [-9,950, -2,200, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,450, -0,490, 1,000]
+    },
+    {
+      "name": "Floor (7)",
+      "path": "Floor (7)",
+      "active": true,
+      "position": [-13,590, -2,200, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,580, -0,490, 1,000]
+    },
+    {
+      "name": "Floor (4)",
+      "path": "Floor (4)",
+      "active": true,
+      "position": [-1,000, -2,200, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,450, -0,490, 1,000]
+    },
+    {
+      "name": "Player2_Tia",
+      "path": "Player2_Tia",
+      "active": true,
+      "position": [-10,000, -0,500, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,300, 0,300, 1,000],
+      "scripts": [
+        "CorgiController",
+        "CharacterLevelBounds",
+        "Character",
+        "CharacterHorizontalMovement",
+        "CharacterJump",
+        "CharacterButtonActivation",
+        "Health",
+        "CharacterCrouch",
+        "CharacterDash",
+        "CharacterDive",
+        "CharacterDangling",
+        "CharacterRun",
+        "CharacterJetpack",
+        "CharacterLookUp",
+        "CharacterGrip",
+        "CharacterWallClinging",
+        "CharacterWalljump",
+        "CharacterLadder",
+        "CharacterPause",
+        "CharacterHandleWeapon"
+      ]    },
+    {
+      "name": "Model",
+      "path": "Player2_Tia/Model",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "Player1_Jovan",
+      "path": "Player1_Jovan",
+      "active": true,
+      "position": [-13,000, -0,350, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,250, 0,250, 1,000],
+      "scripts": [
+        "CorgiController",
+        "CharacterLevelBounds",
+        "Character",
+        "CharacterHorizontalMovement",
+        "CharacterJump",
+        "CharacterButtonActivation"
+      ]    },
+    {
+      "name": "Model",
+      "path": "Player1_Jovan/Model",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "BackWall",
+      "path": "BackWall",
+      "active": false,
+      "position": [-5,559, 1,245, 1,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,690, 0,620, 0,399]
+    },
+    {
+      "name": "WallExtension",
+      "path": "WallExtension",
+      "active": false,
+      "position": [1,454, 1,110, 1,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,880, 0,720, 0,000]
+    },
+    {
+      "name": "WallExtension",
+      "path": "WallExtension",
+      "active": false,
+      "position": [4,887, 1,127, 1,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,880, 0,720, 0,000]
+    },
+    {
+      "name": "WallExtension (2)",
+      "path": "WallExtension (2)",
+      "active": false,
+      "position": [-11,774, 1,342, 1,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,880, 0,720, 0,000]
+    },
+    {
+      "name": "WallExtension (3)",
+      "path": "WallExtension (3)",
+      "active": false,
+      "position": [-15,202, 1,352, 1,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,880, 0,720, 0,000]
+    },
+    {
+      "name": "WallExtension (1)",
+      "path": "WallExtension (1)",
+      "active": false,
+      "position": [8,315, 1,121, 1,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,880, 0,720, 0,000]
+    },
+    {
+      "name": "Floor (5)",
+      "path": "Floor (5)",
+      "active": true,
+      "position": [3,000, -2,200, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,480, -0,490, 1,000]
+    },
+    {
+      "name": "HallwayFloor",
+      "path": "HallwayFloor",
+      "active": true,
+      "position": [16,457, -1,724, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,484, 0,121, 1,000]
+    },
+    {
+      "name": "HallwayFloor (1)",
+      "path": "HallwayFloor (1)",
+      "active": true,
+      "position": [21,260, -1,724, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,480, 0,121, 1,000]
+    },
+    {
+      "name": "Floor (6)",
+      "path": "Floor (6)",
+      "active": true,
+      "position": [10,333, -2,200, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,480, -0,490, 1,000]
+    },
+    {
+      "name": "SkylineView",
+      "path": "SkylineView",
+      "active": true,
+      "position": [-8,202, 1,797, 1,200],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,467, 0,467, -3,890]
+    },
+    {
+      "name": "Radiator_0",
+      "path": "Radiator_0",
+      "active": true,
+      "position": [-9,680, -0,920, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,259, 0,259, 0,000]
+    },
+    {
+      "name": "BookShelfSprite_0",
+      "path": "BookShelfSprite_0",
+      "active": true,
+      "position": [-6,140, 0,268, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,261, 0,261, 0,261]
+    },
+    {
+      "name": "SofaSprite_0",
+      "path": "SofaSprite_0",
+      "active": true,
+      "position": [2,950, -0,723, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,260, 0,260, 0,260],
+      "scripts": [
+        "CoopPushRequired"
+      ]    },
+    {
+      "name": "ElectricDoor",
+      "path": "ElectricDoor",
+      "active": true,
+      "position": [13,880, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "DoorLight",
+      "path": "ElectricDoor/DoorLight",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "ElectricDoor_0",
+      "path": "ElectricDoor/ElectricDoor_0",
+      "active": true,
+      "position": [0,000, 0,500, 0,000],
+      "rotation": [0,635, 258,457, 2,605],
+      "scale": [0,247, 0,311, 0,247]
+    },
+    {
+      "name": "DarknessOverlay",
+      "path": "DarknessOverlay",
+      "active": true,
+      "position": [-1,740, -0,435, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [100,000, 100,000, 1,000]
+    },
+    {
+      "name": "HallwayFloor (4)",
+      "path": "HallwayFloor (4)",
+      "active": true,
+      "position": [36,320, -1,724, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,598, 0,121, 1,000]
+    },
+    {
+      "name": "HallwayFloor (3)",
+      "path": "HallwayFloor (3)",
+      "active": true,
+      "position": [30,900, -1,724, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,480, 0,121, 1,000]
+    },
+    {
+      "name": "HallwayFloor (2)",
+      "path": "HallwayFloor (2)",
+      "active": true,
+      "position": [26,100, -1,724, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,480, 0,121, 1,000]
+    },
+    {
+      "name": "PlateTV",
+      "path": "PlateTV",
+      "active": false,
+      "position": [7,960, -0,972, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMAnimationParameter"
+      ]    },
+    {
+      "name": "PressurePadZone",
+      "path": "PlateTV/PressurePadZone",
+      "active": false,
+      "position": [0,000, -0,250, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "KeyOperatedZone",
+        "WeightPressurePlate"
+      ]    },
+    {
+      "name": "RetroPressurePadParticles",
+      "path": "PlateTV/RetroPressurePadParticles",
+      "active": false,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "PressurePadActivationFeedback",
+      "path": "PlateTV/PressurePadActivationFeedback",
+      "active": false,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "PressurePadDesactivationFeedback",
+      "path": "PlateTV/PressurePadDesactivationFeedback",
+      "active": false,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "PlateStart",
+      "path": "PlateStart",
+      "active": true,
+      "position": [-3,690, -0,972, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMAnimationParameter"
+      ]    },
+    {
+      "name": "PressurePadZone",
+      "path": "PlateStart/PressurePadZone",
+      "active": true,
+      "position": [0,000, -0,250, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "KeyOperatedZone",
+        "WeightPressurePlate"
+      ]    },
+    {
+      "name": "RetroPressurePadParticles",
+      "path": "PlateStart/RetroPressurePadParticles",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "PressurePadActivationFeedback",
+      "path": "PlateStart/PressurePadActivationFeedback",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "PressurePadDesactivationFeedback",
+      "path": "PlateStart/PressurePadDesactivationFeedback",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "PlateCouch",
+      "path": "PlateCouch",
+      "active": true,
+      "position": [-0,269, -0,972, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMAnimationParameter"
+      ]    },
+    {
+      "name": "PressurePadZone",
+      "path": "PlateCouch/PressurePadZone",
+      "active": true,
+      "position": [0,000, -0,250, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "KeyOperatedZone",
+        "WeightPressurePlate"
+      ]    },
+    {
+      "name": "RetroPressurePadParticles",
+      "path": "PlateCouch/RetroPressurePadParticles",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "PressurePadActivationFeedback",
+      "path": "PlateCouch/PressurePadActivationFeedback",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "PressurePadDesactivationFeedback",
+      "path": "PlateCouch/PressurePadDesactivationFeedback",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "PlateCouch (1)",
+      "path": "PlateCouch (1)",
+      "active": true,
+      "position": [10,190, -0,972, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMAnimationParameter"
+      ]    },
+    {
+      "name": "PressurePadZone",
+      "path": "PlateCouch (1)/PressurePadZone",
+      "active": true,
+      "position": [0,000, -0,250, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "KeyOperatedZone",
+        "WeightPressurePlate"
+      ]    },
+    {
+      "name": "RetroPressurePadParticles",
+      "path": "PlateCouch (1)/RetroPressurePadParticles",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "PressurePadActivationFeedback",
+      "path": "PlateCouch (1)/PressurePadActivationFeedback",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "PressurePadDesactivationFeedback",
+      "path": "PlateCouch (1)/PressurePadDesactivationFeedback",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "TV_NoCode_0",
+      "path": "TV_NoCode_0",
+      "active": true,
+      "position": [8,130, -0,285, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,265, 0,265, 0,260],
+      "scripts": [
+        "CoopPushRequired"
+      ]    },
+    {
+      "name": "PuzzleManager",
+      "path": "PuzzleManager",
+      "active": true,
+      "position": [-2,985, 1,777, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "PuzzleManagerEnhanced"
+      ]    },
+    {
+      "name": "LivingBackground_0",
+      "path": "LivingBackground_0",
+      "active": false,
+      "position": [-1,854, 1,506, 1,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,352, 0,333, 0,333]
+    },
+    {
+      "name": "LivingRoomLeft_0",
+      "path": "LivingRoomLeft_0",
+      "active": true,
+      "position": [-2,035, 1,698, 1,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,357, 0,340, 0,306]
+    },
+    {
+      "name": "ElectricBoxRed_0",
+      "path": "ElectricBoxRed_0",
+      "active": true,
+      "position": [12,385, 0,611, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,116, 0,116, 0,116]
+    },
+    {
+      "name": "RetroPressurePadParticles",
+      "path": "ElectricBoxRed_0/RetroPressurePadParticles",
+      "active": true,
+      "position": [-0,170, 0,130, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,890, 0,830, 8,639]
+    },
+    {
+      "name": "FamilyPictureLiving_0",
+      "path": "FamilyPictureLiving_0",
+      "active": true,
+      "position": [1,464, 1,774, 1,000],
+      "rotation": [0,000, 0,000, 345,000],
+      "scale": [0,196, 0,196, 0,196]
+    },
+    {
+      "name": "FamilyPictureEmpty_0",
+      "path": "FamilyPictureEmpty_0",
+      "active": true,
+      "position": [4,546, 1,728, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,274, 0,274, 0,274]
+    },
+    {
+      "name": "DiagramDetail_0",
+      "path": "DiagramDetail_0",
+      "active": true,
+      "position": [10,020, 1,568, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,174, 0,174, 0,174]
+    },
+    {
+      "name": "BoxesDrawing_0",
+      "path": "BoxesDrawing_0",
+      "active": true,
+      "position": [-5,781, 1,224, -0,100],
+      "rotation": [0,000, 0,000, 330,000],
+      "scale": [0,079, 0,079, 0,079]
+    },
+    {
+      "name": "CommunistPoster_0",
+      "path": "CommunistPoster_0",
+      "active": true,
+      "position": [-4,315, 2,187, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,149, 0,149, 0,149]
+    },
+    {
+      "name": "HallwayBackground",
+      "path": "HallwayBackground",
+      "active": true,
+      "position": [26,252, 1,768, 1,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,602, 0,660, 0,602]
+    },
+    {
+      "name": "ControlPlanel",
+      "path": "ControlPlanel",
+      "active": true,
+      "position": [24,037, -0,152, -0,100],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,202, 0,202, 0,202],
+      "scripts": [
+        "CoopPushRequired"
+      ]    },
+    {
+      "name": "ButtonA",
+      "path": "ButtonA",
+      "active": true,
+      "position": [27,120, 0,901, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,151, 0,151, 1,000],
+      "scripts": [
+        "ButtonActivated",
+        "Glow"
+      ]    },
+    {
+      "name": "RedGlow",
+      "path": "ButtonA/RedGlow",
+      "active": true,
+      "position": [-0,004, 2,512, -1,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,610, 0,540, 1,000]
+    },
+    {
+      "name": "ButtonB",
+      "path": "ButtonB",
+      "active": true,
+      "position": [31,410, 3,500, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,151, 0,151, 0,198],
+      "scripts": [
+        "ButtonActivated",
+        "Glow"
+      ]    },
+    {
+      "name": "RedGlow",
+      "path": "ButtonB/RedGlow",
+      "active": true,
+      "position": [-0,017, 2,552, -5,055],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,610, 0,540, 5,055]
+    },
+    {
+      "name": "ButtonC",
+      "path": "ButtonC",
+      "active": true,
+      "position": [34,200, 0,889, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,151, 0,151, 0,151],
+      "scripts": [
+        "ButtonActivated",
+        "Glow"
+      ]    },
+    {
+      "name": "RedGlow",
+      "path": "ButtonC/RedGlow",
+      "active": true,
+      "position": [0,001, 2,504, -6,625],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,610, 0,540, 6,625]
+    },
+    {
+      "name": "Formula",
+      "path": "Formula",
+      "active": true,
+      "position": [24,306, 0,663, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,174, 0,174, 0,174]
+    },
+    {
+      "name": "MovingPlatformModel",
+      "path": "MovingPlatformModel",
+      "active": true,
+      "position": [29,388, -1,605, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "MovingPlatform",
+      "path": "MovingPlatform",
+      "active": true,
+      "position": [28,800, -0,940, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,686, 0,686, 0,686],
+      "scripts": [
+        "MovingPlatform"
+      ]    },
+    {
+      "name": "MovingPlatform3",
+      "path": "MovingPlatform3",
+      "active": true,
+      "position": [31,430, 0,600, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,686, 0,686, 0,686],
+      "scripts": [
+        "MovingPlatform"
+      ]    },
+    {
+      "name": "MovingPlatform2",
+      "path": "MovingPlatform2",
+      "active": true,
+      "position": [34,200, -0,940, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,686, 0,686, 0,686],
+      "scripts": [
+        "MovingPlatform"
+      ]    },
+    {
+      "name": "ElevatorPlatform",
+      "path": "ElevatorPlatform",
+      "active": true,
+      "position": [40,500, -0,137, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,314, 0,652, 0,437]
+    },
+    {
+      "name": "ElevatorSide_0",
+      "path": "ElevatorPlatform/ElevatorSide_0",
+      "active": true,
+      "position": [-0,108, 0,050, -11,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,788, 0,337, 0,567]
+    },
+    {
+      "name": "ElevatorZone",
+      "path": "ElevatorPlatform/ElevatorZone",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "ElevatorZone"
+      ]    },
+    {
+      "name": "Terminal_0",
+      "path": "Terminal_0",
+      "active": true,
+      "position": [37,147, 0,692, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,386, 0,386, 0,386],
+      "scripts": [
+        "ButtonActivated",
+        "TerminalInteraction"
+      ]    },
+    {
+      "name": "Wires",
+      "path": "Wires",
+      "active": true,
+      "position": [31,919, -1,350, 1,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,905, 0,189, 0,189]
+    },
+    {
+      "name": "WiresVertical",
+      "path": "WiresVertical",
+      "active": true,
+      "position": [31,448, 1,195, 1,000],
+      "rotation": [0,000, 0,000, 90,000],
+      "scale": [0,319, 0,189, 0,189]
+    },
+    {
+      "name": "HallwayController",
+      "path": "HallwayController",
+      "active": true,
+      "position": [32,767, 2,141, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "HallwaySequenceController"
+      ]    },
+    {
+      "name": "KeypadCanvas",
+      "path": "KeypadCanvas",
+      "active": false,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,000, 0,000, 0,000],
+      "scripts": [
+        "CanvasScaler",
+        "GraphicRaycaster",
+        "KeypadController"
+      ]    },
+    {
+      "name": "KeypadPanel",
+      "path": "KeypadCanvas/KeypadPanel",
+      "active": false,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "Image"
+      ]    },
+    {
+      "name": "KeypadBox",
+      "path": "KeypadCanvas/KeypadPanel/KeypadBox",
+      "active": false,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "Image"
+      ]    },
+    {
+      "name": "DisplayText",
+      "path": "KeypadCanvas/KeypadPanel/KeypadBox/DisplayText",
+      "active": false,
+      "position": [0,000, 201,271, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "text": "----",
+      "scripts": [
+        "TextMeshProUGUI"
+      ]    },
+    {
+      "name": "Button1",
+      "path": "KeypadCanvas/KeypadPanel/KeypadBox/Button1",
+      "active": false,
+      "position": [-129,325, 97,401, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "text": "1",
+      "scripts": [
+        "Image",
+        "Button"
+      ]    },
+    {
+      "name": "Text (TMP)",
+      "path": "KeypadCanvas/KeypadPanel/KeypadBox/Button1/Text (TMP)",
+      "active": false,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "text": "1",
+      "scripts": [
+        "TextMeshProUGUI"
+      ]    },
+    {
+      "name": "Button2",
+      "path": "KeypadCanvas/KeypadPanel/KeypadBox/Button2",
+      "active": false,
+      "position": [-1,306, 97,401, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "text": "2",
+      "scripts": [
+        "Image",
+        "Button"
+      ]    },
+    {
+      "name": "Text (TMP)",
+      "path": "KeypadCanvas/KeypadPanel/KeypadBox/Button2/Text (TMP)",
+      "active": false,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "text": "2",
+      "scripts": [
+        "TextMeshProUGUI"
+      ]    },
+    {
+      "name": "Button3",
+      "path": "KeypadCanvas/KeypadPanel/KeypadBox/Button3",
+      "active": false,
+      "position": [118,857, 97,401, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "text": "3",
+      "scripts": [
+        "Image",
+        "Button"
+      ]    },
+    {
+      "name": "Text (TMP)",
+      "path": "KeypadCanvas/KeypadPanel/KeypadBox/Button3/Text (TMP)",
+      "active": false,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "text": "3",
+      "scripts": [
+        "TextMeshProUGUI"
+      ]    },
+    {
+      "name": "Button4",
+      "path": "KeypadCanvas/KeypadPanel/KeypadBox/Button4",
+      "active": false,
+      "position": [-126,694, -14,367, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "text": "4",
+      "scripts": [
+        "Image",
+        "Button"
+      ]    },
+    {
+      "name": "Text (TMP)",
+      "path": "KeypadCanvas/KeypadPanel/KeypadBox/Button4/Text (TMP)",
+      "active": false,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "text": "4",
+      "scripts": [
+        "TextMeshProUGUI"
+      ]    },
+    {
+      "name": "Button7",
+      "path": "KeypadCanvas/KeypadPanel/KeypadBox/Button7",
+      "active": false,
+      "position": [-126,694, -108,408, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "text": "7",
+      "scripts": [
+        "Image",
+        "Button"
+      ]    },
+    {
+      "name": "Text (TMP)",
+      "path": "KeypadCanvas/KeypadPanel/KeypadBox/Button7/Text (TMP)",
+      "active": false,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "text": "7",
+      "scripts": [
+        "TextMeshProUGUI"
+      ]    },
+    {
+      "name": "Button8",
+      "path": "KeypadCanvas/KeypadPanel/KeypadBox/Button8",
+      "active": false,
+      "position": [1,306, -111,020, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "text": "8",
+      "scripts": [
+        "Image",
+        "Button"
+      ]    },
+    {
+      "name": "Text (TMP)",
+      "path": "KeypadCanvas/KeypadPanel/KeypadBox/Button8/Text (TMP)",
+      "active": false,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "text": "8",
+      "scripts": [
+        "TextMeshProUGUI"
+      ]    },
+    {
+      "name": "Button9",
+      "path": "KeypadCanvas/KeypadPanel/KeypadBox/Button9",
+      "active": false,
+      "position": [124,082, -111,020, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "text": "9",
+      "scripts": [
+        "Image",
+        "Button"
+      ]    },
+    {
+      "name": "Text (TMP)",
+      "path": "KeypadCanvas/KeypadPanel/KeypadBox/Button9/Text (TMP)",
+      "active": false,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "text": "9",
+      "scripts": [
+        "TextMeshProUGUI"
+      ]    },
+    {
+      "name": "Button0",
+      "path": "KeypadCanvas/KeypadPanel/KeypadBox/Button0",
+      "active": false,
+      "position": [1,306, -205,061, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "text": "0",
+      "scripts": [
+        "Image",
+        "Button"
+      ]    },
+    {
+      "name": "Text (TMP)",
+      "path": "KeypadCanvas/KeypadPanel/KeypadBox/Button0/Text (TMP)",
+      "active": false,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "text": "0",
+      "scripts": [
+        "TextMeshProUGUI"
+      ]    },
+    {
+      "name": "ButtonOK",
+      "path": "KeypadCanvas/KeypadPanel/KeypadBox/ButtonOK",
+      "active": false,
+      "position": [124,082, -205,061, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "text": "OK",
+      "scripts": [
+        "Image",
+        "Button"
+      ]    },
+    {
+      "name": "Text (TMP)",
+      "path": "KeypadCanvas/KeypadPanel/KeypadBox/ButtonOK/Text (TMP)",
+      "active": false,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "text": "OK",
+      "scripts": [
+        "TextMeshProUGUI"
+      ]    },
+    {
+      "name": "Button5",
+      "path": "KeypadCanvas/KeypadPanel/KeypadBox/Button5",
+      "active": false,
+      "position": [1,306, -14,367, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "text": "5",
+      "scripts": [
+        "Image",
+        "Button"
+      ]    },
+    {
+      "name": "Text (TMP)",
+      "path": "KeypadCanvas/KeypadPanel/KeypadBox/Button5/Text (TMP)",
+      "active": false,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "text": "5",
+      "scripts": [
+        "TextMeshProUGUI"
+      ]    },
+    {
+      "name": "Button6",
+      "path": "KeypadCanvas/KeypadPanel/KeypadBox/Button6",
+      "active": false,
+      "position": [121,469, -14,367, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "text": "6",
+      "scripts": [
+        "Image",
+        "Button"
+      ]    },
+    {
+      "name": "Text (TMP)",
+      "path": "KeypadCanvas/KeypadPanel/KeypadBox/Button6/Text (TMP)",
+      "active": false,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "text": "6",
+      "scripts": [
+        "TextMeshProUGUI"
+      ]    },
+    {
+      "name": "ButtonC",
+      "path": "KeypadCanvas/KeypadPanel/ButtonC",
+      "active": false,
+      "position": [-126,694, -205,061, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "text": "C",
+      "scripts": [
+        "Image",
+        "Button"
+      ]    },
+    {
+      "name": "Text (TMP)",
+      "path": "KeypadCanvas/KeypadPanel/ButtonC/Text (TMP)",
+      "active": false,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "text": "C",
+      "scripts": [
+        "TextMeshProUGUI"
+      ]    },
+    {
+      "name": "EventSystem",
+      "path": "EventSystem",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "EventSystem",
+        "StandaloneInputModule"
+      ]    },
+    {
+      "name": "ElevatorBlocker",
+      "path": "ElevatorBlocker",
+      "active": true,
+      "position": [38,900, -2,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "ElevatorShaft_0",
+      "path": "ElevatorShaft_0",
+      "active": true,
+      "position": [41,000, -12,275, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,809, 0,873, 0,809]
+    },
+    {
+      "name": "BasementWall (1)_0",
+      "path": "BasementWall (1)_0",
+      "active": true,
+      "position": [25,321, -28,741, 1,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,870, 0,721, 0,000]
+    },
+    {
+      "name": "toptile_0",
+      "path": "toptile_0",
+      "active": true,
+      "position": [-10,392, 4,560, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,980, 1,000]
+    },
+    {
+      "name": "toptile_0 (1)",
+      "path": "toptile_0 (1)",
+      "active": true,
+      "position": [5,386, 4,550, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,118, 1,980, 1,000]
+    },
+    {
+      "name": "HallwayCeiling",
+      "path": "HallwayCeiling",
+      "active": true,
+      "position": [18,966, 7,197, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,660, 1,300, 0,654]
+    },
+    {
+      "name": "HallwayCeiling (1)",
+      "path": "HallwayCeiling (1)",
+      "active": true,
+      "position": [29,000, 7,197, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,654, 1,300, 0,654]
+    },
+    {
+      "name": "HallwayCeiling (2)",
+      "path": "HallwayCeiling (2)",
+      "active": true,
+      "position": [38,365, 7,197, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,630, 1,300, 0,654]
+    },
+    {
+      "name": "BasementCeiling",
+      "path": "BasementCeiling",
+      "active": true,
+      "position": [18,636, -24,078, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "BasementCeiling (1)",
+      "path": "BasementCeiling (1)",
+      "active": true,
+      "position": [14,630, -24,078, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "BasementCeiling",
+      "path": "BasementCeiling",
+      "active": true,
+      "position": [23,340, -24,078, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "BasementCeiling",
+      "path": "BasementCeiling",
+      "active": true,
+      "position": [28,000, -24,078, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "BasementCeiling",
+      "path": "BasementCeiling",
+      "active": true,
+      "position": [32,500, -24,078, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "BasementCeiling",
+      "path": "BasementCeiling",
+      "active": true,
+      "position": [36,200, -24,078, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "BasementFloor_0",
+      "path": "BasementFloor_0",
+      "active": true,
+      "position": [18,750, -33,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,484, 0,121, 1,000]
+    },
+    {
+      "name": "BasementFloor_0 (12)",
+      "path": "BasementFloor_0 (12)",
+      "active": true,
+      "position": [15,250, -33,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,582, 0,121, 1,000]
+    },
+    {
+      "name": "BasementFloor_0 (1)",
+      "path": "BasementFloor_0 (1)",
+      "active": true,
+      "position": [23,630, -33,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,484, 0,121, 1,000]
+    },
+    {
+      "name": "BasementFloor_0 (2)",
+      "path": "BasementFloor_0 (2)",
+      "active": true,
+      "position": [28,500, -33,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,484, 0,121, 1,000]
+    },
+    {
+      "name": "BasementFloor_0 (3)",
+      "path": "BasementFloor_0 (3)",
+      "active": true,
+      "position": [33,400, -33,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,484, 0,121, 1,000]
+    },
+    {
+      "name": "BasementFloor_0 (4)",
+      "path": "BasementFloor_0 (4)",
+      "active": true,
+      "position": [38,300, -33,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,485, 0,122, 1,000]
+    },
+    {
+      "name": "BasementFloor_0 (5)",
+      "path": "BasementFloor_0 (5)",
+      "active": true,
+      "position": [40,720, -33,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,485, 0,122, 1,000]
+    },
+    {
+      "name": "BasementFloor_0 (6)",
+      "path": "BasementFloor_0 (6)",
+      "active": true,
+      "position": [33,295, -7,019, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "BasementFloor_0 (13)",
+      "path": "BasementFloor_0 (13)",
+      "active": true,
+      "position": [21,144, -7,019, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,399, 1,000, 1,000]
+    },
+    {
+      "name": "BasementFloor_0 (8)",
+      "path": "BasementFloor_0 (8)",
+      "active": true,
+      "position": [48,300, -7,229, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "BasementFloor_0 (11)",
+      "path": "BasementFloor_0 (11)",
+      "active": true,
+      "position": [48,300, 3,618, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,130, 1,000]
+    },
+    {
+      "name": "BasementFloor_0 (9)",
+      "path": "BasementFloor_0 (9)",
+      "active": true,
+      "position": [48,300, -17,400, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "BasementFloor_0 (10)",
+      "path": "BasementFloor_0 (10)",
+      "active": true,
+      "position": [48,300, -28,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,107, 1,000]
+    },
+    {
+      "name": "BasementFloor_0 (7)",
+      "path": "BasementFloor_0 (7)",
+      "active": true,
+      "position": [33,269, -17,409, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,100, 1,000]
+    },
+    {
+      "name": "Valve1",
+      "path": "Valve1",
+      "active": true,
+      "position": [25,900, -30,318, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,496, 0,496, 0,496],
+      "scripts": [
+        "ButtonActivated"
+      ]    },
+    {
+      "name": "Valve2",
+      "path": "Valve2",
+      "active": true,
+      "position": [35,300, -30,771, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,386, 0,386, 0,386],
+      "scripts": [
+        "ButtonActivated"
+      ]    },
+    {
+      "name": "Valve3",
+      "path": "Valve3",
+      "active": true,
+      "position": [18,200, -30,771, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,386, 0,386, 0,386],
+      "scripts": [
+        "ButtonActivated"
+      ]    },
+    {
+      "name": "BasementController",
+      "path": "BasementController",
+      "active": true,
+      "position": [25,700, -25,072, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [15,500, 1,000, 1,000],
+      "scripts": [
+        "BasementValveController"
+      ]    },
+    {
+      "name": "BlueVortex",
+      "path": "BlueVortex",
+      "active": true,
+      "position": [15,000, -30,950, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMAutoRotate",
+        "Teleporter"
+      ]    },
+    {
+      "name": "WhitePixels",
+      "path": "BlueVortex/WhitePixels",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "VortexFeedback",
+      "path": "BlueVortex/VortexFeedback",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "MMF_Player"
+      ]    },
+    {
+      "name": "VortexBurst",
+      "path": "BlueVortex/VortexBurst",
+      "active": true,
+      "position": [0,000, 0,000, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000]
+    },
+    {
+      "name": "CameraTarget",
+      "path": "CameraTarget",
+      "active": true,
+      "position": [-11,125, -0,444, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "CinemachineTargetGroup"
+      ]    },
+    {
+      "name": "LivingRoomBounds",
+      "path": "LivingRoomBounds",
+      "active": true,
+      "position": [-1,980, 3,070, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [32,100, 11,280, 1,000]
+    },
+    {
+      "name": "HallwayBounds",
+      "path": "HallwayBounds",
+      "active": true,
+      "position": [30,120, 3,070, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [32,100, 11,280, 1,000]
+    },
+    {
+      "name": "BasementBounds",
+      "path": "BasementBounds",
+      "active": true,
+      "position": [28,290, -28,490, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [32,100, 10,000, 1,000]
+    },
+    {
+      "name": "ElevatorBounds",
+      "path": "ElevatorBounds",
+      "active": true,
+      "position": [43,100, -12,800, 0,000],
+      "rotation": [0,000, 0,000, 89,930],
+      "scale": [40,700, 24,800, 1,000]
+    },
+    {
+      "name": "CinemachineCamera",
+      "path": "CinemachineCamera",
+      "active": true,
+      "position": [-11,125, 1,866, -10,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "CinemachineCamera",
+        "CinemachineFollow",
+        "CinemachineConfiner2D"
+      ]    },
+    {
+      "name": "SwitchToHallway",
+      "path": "SwitchToHallway",
+      "active": true,
+      "position": [15,900, -2,390, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [4,200, 0,240, 1,000],
+      "scripts": [
+        "CameraConfinerSwitcher"
+      ]    },
+    {
+      "name": "SwitchShaft",
+      "path": "SwitchShaft",
+      "active": true,
+      "position": [40,500, 1,100, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "CameraConfinerSwitcher"
+      ]    },
+    {
+      "name": "SwitchBasement",
+      "path": "SwitchBasement",
+      "active": true,
+      "position": [40,500, -29,110, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [1,000, 1,000, 1,000],
+      "scripts": [
+        "CameraConfinerSwitcher"
+      ]    },
+    {
+      "name": "ResidentsReport",
+      "path": "ResidentsReport",
+      "active": true,
+      "position": [28,980, -27,970, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,266, 0,266, 0,266]
+    },
+    {
+      "name": "DrawingSillhouette_0",
+      "path": "DrawingSillhouette_0",
+      "active": true,
+      "position": [15,706, -30,278, 0,000],
+      "rotation": [0,000, 0,000, 25,890],
+      "scale": [0,136, 0,136, 0,136]
+    },
+    {
+      "name": "BlueLightGrafitti",
+      "path": "BlueLightGrafitti",
+      "active": true,
+      "position": [20,960, -29,760, 0,000],
+      "rotation": [0,000, 0,000, 14,830],
+      "scale": [0,261, 0,261, 0,261]
+    },
+    {
+      "name": "ItHumsGraffiti",
+      "path": "ItHumsGraffiti",
+      "active": true,
+      "position": [23,720, -31,110, 0,000],
+      "rotation": [0,000, 0,000, 344,560],
+      "scale": [0,291, 0,291, 0,291]
+    },
+    {
+      "name": "PictureWallBasement_0",
+      "path": "PictureWallBasement_0",
+      "active": true,
+      "position": [23,566, -29,307, 0,000],
+      "rotation": [0,000, 0,000, 334,350],
+      "scale": [0,136, 0,136, 0,136]
+    },
+    {
+      "name": "ValveGrafitti",
+      "path": "ValveGrafitti",
+      "active": true,
+      "position": [29,140, -30,680, 0,000],
+      "rotation": [0,000, 0,000, 6,550],
+      "scale": [0,269, 0,269, 0,269]
+    },
+    {
+      "name": "PictureWallBasementWatching_0",
+      "path": "PictureWallBasementWatching_0",
+      "active": true,
+      "position": [37,280, -28,780, 0,000],
+      "rotation": [0,000, 0,000, 0,000],
+      "scale": [0,099, 0,099, 0,099]
+    }
+  ]
+}

@@ -1,0 +1,504 @@
+fileFormatVersion: 2
+guid: e9f65f7df3115fa41b586534a5f5897a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1121658187017301422
+    second: Tia_SpriteWalk_0
+  - first:
+      213: 1446324977554232069
+    second: Tia_SpriteWalk_1
+  - first:
+      213: 6650029374627328163
+    second: Tia_SpriteWalk_2
+  - first:
+      213: 3535292155774022098
+    second: Tia_SpriteWalk_3
+  - first:
+      213: -8115070500131817332
+    second: Tia_SpriteWalk_4
+  - first:
+      213: 5076912610262359682
+    second: Tia_SpriteWalk_5
+  - first:
+      213: 2898812780056604354
+    second: Tia_SpriteWalk_6
+  - first:
+      213: 2883977310496667515
+    second: Tia_SpriteWalk_7
+  - first:
+      213: -4689156369854013336
+    second: Tia_SpriteWalk_8
+  - first:
+      213: -5975467432353057900
+    second: Tia_SpriteWalk_9
+  - first:
+      213: -5752335543235157243
+    second: Tia_SpriteWalk_10
+  - first:
+      213: 4266025101160925290
+    second: Tia_SpriteWalk_11
+  - first:
+      213: 7005199219624816134
+    second: Tia_SpriteWalk_12
+  - first:
+      213: -6743103948342513820
+    second: Tia_SpriteWalk_13
+  - first:
+      213: 6455297940738480454
+    second: Tia_SpriteWalk_14
+  - first:
+      213: 3570733370416990411
+    second: Tia_SpriteWalk_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Tia_SpriteWalk_0
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 1002
+        width: 212
+        height: 334
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ead2394ad2ee09f00800000000000000
+      internalID: 1121658187017301422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tia_SpriteWalk_3
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 1002
+        width: 212
+        height: 334
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d1b2222c71ef0130800000000000000
+      internalID: 3535292155774022098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tia_SpriteWalk_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 668
+        width: 212
+        height: 334
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c883468206a716f80800000000000000
+      internalID: -8115070500131817332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tia_SpriteWalk_5
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 668
+        width: 212
+        height: 334
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28e9362de11d47640800000000000000
+      internalID: 5076912610262359682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tia_SpriteWalk_6
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 668
+        width: 212
+        height: 334
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cee2a96dd6aa3820800000000000000
+      internalID: 2898812780056604354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tia_SpriteWalk_7
+      rect:
+        serializedVersion: 2
+        x: 636
+        y: 668
+        width: 212
+        height: 334
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b77b07c7512f50820800000000000000
+      internalID: 2883977310496667515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tia_SpriteWalk_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 334
+        width: 212
+        height: 334
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86067963025cceeb0800000000000000
+      internalID: -4689156369854013336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tia_SpriteWalk_9
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 334
+        width: 212
+        height: 334
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4933ea79700e21da0800000000000000
+      internalID: -5975467432353057900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tia_SpriteWalk_10
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 334
+        width: 212
+        height: 334
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5036d94fc499b20b0800000000000000
+      internalID: -5752335543235157243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tia_SpriteWalk_11
+      rect:
+        serializedVersion: 2
+        x: 636
+        y: 334
+        width: 212
+        height: 334
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a68c8952a37f33b30800000000000000
+      internalID: 4266025101160925290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tia_SpriteWalk_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 212
+        height: 334
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60ea49a3397773160800000000000000
+      internalID: 7005199219624816134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tia_SpriteWalk_13
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 0
+        width: 212
+        height: 334
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46fa28b7faeab62a0800000000000000
+      internalID: -6743103948342513820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tia_SpriteWalk_14
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 0
+        width: 212
+        height: 334
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64917058643d59950800000000000000
+      internalID: 6455297940738480454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tia_SpriteWalk_15
+      rect:
+        serializedVersion: 2
+        x: 636
+        y: 0
+        width: 212
+        height: 334
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc88653f41bcd8130800000000000000
+      internalID: 3570733370416990411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 1911ec9ae17e0e346bb0fbd552ee92ce
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":4.0},"gridSpriteSize":{"x":212.0,"y":334.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Tia_SpriteWalk_0: 1121658187017301422
+      Tia_SpriteWalk_1: 1446324977554232069
+      Tia_SpriteWalk_10: -5752335543235157243
+      Tia_SpriteWalk_11: 4266025101160925290
+      Tia_SpriteWalk_12: 7005199219624816134
+      Tia_SpriteWalk_13: -6743103948342513820
+      Tia_SpriteWalk_14: 6455297940738480454
+      Tia_SpriteWalk_15: 3570733370416990411
+      Tia_SpriteWalk_2: 6650029374627328163
+      Tia_SpriteWalk_3: 3535292155774022098
+      Tia_SpriteWalk_4: -8115070500131817332
+      Tia_SpriteWalk_5: 5076912610262359682
+      Tia_SpriteWalk_6: 2898812780056604354
+      Tia_SpriteWalk_7: 2883977310496667515
+      Tia_SpriteWalk_8: -4689156369854013336
+      Tia_SpriteWalk_9: -5975467432353057900
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
