@@ -75,6 +75,11 @@ public class DualClueManager : MonoBehaviour
             StartCoroutine(ActivateLaptopAfterDelay());
         }
     }
+
+    public bool AllCluesFound()
+{
+    return noteRead && bedRead && laptopActivated;
+}
     
     IEnumerator ActivateLaptopAfterDelay()
     {

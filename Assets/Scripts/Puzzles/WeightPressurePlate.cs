@@ -77,12 +77,12 @@ public class WeightPressurePlate : MonoBehaviour
             Character character = other.GetComponent<Character>();
             if (character != null)
             {
-                if (character.PlayerID == "Player1")
+                if (character.PlayerID == "Player1") // Jovan
                 {
                     weightToAdd = 70f;
                     Debug.Log($"[{plateName}] Player1 (Aleks): +70kg");
                 }
-                else if (character.PlayerID == "Player2")
+                else if (character.PlayerID == "Player2") // Tia
                 {
                     weightToAdd = 50f;
                     Debug.Log($"[{plateName}] Player2 (Mira): +50kg");

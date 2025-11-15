@@ -1,0 +1,1055 @@
+fileFormatVersion: 2
+guid: 9a8f5ef82bfee12498fd45144a2fa5cf
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5927073549212772476
+    second: Jovan_Idle_0
+  - first:
+      213: -5421390114551194645
+    second: Jovan_Idle_1
+  - first:
+      213: 1386258907137573727
+    second: Jovan_Idle_2
+  - first:
+      213: 5026889777813289410
+    second: Jovan_Idle_3
+  - first:
+      213: -4776959157882254581
+    second: Jovan_Idle_4
+  - first:
+      213: 4642585044175390030
+    second: Jovan_Idle_5
+  - first:
+      213: 3187113538196046870
+    second: Jovan_Idle_6
+  - first:
+      213: 5734502229106843528
+    second: Jovan_Idle_7
+  - first:
+      213: -8461997512306363719
+    second: Jovan_Idle_8
+  - first:
+      213: 7483653444327507644
+    second: Jovan_Idle_9
+  - first:
+      213: 6470585218179461979
+    second: Jovan_Idle_10
+  - first:
+      213: -3953588969032383874
+    second: Jovan_Idle_11
+  - first:
+      213: -4393449030858141729
+    second: Jovan_Idle_12
+  - first:
+      213: 1845322207379166847
+    second: Jovan_Idle_13
+  - first:
+      213: -4858881947054168432
+    second: Jovan_Idle_14
+  - first:
+      213: 6060899905780691506
+    second: Jovan_Idle_15
+  - first:
+      213: 7352416467914169352
+    second: Jovan_Idle_16
+  - first:
+      213: 5714872472096662405
+    second: Jovan_Idle_17
+  - first:
+      213: 6075807864566395624
+    second: Jovan_Idle_18
+  - first:
+      213: -4287124598990886512
+    second: Jovan_Idle_19
+  - first:
+      213: -9138706792854310282
+    second: Jovan_Idle_20
+  - first:
+      213: -5891076893950706299
+    second: Jovan_Idle_21
+  - first:
+      213: 5093614134864429310
+    second: Jovan_Idle_22
+  - first:
+      213: -8428752518545629110
+    second: Jovan_Idle_23
+  - first:
+      213: 5961843998831342440
+    second: Jovan_Idle_24
+  - first:
+      213: 1630807162554511913
+    second: Jovan_Idle_25
+  - first:
+      213: -89525411864898660
+    second: Jovan_Idle_26
+  - first:
+      213: 6293832566742552770
+    second: Jovan_Idle_27
+  - first:
+      213: -4873420322584554860
+    second: Jovan_Idle_28
+  - first:
+      213: -8531916642194229952
+    second: Jovan_Idle_29
+  - first:
+      213: -2814869479155258444
+    second: Jovan_Idle_30
+  - first:
+      213: 8569055024757852822
+    second: Jovan_Idle_31
+  - first:
+      213: 4591672314119290204
+    second: Jovan_Idle_32
+  - first:
+      213: 6322657026940649900
+    second: Jovan_Idle_33
+  - first:
+      213: -4253410559121295536
+    second: Jovan_Idle_34
+  - first:
+      213: 4880326265833842789
+    second: Jovan_Idle_35
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Jovan_Idle_0
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 2875
+        width: 190
+        height: 565
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c78e0727df1314250800000000000000
+      internalID: 5927073549212772476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_Idle_1
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 2875
+        width: 189
+        height: 565
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: beb9c512a6a53c4b0800000000000000
+      internalID: -5421390114551194645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_Idle_2
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 2875
+        width: 191
+        height: 565
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5308ae912bfc3310800000000000000
+      internalID: 1386258907137573727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_Idle_3
+      rect:
+        serializedVersion: 2
+        x: 734
+        y: 2875
+        width: 199
+        height: 566
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c97a9b8e9913c540800000000000000
+      internalID: 5026889777813289410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_Idle_4
+      rect:
+        serializedVersion: 2
+        x: 971
+        y: 2875
+        width: 200
+        height: 566
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0b01ef84f4d4bdb0800000000000000
+      internalID: -4776959157882254581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_Idle_5
+      rect:
+        serializedVersion: 2
+        x: 1209
+        y: 2875
+        width: 205
+        height: 566
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e458d9d0086cd6040800000000000000
+      internalID: 4642585044175390030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_Idle_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2301
+        width: 226
+        height: 565
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 614830f70e6ea3c20800000000000000
+      internalID: 3187113538196046870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_Idle_7
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 2301
+        width: 210
+        height: 565
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88f5999056b059f40800000000000000
+      internalID: 5734502229106843528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_Idle_8
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 2301
+        width: 213
+        height: 564
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b27dbc9812f09a80800000000000000
+      internalID: -8461997512306363719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_Idle_9
+      rect:
+        serializedVersion: 2
+        x: 734
+        y: 2301
+        width: 215
+        height: 564
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb6054358274bd760800000000000000
+      internalID: 7483653444327507644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_Idle_10
+      rect:
+        serializedVersion: 2
+        x: 971
+        y: 2301
+        width: 217
+        height: 564
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b53fa7a29f22cc950800000000000000
+      internalID: 6470585218179461979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_Idle_11
+      rect:
+        serializedVersion: 2
+        x: 1212
+        y: 2301
+        width: 216
+        height: 564
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e720ce897c70229c0800000000000000
+      internalID: -3953588969032383874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_Idle_12
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 1726
+        width: 215
+        height: 565
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdf8ae842655703c0800000000000000
+      internalID: -4393449030858141729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_Idle_13
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 1726
+        width: 212
+        height: 565
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7699fa45c6eb9910800000000000000
+      internalID: 1845322207379166847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_Idle_14
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 1726
+        width: 209
+        height: 565
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0962744dc98c19cb0800000000000000
+      internalID: -4858881947054168432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_Idle_15
+      rect:
+        serializedVersion: 2
+        x: 741
+        y: 1726
+        width: 201
+        height: 567
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 232b14f2a54ac1450800000000000000
+      internalID: 6060899905780691506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_Idle_16
+      rect:
+        serializedVersion: 2
+        x: 979
+        y: 1726
+        width: 198
+        height: 569
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80c91c2a2d7090660800000000000000
+      internalID: 7352416467914169352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_Idle_17
+      rect:
+        serializedVersion: 2
+        x: 1217
+        y: 1726
+        width: 197
+        height: 569
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 583eaf31c3e4f4f40800000000000000
+      internalID: 5714872472096662405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_Idle_18
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 1153
+        width: 193
+        height: 568
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e23103df0b915450800000000000000
+      internalID: 6075807864566395624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_Idle_19
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 1153
+        width: 193
+        height: 570
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0992f4134e21184c0800000000000000
+      internalID: -4287124598990886512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_Idle_20
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 1153
+        width: 195
+        height: 569
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6723871479acc2180800000000000000
+      internalID: -9138706792854310282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_Idle_21
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 1153
+        width: 195
+        height: 568
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58d7e87f6c0be3ea0800000000000000
+      internalID: -5891076893950706299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_Idle_22
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 1153
+        width: 197
+        height: 568
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef0c08b811720b640800000000000000
+      internalID: 5093614134864429310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_Idle_23
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 1153
+        width: 198
+        height: 566
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a40a868ed3e070b80800000000000000
+      internalID: -8428752518545629110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_Idle_24
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 579
+        width: 202
+        height: 565
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 863f2ac9789bcb250800000000000000
+      internalID: 5961843998831342440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_Idle_25
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 579
+        width: 204
+        height: 565
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9227935597ac1a610800000000000000
+      internalID: 1630807162554511913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_Idle_26
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 579
+        width: 206
+        height: 565
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c931c6bbc11f1cef0800000000000000
+      internalID: -89525411864898660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_Idle_27
+      rect:
+        serializedVersion: 2
+        x: 733
+        y: 579
+        width: 205
+        height: 565
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c099709f5f285750800000000000000
+      internalID: 6293832566742552770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_Idle_28
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 579
+        width: 207
+        height: 567
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4929d2f79022e5cb0800000000000000
+      internalID: -4873420322584554860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_Idle_29
+      rect:
+        serializedVersion: 2
+        x: 1207
+        y: 579
+        width: 207
+        height: 567
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 045f4c8940b889980800000000000000
+      internalID: -8531916642194229952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_Idle_30
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 4
+        width: 205
+        height: 569
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bbacdd5f139fe8d0800000000000000
+      internalID: -2814869479155258444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_Idle_31
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 4
+        width: 201
+        height: 569
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69ac77be4266be670800000000000000
+      internalID: 8569055024757852822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_Idle_32
+      rect:
+        serializedVersion: 2
+        x: 497
+        y: 4
+        width: 198
+        height: 567
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5d731854a5e8bf30800000000000000
+      internalID: 4591672314119290204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_Idle_33
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 4
+        width: 197
+        height: 566
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca1cc6f21179eb750800000000000000
+      internalID: 6322657026940649900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_Idle_34
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 4
+        width: 192
+        height: 565
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 057fdabc1a9d8f4c0800000000000000
+      internalID: -4253410559121295536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_Idle_35
+      rect:
+        serializedVersion: 2
+        x: 1215
+        y: 4
+        width: 190
+        height: 565
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 568e807b1e66ab340800000000000000
+      internalID: 4880326265833842789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: a5efee5710baa664d94372243034b038
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Jovan_Idle_0: 5927073549212772476
+      Jovan_Idle_1: -5421390114551194645
+      Jovan_Idle_10: 6470585218179461979
+      Jovan_Idle_11: -3953588969032383874
+      Jovan_Idle_12: -4393449030858141729
+      Jovan_Idle_13: 1845322207379166847
+      Jovan_Idle_14: -4858881947054168432
+      Jovan_Idle_15: 6060899905780691506
+      Jovan_Idle_16: 7352416467914169352
+      Jovan_Idle_17: 5714872472096662405
+      Jovan_Idle_18: 6075807864566395624
+      Jovan_Idle_19: -4287124598990886512
+      Jovan_Idle_2: 1386258907137573727
+      Jovan_Idle_20: -9138706792854310282
+      Jovan_Idle_21: -5891076893950706299
+      Jovan_Idle_22: 5093614134864429310
+      Jovan_Idle_23: -8428752518545629110
+      Jovan_Idle_24: 5961843998831342440
+      Jovan_Idle_25: 1630807162554511913
+      Jovan_Idle_26: -89525411864898660
+      Jovan_Idle_27: 6293832566742552770
+      Jovan_Idle_28: -4873420322584554860
+      Jovan_Idle_29: -8531916642194229952
+      Jovan_Idle_3: 5026889777813289410
+      Jovan_Idle_30: -2814869479155258444
+      Jovan_Idle_31: 8569055024757852822
+      Jovan_Idle_32: 4591672314119290204
+      Jovan_Idle_33: 6322657026940649900
+      Jovan_Idle_34: -4253410559121295536
+      Jovan_Idle_35: 4880326265833842789
+      Jovan_Idle_4: -4776959157882254581
+      Jovan_Idle_5: 4642585044175390030
+      Jovan_Idle_6: 3187113538196046870
+      Jovan_Idle_7: 5734502229106843528
+      Jovan_Idle_8: -8461997512306363719
+      Jovan_Idle_9: 7483653444327507644
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -143,7 +143,7 @@ public class HallwaySequenceController : MonoBehaviour
     void CompleteSequence()
     {
         sequenceComplete = true;
-        Debug.Log("[HALLWAY] ★★★ SEQUENCE COMPLETE! ★★★");
+        Debug.Log("[HALLWAY]  SEQUENCE COMPLETE!");
         
         // Change terminal sprite
         if(terminal && terminalActivatedSprite)

@@ -1,0 +1,953 @@
+fileFormatVersion: 2
+guid: fab54b2bb22474840a6db3a56609f0a5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5915165946113856925
+    second: Jovan_IdleUpscale_0
+  - first:
+      213: -7852790859022915202
+    second: Jovan_IdleUpscale_1
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Jovan_IdleUpscale_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 5740
+        width: 476
+        height: 1148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d959a9d8614e61250800000000000000
+      internalID: 5915165946113856925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_IdleUpscale_1
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 5740
+        width: 476
+        height: 1148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e792180d158450390800000000000000
+      internalID: -7852790859022915202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_IdleUpscale_2
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 5740
+        width: 476
+        height: 1148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a3908930889c87489927cc1cb7aff16
+      internalID: 131242829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_IdleUpscale_3
+      rect:
+        serializedVersion: 2
+        x: 1428
+        y: 5740
+        width: 476
+        height: 1148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 057d9dfa2c4ad734388f1f530598cc9c
+      internalID: -1959884091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_IdleUpscale_4
+      rect:
+        serializedVersion: 2
+        x: 1904
+        y: 5740
+        width: 476
+        height: 1148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a9e1d40be72a84949a60ce44304a2889
+      internalID: -1671196014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_IdleUpscale_5
+      rect:
+        serializedVersion: 2
+        x: 2380
+        y: 5740
+        width: 476
+        height: 1148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 709dc6f319d046742a542c3ee6163a14
+      internalID: 140683406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_IdleUpscale_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 4592
+        width: 476
+        height: 1148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd9ee96c3cace8c4fb8f324e510858ef
+      internalID: -1931522695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_IdleUpscale_7
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 4592
+        width: 476
+        height: 1148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 291e49b1165a36a4a930b7a04e6ac0cf
+      internalID: 983773685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_IdleUpscale_8
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 4592
+        width: 476
+        height: 1148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: edd2b719981c0e94aa5aa17b384fac44
+      internalID: 1545457302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_IdleUpscale_9
+      rect:
+        serializedVersion: 2
+        x: 1428
+        y: 4592
+        width: 476
+        height: 1148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7ea4d64d756a234295ec761cd73e0a8
+      internalID: -116644735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_IdleUpscale_10
+      rect:
+        serializedVersion: 2
+        x: 1904
+        y: 4592
+        width: 476
+        height: 1148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8609d0a7f4445af4480c23728d9608aa
+      internalID: 32914315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_IdleUpscale_11
+      rect:
+        serializedVersion: 2
+        x: 2380
+        y: 4592
+        width: 476
+        height: 1148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 127611d36104ef64db8c4cc3cb5e18dd
+      internalID: -100748186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_IdleUpscale_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3444
+        width: 476
+        height: 1148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 866abffda1f5e4b44a483385cea6eaf4
+      internalID: -1853652518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_IdleUpscale_13
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 3444
+        width: 476
+        height: 1148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c8199d383bbccb647be0af82d6db15c1
+      internalID: 1156205481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_IdleUpscale_14
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 3444
+        width: 476
+        height: 1148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9929cdbed5de8dd4582726d41581c3ec
+      internalID: -410689976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_IdleUpscale_15
+      rect:
+        serializedVersion: 2
+        x: 1428
+        y: 3444
+        width: 476
+        height: 1148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f50f8c653dd373a418a2b04d205af3d6
+      internalID: 1692822159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_IdleUpscale_16
+      rect:
+        serializedVersion: 2
+        x: 1904
+        y: 3444
+        width: 476
+        height: 1148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 64d51180936a33d458c20746442afec5
+      internalID: 1394551986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_IdleUpscale_17
+      rect:
+        serializedVersion: 2
+        x: 2380
+        y: 3444
+        width: 476
+        height: 1148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09dc91aa74be53c4989e41c2eb5fef7e
+      internalID: 1658170884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_IdleUpscale_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2296
+        width: 476
+        height: 1148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c73670420b0d74e408b126cda2815e6f
+      internalID: -648671242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_IdleUpscale_19
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 2296
+        width: 476
+        height: 1148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d346128672dfebb48b5f86a6d2ec81fa
+      internalID: 794252459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_IdleUpscale_20
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 2296
+        width: 476
+        height: 1148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7bbc16da39a3830419145462832bc6f0
+      internalID: 889576557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_IdleUpscale_21
+      rect:
+        serializedVersion: 2
+        x: 1428
+        y: 2296
+        width: 476
+        height: 1148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a715bd0569659b840a15ba7b7e48dfc0
+      internalID: -362427005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_IdleUpscale_22
+      rect:
+        serializedVersion: 2
+        x: 1904
+        y: 2296
+        width: 476
+        height: 1148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 891f0e3573a4ae94aab751071dcdf8c9
+      internalID: -551222780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_IdleUpscale_23
+      rect:
+        serializedVersion: 2
+        x: 2380
+        y: 2296
+        width: 476
+        height: 1148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8525e6542ffe8434986ac9ca22eab95a
+      internalID: -1124121939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_IdleUpscale_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1148
+        width: 476
+        height: 1148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dfe5a8193d3b14842b413372b9f68abe
+      internalID: 1919606891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_IdleUpscale_25
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 1148
+        width: 476
+        height: 1148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d1868823e2bfc0478ca804e933a8f36
+      internalID: 677613889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_IdleUpscale_26
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 1148
+        width: 476
+        height: 1148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1af2f7ac7ef99034293771c7c3b7fad3
+      internalID: 1943594284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_IdleUpscale_27
+      rect:
+        serializedVersion: 2
+        x: 1428
+        y: 1148
+        width: 476
+        height: 1148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 59ef852027cf8814b96feb07053437e2
+      internalID: -508147652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_IdleUpscale_28
+      rect:
+        serializedVersion: 2
+        x: 1904
+        y: 1148
+        width: 476
+        height: 1148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b484d432e70110d45890f4e6cf427eb5
+      internalID: 1335227620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_IdleUpscale_29
+      rect:
+        serializedVersion: 2
+        x: 2380
+        y: 1148
+        width: 476
+        height: 1148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f2986b81792375642ba4a34ab53a7de9
+      internalID: 1168716293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_IdleUpscale_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 476
+        height: 1148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 11ebfc4119e628d42bb5ddb19a47f31a
+      internalID: -616115521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_IdleUpscale_31
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 0
+        width: 476
+        height: 1148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2898a01d6683a04d88c696e0e26451e
+      internalID: -1138885206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_IdleUpscale_32
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 0
+        width: 476
+        height: 1148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 40f6e1b9899adfb4983b44a3168c944f
+      internalID: -2134409392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_IdleUpscale_33
+      rect:
+        serializedVersion: 2
+        x: 1428
+        y: 0
+        width: 476
+        height: 1148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa479a13827597443b60e5f5292de13d
+      internalID: -1171378594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_IdleUpscale_34
+      rect:
+        serializedVersion: 2
+        x: 1904
+        y: 0
+        width: 476
+        height: 1148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2aa0583f395dfe24cafdccd5013c8761
+      internalID: 1161918709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_IdleUpscale_35
+      rect:
+        serializedVersion: 2
+        x: 2380
+        y: 0
+        width: 476
+        height: 1148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4191d81bfde5e04e973917a531b2bb5
+      internalID: 454921214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: c729027eaaa11a947a44a9d18b3e3955
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":6.0,"y":6.0},"gridSpriteSize":{"x":476.0,"y":1148.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Jovan_IdleUpscale_0: 5915165946113856925
+      Jovan_IdleUpscale_1: -7852790859022915202
+      Jovan_IdleUpscale_10: 32914315
+      Jovan_IdleUpscale_11: -100748186
+      Jovan_IdleUpscale_12: -1853652518
+      Jovan_IdleUpscale_13: 1156205481
+      Jovan_IdleUpscale_14: -410689976
+      Jovan_IdleUpscale_15: 1692822159
+      Jovan_IdleUpscale_16: 1394551986
+      Jovan_IdleUpscale_17: 1658170884
+      Jovan_IdleUpscale_18: -648671242
+      Jovan_IdleUpscale_19: 794252459
+      Jovan_IdleUpscale_2: 131242829
+      Jovan_IdleUpscale_20: 889576557
+      Jovan_IdleUpscale_21: -362427005
+      Jovan_IdleUpscale_22: -551222780
+      Jovan_IdleUpscale_23: -1124121939
+      Jovan_IdleUpscale_24: 1919606891
+      Jovan_IdleUpscale_25: 677613889
+      Jovan_IdleUpscale_26: 1943594284
+      Jovan_IdleUpscale_27: -508147652
+      Jovan_IdleUpscale_28: 1335227620
+      Jovan_IdleUpscale_29: 1168716293
+      Jovan_IdleUpscale_3: -1959884091
+      Jovan_IdleUpscale_30: -616115521
+      Jovan_IdleUpscale_31: -1138885206
+      Jovan_IdleUpscale_32: -2134409392
+      Jovan_IdleUpscale_33: -1171378594
+      Jovan_IdleUpscale_34: 1161918709
+      Jovan_IdleUpscale_35: 454921214
+      Jovan_IdleUpscale_4: -1671196014
+      Jovan_IdleUpscale_5: 140683406
+      Jovan_IdleUpscale_6: -1931522695
+      Jovan_IdleUpscale_7: 983773685
+      Jovan_IdleUpscale_8: 1545457302
+      Jovan_IdleUpscale_9: -116644735
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

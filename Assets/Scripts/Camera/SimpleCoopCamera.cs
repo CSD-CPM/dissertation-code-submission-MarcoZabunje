@@ -23,7 +23,7 @@ public class SimpleCoopCamera : MonoBehaviour
         cam = GetComponent<Camera>();
         cam.orthographicSize = baseZoom;
         
-        // Auto-find players if not assigned
+       
         if (player1 == null)
         {
             GameObject p1 = GameObject.FindGameObjectWithTag("Player");
@@ -66,10 +66,10 @@ public class SimpleCoopCamera : MonoBehaviour
         // Clamp X to boundaries
         middleX = Mathf.Clamp(middleX, leftLimit, rightLimit);
         
-        // Target position - ONLY move horizontally
+        // Target position 
         Vector3 targetPos = new Vector3(middleX, verticalOffset, -10f);
         
-        // Smooth movement - horizontal only
+        // Smooth movement 
         transform.position = Vector3.Lerp(transform.position, targetPos, smoothSpeed * Time.deltaTime);
     }
     

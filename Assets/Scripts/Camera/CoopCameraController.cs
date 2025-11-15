@@ -28,13 +28,13 @@ public class CoopCameraController : MonoBehaviour
         cam = GetComponent<Camera>();
         corgiCamera = GetComponent<CameraController>();
         
-        // Disable Corgi's camera follow
+        
         if (corgiCamera != null)
         {
             corgiCamera.FollowsPlayer = false;
         }
         
-        // Find players if not assigned
+       
         if (player1 == null)
         {
             GameObject p1 = GameObject.Find("Player1_Jovan");
@@ -58,7 +58,7 @@ public class CoopCameraController : MonoBehaviour
         // Calculate distance between players
         float distance = Vector3.Distance(player1.position, player2.position);
         
-        // MUCH SMALLER ZOOM RANGE - barely noticeable
+        // Smaller Zoom
         float targetZoom = Mathf.Lerp(minZoom, maxZoom, distance / maxPlayerDistance);
         cam.orthographicSize = Mathf.Lerp(cam.orthographicSize, targetZoom, zoomSpeed * Time.deltaTime);
         
@@ -81,7 +81,7 @@ public class CoopCameraController : MonoBehaviour
         // Prevent players from getting too far apart
         if (distance > maxPlayerDistance)
         {
-            // Optional: Add visual indicator that players are too far
+           
             Debug.LogWarning("Players too far apart!");
         }
     }

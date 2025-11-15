@@ -4,7 +4,6 @@ using UnityEngine.InputSystem;
 namespace ReunionInTheDark.Player
 {
     /// <summary>
-    /// Handles input for two-player local co-op using Unity's new Input System
     /// Player 1: WASD + Space | Player 2: Arrow Keys + Right Shift
     /// </summary>
     public class PlayerInputNew : MonoBehaviour
@@ -84,7 +83,7 @@ namespace ReunionInTheDark.Player
             else
                 return keyboard.rightCtrlKey.wasPressedThisFrame;
         }
-        
+        // TODO : Flashlight Functionality
         public bool GetFlashlightInput()
         {
             if (keyboard == null) return false;
@@ -92,7 +91,7 @@ namespace ReunionInTheDark.Player
             if (playerNumber == 1)
                 return keyboard.fKey.isPressed;
             else
-                return false; // Only Player 1 has flashlight
+                return false; 
         }
     }
 }

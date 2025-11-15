@@ -3,7 +3,6 @@ using UnityEngine;
 namespace ReunionInTheDark.Player
 {
     /// <summary>
-    /// Handles input for two-player local co-op
     /// Player 1: WASD + Space | Player 2: Arrow Keys + Right Shift
     /// </summary>
     public class PlayerInput : MonoBehaviour
@@ -29,7 +28,7 @@ namespace ReunionInTheDark.Player
         {
             if (playerNumber == 1)
             {
-                // Player 1 (Mira) - WASD + Space
+                
                 horizontal = Input.GetAxisRaw("Horizontal"); // A/D keys
                 jumpPressed = Input.GetKeyDown(KeyCode.Space);
                 jumpReleased = Input.GetKeyUp(KeyCode.Space);
@@ -40,7 +39,7 @@ namespace ReunionInTheDark.Player
             }
             else if (playerNumber == 2)
             {
-                // Player 2 (Aleks) - Arrow Keys + Right Shift
+               
                 horizontal = 0f;
                 if (Input.GetKey(KeyCode.LeftArrow)) horizontal = -1f;
                 if (Input.GetKey(KeyCode.RightArrow)) horizontal = 1f;
@@ -78,7 +77,7 @@ namespace ReunionInTheDark.Player
             if (playerNumber == 1)
                 return Input.GetKey(KeyCode.F);
             else
-                return false; // Only Player 1 has flashlight
+                return false; 
         }
     }
 }

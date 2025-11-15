@@ -6,8 +6,7 @@ using System.Collections.Generic;
 namespace ReunionInTheDark.Story
 {
     /// <summary>
-    /// Master story system - handles dialogue, cutscenes, and narrative progression
-    /// Production-grade story manager with full localization support and save system
+    /// TODO : Implement Advanced Story Features With Manager
     /// </summary>
     public class StoryManager : MonoBehaviour
     {

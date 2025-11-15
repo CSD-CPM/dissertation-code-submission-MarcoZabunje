@@ -3,10 +3,7 @@ using System.Collections;
 
 namespace ReunionInTheDark.Player
 {
-    /// <summary>
-    /// Production-grade 2D platformer controller with precise physics and animation
-    /// Designed for tight, responsive controls with cooperative gameplay support
-    /// </summary>
+   
     [RequireComponent(typeof(Rigidbody2D), typeof(Collider2D), typeof(Animator))]
     public class PlayerController : MonoBehaviour
     {

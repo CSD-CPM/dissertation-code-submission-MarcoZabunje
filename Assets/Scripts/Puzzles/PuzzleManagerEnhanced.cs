@@ -13,13 +13,13 @@ public class PuzzleManagerEnhanced : MonoBehaviour
     public GameObject tvObject;
     
     [Header("Sprite Changes")]
-    public Sprite tvCodeSprite; // Drag the TV_Code sprite here in inspector
-    public Sprite electricBoxGreenSprite; // Drag the green box sprite here
+    public Sprite tvCodeSprite; 
+    public Sprite electricBoxGreenSprite; 
     
     [Header("Pressure Plate GameObjects")]
-    public GameObject plate1GameObject; // Drag PressurePadZone here
-    public GameObject plate2GameObject; // Drag PressurePadZone here
-    public GameObject plate3GameObject; // Drag PressurePadZone here
+    public GameObject plate1GameObject; 
+    public GameObject plate2GameObject; 
+    public GameObject plate3GameObject; 
     
     [Header("Puzzle Settings")]
     public float timeoutDuration = 15f;
@@ -64,7 +64,7 @@ public class PuzzleManagerEnhanced : MonoBehaviour
         if (darknessOverlay != null)
             darknessOverlay.SetActive(true);
             
-        // DON'T hide the door at start - just leave it visible
+       
     }
     
     void Update()
@@ -163,7 +163,7 @@ public class PuzzleManagerEnhanced : MonoBehaviour
         
         puzzleSolved = true;
         
-        // IMMEDIATELY stop the timeout timer
+        // Stop the timeout timer
         if (timeoutCoroutine != null)
         {
             StopCoroutine(timeoutCoroutine);
@@ -211,7 +211,7 @@ public class PuzzleManagerEnhanced : MonoBehaviour
             }
         }
         
-        // Change electric box sprite properly - with correct name and no color tint
+        // Change electric box sprite
         GameObject electricBox = GameObject.Find("ElectricBoxRed_0"); // Note the _0
         if (electricBox != null && electricBoxGreenSprite != null)
         {
@@ -224,7 +224,7 @@ public class PuzzleManagerEnhanced : MonoBehaviour
             }
         }
         
-        // Just make the door passable - no rotation needed
+        // Just make the door passable
         if (electricDoor != null)
         {
             var doorCollider = electricDoor.GetComponent<Collider2D>();
@@ -234,7 +234,7 @@ public class PuzzleManagerEnhanced : MonoBehaviour
                 Debug.Log("[PUZZLE] Door is now passable!");
             }
             
-            // Optional: make door semi-transparent to show it's open/passable
+            
             var doorRenderer = electricDoor.GetComponent<SpriteRenderer>();
             if (doorRenderer != null)
             {

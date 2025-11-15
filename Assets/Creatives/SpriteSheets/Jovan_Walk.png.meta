@@ -1,0 +1,1079 @@
+fileFormatVersion: 2
+guid: 78efc80676cca084dbac083cec724f24
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5927073549212772476
+    second: Jovan_Idle_0
+  - first:
+      213: -5421390114551194645
+    second: Jovan_Idle_1
+  - first:
+      213: 1386258907137573727
+    second: Jovan_Idle_2
+  - first:
+      213: 5026889777813289410
+    second: Jovan_Idle_3
+  - first:
+      213: -4776959157882254581
+    second: Jovan_Idle_4
+  - first:
+      213: 4642585044175390030
+    second: Jovan_Idle_5
+  - first:
+      213: 3187113538196046870
+    second: Jovan_Idle_6
+  - first:
+      213: 5734502229106843528
+    second: Jovan_Idle_7
+  - first:
+      213: -8461997512306363719
+    second: Jovan_Idle_8
+  - first:
+      213: 7483653444327507644
+    second: Jovan_Idle_9
+  - first:
+      213: 6470585218179461979
+    second: Jovan_Idle_10
+  - first:
+      213: -3953588969032383874
+    second: Jovan_Idle_11
+  - first:
+      213: -4393449030858141729
+    second: Jovan_Idle_12
+  - first:
+      213: 1845322207379166847
+    second: Jovan_Idle_13
+  - first:
+      213: -4858881947054168432
+    second: Jovan_Idle_14
+  - first:
+      213: 6060899905780691506
+    second: Jovan_Idle_15
+  - first:
+      213: 7352416467914169352
+    second: Jovan_Idle_16
+  - first:
+      213: 5714872472096662405
+    second: Jovan_Idle_17
+  - first:
+      213: 6075807864566395624
+    second: Jovan_Idle_18
+  - first:
+      213: -4287124598990886512
+    second: Jovan_Idle_19
+  - first:
+      213: -9138706792854310282
+    second: Jovan_Idle_20
+  - first:
+      213: -5891076893950706299
+    second: Jovan_Idle_21
+  - first:
+      213: 5093614134864429310
+    second: Jovan_Idle_22
+  - first:
+      213: -8428752518545629110
+    second: Jovan_Idle_23
+  - first:
+      213: 5961843998831342440
+    second: Jovan_Idle_24
+  - first:
+      213: 1630807162554511913
+    second: Jovan_Idle_25
+  - first:
+      213: -89525411864898660
+    second: Jovan_Idle_26
+  - first:
+      213: 6293832566742552770
+    second: Jovan_Idle_27
+  - first:
+      213: -4873420322584554860
+    second: Jovan_Idle_28
+  - first:
+      213: -8531916642194229952
+    second: Jovan_Idle_29
+  - first:
+      213: -2814869479155258444
+    second: Jovan_Idle_30
+  - first:
+      213: 8569055024757852822
+    second: Jovan_Idle_31
+  - first:
+      213: 4591672314119290204
+    second: Jovan_Idle_32
+  - first:
+      213: 6322657026940649900
+    second: Jovan_Idle_33
+  - first:
+      213: -4253410559121295536
+    second: Jovan_Idle_34
+  - first:
+      213: 4880326265833842789
+    second: Jovan_Idle_35
+  - first:
+      213: 1196375102306115770
+    second: Jovan_Idle_36
+  - first:
+      213: 6200438850243576356
+    second: Jovan_Idle_37
+  - first:
+      213: -8581481291800603217
+    second: Jovan_Idle_38
+  - first:
+      213: 7476639785341643708
+    second: Jovan_Idle_39
+  - first:
+      213: 9204233354346074118
+    second: Jovan_Idle_40
+  - first:
+      213: 6612741924658761198
+    second: Jovan_Idle_41
+  - first:
+      213: 4199241956747586006
+    second: Jovan_Idle_42
+  - first:
+      213: 4997726158258302869
+    second: Jovan_Idle_43
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Jovan_Walk_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2890
+        width: 286
+        height: 578
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c1aaaa4b490f2641b6ca5076692090d
+      internalID: -1576241258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_Walk_1
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 2890
+        width: 286
+        height: 578
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4dfc0f978f8d1bb4ebe48a2358c351bf
+      internalID: -1121625457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_Walk_2
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 2890
+        width: 286
+        height: 578
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 716695d4cda7a3749892ef217bbedc91
+      internalID: 1203442349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_Walk_3
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 2890
+        width: 286
+        height: 578
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b3a5ed723ee00e3459963d773595797f
+      internalID: 1216397814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_Walk_4
+      rect:
+        serializedVersion: 2
+        x: 1144
+        y: 2890
+        width: 286
+        height: 578
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b175ee89f8d182741b6c8e119348cab4
+      internalID: -257212268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_Walk_5
+      rect:
+        serializedVersion: 2
+        x: 1430
+        y: 2890
+        width: 286
+        height: 578
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca9e67b364022334c94c5bdfab60cf22
+      internalID: 996235244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_Walk_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2312
+        width: 286
+        height: 578
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 92385176ff80c184cbf4ef1cf9ebadb3
+      internalID: 882735065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_Walk_7
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 2312
+        width: 286
+        height: 578
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49b936dbc702fa5459437c668524f4fb
+      internalID: 1945597553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_Walk_8
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 2312
+        width: 286
+        height: 578
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f8800f5d55b5413479fe5344519c833b
+      internalID: 415093728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_Walk_9
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 2312
+        width: 286
+        height: 578
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa8ed65dfca32b84ab9397fd677ebb58
+      internalID: 1449544760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_Walk_10
+      rect:
+        serializedVersion: 2
+        x: 1144
+        y: 2312
+        width: 286
+        height: 578
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 222c5baa8f120c74f9a9635cc5f6f70a
+      internalID: -1777203235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_Walk_11
+      rect:
+        serializedVersion: 2
+        x: 1430
+        y: 2312
+        width: 286
+        height: 578
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd9b3eed8e34dfd4d920ad59e26956dc
+      internalID: 242125396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_Walk_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1734
+        width: 286
+        height: 578
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc3641bb3befd3543ab3617294b7561c
+      internalID: 541155818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_Walk_13
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 1734
+        width: 286
+        height: 578
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 07e26c5228942aa44b041171bcb9c2bc
+      internalID: 1436842221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_Walk_14
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 1734
+        width: 286
+        height: 578
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f4b3c70ee229764ab841d587106df9c
+      internalID: 1224687422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_Walk_15
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 1734
+        width: 286
+        height: 578
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2649928ea6a2d984496265eb52eafdfd
+      internalID: -2120265775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_Walk_16
+      rect:
+        serializedVersion: 2
+        x: 1144
+        y: 1734
+        width: 286
+        height: 578
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d21c85799b106cf42ba0042ad324d753
+      internalID: -1376543961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_Walk_17
+      rect:
+        serializedVersion: 2
+        x: 1430
+        y: 1734
+        width: 286
+        height: 578
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a85d1fdc06628d3448eca4162234bf81
+      internalID: 10020420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_Walk_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1156
+        width: 286
+        height: 578
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3722ba93f45126a4c8acad1cd50eb12f
+      internalID: -1474037895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_Walk_19
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 1156
+        width: 286
+        height: 578
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60cbfe5e6b48dfd499d970b0f9bee2ed
+      internalID: -1124947438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_Walk_20
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 1156
+        width: 286
+        height: 578
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 24e6f1b6d0dbb2645bc6781baa2ac0c0
+      internalID: 739960428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_Walk_21
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 1156
+        width: 286
+        height: 578
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78c1fecfe611e0c42a87cd317965d53d
+      internalID: -172345504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_Walk_22
+      rect:
+        serializedVersion: 2
+        x: 1144
+        y: 1156
+        width: 286
+        height: 578
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e52bcfb2a3c1ca44b4800087b8b0ba7
+      internalID: 246919457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_Walk_23
+      rect:
+        serializedVersion: 2
+        x: 1430
+        y: 1156
+        width: 286
+        height: 578
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 29efd233a4e53eb43af80d5f2a415d69
+      internalID: 1629376517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_Walk_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 578
+        width: 286
+        height: 578
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b322eb94da8cf5d42a58498deb922e16
+      internalID: -88874282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_Walk_25
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 578
+        width: 286
+        height: 578
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99f3101fdbe429944bb38ed10b680086
+      internalID: 1557334924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_Walk_26
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 578
+        width: 286
+        height: 578
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c78e381e8b3c084ea8cc00548cc961a
+      internalID: 1962756283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_Walk_27
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 578
+        width: 286
+        height: 578
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4827e11c93cb23e418ae846930a88cdf
+      internalID: 1529665035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_Walk_28
+      rect:
+        serializedVersion: 2
+        x: 1144
+        y: 578
+        width: 286
+        height: 578
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 953a45eb723dd2a4abbbaddaa0c79082
+      internalID: -1186919158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_Walk_29
+      rect:
+        serializedVersion: 2
+        x: 1430
+        y: 578
+        width: 286
+        height: 578
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70c98a0fc1a3b894ea08a48355896533
+      internalID: 961854052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_Walk_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 286
+        height: 578
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 584ccfb04ef81224b83f6c3b0baba947
+      internalID: 1936112082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_Walk_31
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 0
+        width: 286
+        height: 578
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc87a57f4eb796940976598ba859153a
+      internalID: 2106508345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_Walk_32
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 0
+        width: 286
+        height: 578
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1245ef49616afda4e9a161f456c01ed8
+      internalID: -524330360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_Walk_33
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 0
+        width: 286
+        height: 578
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49adbb356fdf05246848c04e676dffc2
+      internalID: 906519978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_Walk_34
+      rect:
+        serializedVersion: 2
+        x: 1144
+        y: 0
+        width: 286
+        height: 578
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b051611eab9b3640bb188bd9214dccc
+      internalID: 637889006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jovan_Walk_35
+      rect:
+        serializedVersion: 2
+        x: 1430
+        y: 0
+        width: 286
+        height: 578
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f7eff901ebeeda489ccb2deca79c680
+      internalID: -861987938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: bd60f955ea9cf1849975cbf92620bd81
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":6.0,"y":6.0},"gridSpriteSize":{"x":286.0,"y":578.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Jovan_Walk_0: -1576241258
+      Jovan_Walk_1: -1121625457
+      Jovan_Walk_10: -1777203235
+      Jovan_Walk_11: 242125396
+      Jovan_Walk_12: 541155818
+      Jovan_Walk_13: 1436842221
+      Jovan_Walk_14: 1224687422
+      Jovan_Walk_15: -2120265775
+      Jovan_Walk_16: -1376543961
+      Jovan_Walk_17: 10020420
+      Jovan_Walk_18: -1474037895
+      Jovan_Walk_19: -1124947438
+      Jovan_Walk_2: 1203442349
+      Jovan_Walk_20: 739960428
+      Jovan_Walk_21: -172345504
+      Jovan_Walk_22: 246919457
+      Jovan_Walk_23: 1629376517
+      Jovan_Walk_24: -88874282
+      Jovan_Walk_25: 1557334924
+      Jovan_Walk_26: 1962756283
+      Jovan_Walk_27: 1529665035
+      Jovan_Walk_28: -1186919158
+      Jovan_Walk_29: 961854052
+      Jovan_Walk_3: 1216397814
+      Jovan_Walk_30: 1936112082
+      Jovan_Walk_31: 2106508345
+      Jovan_Walk_32: -524330360
+      Jovan_Walk_33: 906519978
+      Jovan_Walk_34: 637889006
+      Jovan_Walk_35: -861987938
+      Jovan_Walk_4: -257212268
+      Jovan_Walk_5: 996235244
+      Jovan_Walk_6: 882735065
+      Jovan_Walk_7: 1945597553
+      Jovan_Walk_8: 415093728
+      Jovan_Walk_9: 1449544760
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
